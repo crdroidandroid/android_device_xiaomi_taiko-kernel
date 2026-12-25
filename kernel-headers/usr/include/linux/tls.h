@@ -31,6 +31,7 @@
  * SOFTWARE.
  */
 
+#ifndef _LINUX_TLS_H
 #define _LINUX_TLS_H
 
 #include <linux/types.h>
@@ -202,3 +203,4 @@ enum {
 #define TLS_CONF_HW 3
 #define TLS_CONF_HW_RECORD 4
 
+#endif /* _LINUX_TLS_H */

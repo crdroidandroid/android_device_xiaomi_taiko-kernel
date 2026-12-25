@@ -5,6 +5,7 @@
  *  Function                     : qnx4 global filesystem definitions
  *  History                      : 23-03-1998 created
  */
+#ifndef _LINUX_QNX4_FS_H
 #define _LINUX_QNX4_FS_H
 
 #include <linux/types.h>
@@ -85,3 +86,4 @@ struct qnx4_super_block {
 	struct qnx4_inode_entry AltBoot;
 };
 
+#endif

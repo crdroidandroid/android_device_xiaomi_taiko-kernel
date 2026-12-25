@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _XT_QUOTA_H
 #define _XT_QUOTA_H
 
 #include <linux/types.h>
@@ -19,3 +20,4 @@ struct xt_quota_info {
 	struct xt_quota_priv	*master;
 };
 
+#endif /* _XT_QUOTA_H */

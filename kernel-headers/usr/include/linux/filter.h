@@ -3,6 +3,7 @@
  * Linux Socket Filter Data Structures
  */
 
+#ifndef __LINUX_FILTER_H__
 #define __LINUX_FILTER_H__
 
 
@@ -44,8 +45,12 @@ struct sock_fprog {	/* Required for SO_ATTACH_FILTER. */
 /*
  * Macros for filter block array initializers.
  */
+#ifndef BPF_STMT
 #define BPF_STMT(code, k) { (unsigned short)(code), 0, 0, k }
+#endif
+#ifndef BPF_JUMP
 #define BPF_JUMP(code, k, jt, jf) { (unsigned short)(code), jt, jf, k }
+#endif
 
 /*
  * Number of scratch memory words for: BPF_ST and BPF_STX
@@ -82,3 +87,4 @@ struct sock_fprog {	/* Required for SO_ATTACH_FILTER. */
 #define BPF_NET_OFF	SKF_NET_OFF
 #define BPF_LL_OFF	SKF_LL_OFF
 
+#endif /* __LINUX_FILTER_H__ */

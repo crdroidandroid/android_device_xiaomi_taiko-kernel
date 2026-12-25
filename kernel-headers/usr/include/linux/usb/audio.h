@@ -19,6 +19,7 @@
  * this standard or common for newer versions.
  */
 
+#ifndef __LINUX_USB_AUDIO_H
 #define __LINUX_USB_AUDIO_H
 
 #include <linux/types.h>
@@ -634,3 +635,4 @@ struct uac1_status_word {
 } __attribute__((packed));
 
 
+#endif /* __LINUX_USB_AUDIO_H */

@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef __LINUX_TC_EM_META_H
 #define __LINUX_TC_EM_META_H
 
 #include <linux/types.h>
@@ -89,3 +90,4 @@ struct tcf_meta_hdr {
 	struct tcf_meta_val	right;
 };
 
+#endif

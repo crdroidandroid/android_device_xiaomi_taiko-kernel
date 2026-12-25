@@ -3,6 +3,7 @@
  * Copyright (c) 2005 Henk Vergonet <Henk.Vergonet@gmail.com>
  */
 
+#ifndef MAP_TO_7SEGMENT_H
 #define MAP_TO_7SEGMENT_H
 
 /* This file provides translation primitives and tables for the conversion
@@ -174,4 +175,5 @@ static __inline__ int map_to_seg7(struct seg7_conversion_map *map, int c)
 #define SEG7_DEFAULT_MAP(_name)		\
 	SEG7_CONVERSION_MAP(_name,MAP_ASCII7SEG_ALPHANUM)
 
+#endif	/* MAP_TO_7SEGMENT_H */
 

@@ -12,6 +12,7 @@
  *
  */
 
+#ifndef __LINUX_IPMI_H
 #define __LINUX_IPMI_H
 
 #include <linux/ipmi_msgdefs.h>
@@ -439,3 +440,4 @@ struct ipmi_timing_parms {
 #define IPMICTL_GET_MAINTENANCE_MODE_CMD	_IOR(IPMI_IOC_MAGIC, 30, int)
 #define IPMICTL_SET_MAINTENANCE_MODE_CMD	_IOW(IPMI_IOC_MAGIC, 31, int)
 
+#endif /* __LINUX_IPMI_H */

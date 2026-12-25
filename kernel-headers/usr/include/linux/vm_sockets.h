@@ -14,6 +14,7 @@
  * more details.
  */
 
+#ifndef _VM_SOCKETS_H
 #define _VM_SOCKETS_H
 
 #include <sys/socket.h>        /* for struct sockaddr and sa_family_t */
@@ -84,7 +85,12 @@
 
 #define SO_VM_SOCKETS_CONNECT_TIMEOUT_NEW 8
 
+#if __BITS_PER_LONG == 64 || (defined(__x86_64__) && defined(__ILP32__))
 #define SO_VM_SOCKETS_CONNECT_TIMEOUT SO_VM_SOCKETS_CONNECT_TIMEOUT_OLD
+#else
+#define SO_VM_SOCKETS_CONNECT_TIMEOUT \
+	(sizeof(time_t) == sizeof(__kernel_long_t) ? SO_VM_SOCKETS_CONNECT_TIMEOUT_OLD : SO_VM_SOCKETS_CONNECT_TIMEOUT_NEW)
+#endif
 
 /* The vSocket equivalent of INADDR_ANY.  This works for the svm_cid field of
  * sockaddr_vm and indicates the context ID of the current endpoint.
@@ -202,3 +208,4 @@ struct sockaddr_vm {
 
 #define VSOCK_RECVERR	1
 
+#endif /* _VM_SOCKETS_H */

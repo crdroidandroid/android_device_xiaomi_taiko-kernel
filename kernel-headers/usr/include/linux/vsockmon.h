@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _VSOCKMON_H
 #define _VSOCKMON_H
 
 #include <linux/virtio_vsock.h>
@@ -57,3 +58,4 @@ enum af_vsockmon_transport {
 	AF_VSOCK_TRANSPORT_VIRTIO = 2,
 };
 
+#endif

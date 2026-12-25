@@ -10,6 +10,7 @@
  * (at your option) any later version.
  */
 
+#ifndef _MACSEC_H
 #define _MACSEC_H
 
 #include <linux/types.h>
@@ -190,3 +191,4 @@ enum macsec_secy_stats_attr {
 	MACSEC_SECY_STATS_ATTR_MAX = __MACSEC_SECY_STATS_ATTR_END - 1,
 };
 
+#endif /* _MACSEC_H */

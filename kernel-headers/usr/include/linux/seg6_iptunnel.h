@@ -12,6 +12,7 @@
  *      2 of the License, or (at your option) any later version.
  */
 
+#ifndef _LINUX_SEG6_IPTUNNEL_H
 #define _LINUX_SEG6_IPTUNNEL_H
 
 #include <linux/seg6.h>		/* For struct ipv6_sr_hdr. */
@@ -38,3 +39,4 @@ enum {
 	SEG6_IPTUN_MODE_L2ENCAP_RED,
 };
 
+#endif

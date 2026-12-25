@@ -5,6 +5,7 @@
  * Marko Kiiskila <mkiiskila@yahoo.com>
  */
 
+#ifndef _ATMLEC_H_
 #define _ATMLEC_H_
 
 #include <linux/atmapi.h>
@@ -88,3 +89,4 @@ struct atmlec_ioc {
 	unsigned char atm_addr[ATM_ESA_LEN];
 	unsigned char receive;	/* 1= receive vcc, 0 = send vcc */
 };
+#endif /* _ATMLEC_H_ */

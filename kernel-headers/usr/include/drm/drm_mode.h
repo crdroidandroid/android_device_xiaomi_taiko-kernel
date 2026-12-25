@@ -24,11 +24,14 @@
  * IN THE SOFTWARE.
  */
 
+#ifndef _DRM_MODE_H
 #define _DRM_MODE_H
 
 #include "drm.h"
 
+#if defined(__cplusplus)
 extern "C" {
+#endif
 
 /**
  * DOC: overview
@@ -1352,5 +1355,8 @@ struct drm_mode_closefb {
 	__u32 pad;
 };
 
+#if defined(__cplusplus)
 }
+#endif
 
+#endif

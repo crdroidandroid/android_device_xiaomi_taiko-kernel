@@ -19,6 +19,7 @@
  * Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA 02111-1307, USA
  */
 
+#ifndef _LINUX_SISFB_H_
 #define _LINUX_SISFB_H_
 
 #include <linux/types.h>
@@ -76,7 +77,9 @@
 /* Structure argument for SISFB_GET_INFO ioctl  */
 struct sisfb_info {
 	__u32	sisfb_id;		/* for identifying sisfb */
+#ifndef SISFB_ID
 #define SISFB_ID	  0x53495346    /* Identify myself with 'SISF' */
+#endif
 	__u32   chip_id;		/* PCI-ID of detected chip */
 	__u32   memory;			/* total video memory in KB */
 	__u32   heapstart;		/* heap start offset in KB */
@@ -204,3 +207,4 @@ struct sis_memreq {
 /**********************************************/
 
 
+#endif /* _LINUX_SISFB_H_ */

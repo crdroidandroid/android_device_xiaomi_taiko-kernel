@@ -7,6 +7,7 @@
  * Contact: Andras Domokos <andras.domokos at nokia.com>
  */
 
+#ifndef __HSI_CHAR_H
 #define __HSI_CHAR_H
 
 #include <linux/types.h>
@@ -47,3 +48,4 @@ struct hsc_tx_config {
 	__u32 arb_mode;
 };
 
+#endif /* __HSI_CHAR_H */

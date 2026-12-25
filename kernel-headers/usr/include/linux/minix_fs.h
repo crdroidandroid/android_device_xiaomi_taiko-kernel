@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _LINUX_MINIX_FS_H
 #define _LINUX_MINIX_FS_H
 
 #include <linux/types.h>
@@ -103,3 +104,4 @@ struct minix3_dir_entry {
 	__u32 inode;
 	char name[];
 };
+#endif

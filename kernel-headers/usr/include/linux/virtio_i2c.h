@@ -5,6 +5,7 @@
  * Copyright (c) 2021 Intel Corporation. All rights reserved.
  */
 
+#ifndef _LINUX_VIRTIO_I2C_H
 #define _LINUX_VIRTIO_I2C_H
 
 #include <linux/const.h>
@@ -43,3 +44,4 @@ struct virtio_i2c_in_hdr {
 #define VIRTIO_I2C_MSG_OK	0
 #define VIRTIO_I2C_MSG_ERR	1
 
+#endif /* _LINUX_VIRTIO_I2C_H */

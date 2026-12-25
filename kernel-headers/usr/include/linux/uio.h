@@ -7,6 +7,7 @@
  *		as published by the Free Software Foundation; either version
  *		2 of the License, or (at your option) any later version.
  */
+#ifndef __LINUX_UIO_H
 #define __LINUX_UIO_H
 
 
@@ -45,3 +46,4 @@ struct dmabuf_token {
 #define UIO_MAXIOV	1024
 
 
+#endif /* __LINUX_UIO_H */

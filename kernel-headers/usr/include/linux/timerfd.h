@@ -6,6 +6,7 @@
  *
  */
 
+#ifndef _LINUX_TIMERFD_H
 #define _LINUX_TIMERFD_H
 
 #include <linux/types.h>
@@ -33,3 +34,4 @@
 
 #define TFD_IOC_SET_TICKS	_IOW('T', 0, __u64)
 
+#endif /* _LINUX_TIMERFD_H */

@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+#ifndef _LINUX_FSI_H
 #define _LINUX_FSI_H
 
 #include <linux/types.h>
@@ -78,3 +79,4 @@ struct scom_access {
  */
 #define FSI_SBEFIFO_READ_TIMEOUT_SECONDS	_IOW('s', 0x00, __u32)
 
+#endif /* _LINUX_FSI_H */

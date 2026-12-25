@@ -18,6 +18,7 @@
  *
  */
 
+#ifndef __MTD_USER_H__
 #define __MTD_USER_H__
 
 /* This file is blessed for inclusion by userspace */
@@ -29,3 +30,4 @@ typedef struct region_info_user region_info_t;
 typedef struct nand_oobinfo nand_oobinfo_t;
 typedef struct nand_ecclayout_user nand_ecclayout_t;
 
+#endif /* __MTD_USER_H__ */

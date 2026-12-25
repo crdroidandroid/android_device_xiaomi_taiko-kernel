@@ -16,6 +16,7 @@
    Software Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA
    02111-1307 USA.  */
 
+#ifndef _LINUX_MQUEUE_H
 #define _LINUX_MQUEUE_H
 
 #include <linux/types.h>
@@ -52,3 +53,4 @@ struct mq_attr {
 
 #define NOTIFY_COOKIE_LEN	32
 
+#endif

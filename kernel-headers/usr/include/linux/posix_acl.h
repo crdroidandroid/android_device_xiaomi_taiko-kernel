@@ -15,6 +15,7 @@
  *
  */
 
+#ifndef __UAPI_POSIX_ACL_H
 #define __UAPI_POSIX_ACL_H
 
 #define ACL_UNDEFINED_ID	(-1)
@@ -36,3 +37,4 @@
 #define ACL_WRITE		(0x02)
 #define ACL_EXECUTE		(0x01)
 
+#endif  /* __UAPI_POSIX_ACL_H */

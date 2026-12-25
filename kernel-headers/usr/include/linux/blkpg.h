@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef __LINUX_BLKPG_H
 #define __LINUX_BLKPG_H
 
 
@@ -32,3 +33,4 @@ struct blkpg_partition {
 	char volname[BLKPG_VOLNAMELTH];	/* unused / ignore */
 };
 
+#endif /* __LINUX_BLKPG_H */

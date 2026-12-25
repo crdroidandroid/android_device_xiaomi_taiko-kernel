@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef __LINUX_RADEONFB_H__
 #define __LINUX_RADEONFB_H__
 
 #include <asm/ioctl.h>
@@ -11,4 +12,5 @@
 #define FBIO_RADEON_GET_MIRROR	_IOR('@', 3, size_t)
 #define FBIO_RADEON_SET_MIRROR	_IOW('@', 4, size_t)
 
+#endif
 

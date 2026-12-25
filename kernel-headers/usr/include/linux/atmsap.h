@@ -4,6 +4,7 @@
 /* Written 1995-1999 by Werner Almesberger, EPFL LRC/ICA */
 
 
+#ifndef _LINUX_ATMSAP_H
 #define _LINUX_ATMSAP_H
 
 #include <linux/atmapi.h>
@@ -159,3 +160,4 @@ static __inline__ int blli_in_use(struct atm_blli blli)
 	return blli.l2_proto || blli.l3_proto;
 }
 
+#endif

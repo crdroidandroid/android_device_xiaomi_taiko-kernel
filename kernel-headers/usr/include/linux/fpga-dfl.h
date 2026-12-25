@@ -11,6 +11,7 @@
  *   Xiao Guangrong <guangrong.xiao@linux.intel.com>
  */
 
+#ifndef _LINUX_FPGA_DFL_H
 #define _LINUX_FPGA_DFL_H
 
 #include <linux/types.h>
@@ -275,3 +276,4 @@ struct dfl_fpga_fme_port_pr {
 					     DFL_FME_BASE + 4,	\
 					     struct dfl_fpga_irq_set)
 
+#endif /* _LINUX_FPGA_DFL_H */

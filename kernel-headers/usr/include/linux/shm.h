@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _LINUX_SHM_H_
 #define _LINUX_SHM_H_
 
 #include <linux/ipc.h>
@@ -105,3 +106,4 @@ struct shm_info {
 };
 
 
+#endif /* _LINUX_SHM_H_ */

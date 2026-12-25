@@ -3,6 +3,7 @@
  * NUMA memory policies for Linux.
  * Copyright 2003,2004 Andi Kleen SuSE Labs
  */
+#ifndef _LINUX_MEMPOLICY_H
 #define _LINUX_MEMPOLICY_H
 
 #include <linux/errno.h>
@@ -72,3 +73,4 @@ enum {
 #define RECLAIM_WRITE	(1<<1)	/* Writeout pages during reclaim */
 #define RECLAIM_UNMAP	(1<<2)	/* Unmap pages during reclaim */
 
+#endif /* _LINUX_MEMPOLICY_H */

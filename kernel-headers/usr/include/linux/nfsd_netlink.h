@@ -3,6 +3,7 @@
 /*	Documentation/netlink/specs/nfsd.yaml */
 /* YNL-GEN uapi header */
 
+#ifndef _LINUX_NFSD_NETLINK_H
 #define _LINUX_NFSD_NETLINK_H
 
 #define NFSD_FAMILY_NAME	"nfsd"
@@ -92,3 +93,4 @@ enum {
 	NFSD_CMD_MAX = (__NFSD_CMD_MAX - 1)
 };
 
+#endif /* _LINUX_NFSD_NETLINK_H */

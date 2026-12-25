@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _LINUX_NF_TABLES_H
 #define _LINUX_NF_TABLES_H
 
 #define NFT_NAME_MAXLEN		256
@@ -1986,3 +1987,4 @@ enum nft_tunnel_attributes {
 };
 #define NFTA_TUNNEL_MAX	(__NFTA_TUNNEL_MAX - 1)
 
+#endif /* _LINUX_NF_TABLES_H */

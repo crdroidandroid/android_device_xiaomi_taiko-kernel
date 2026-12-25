@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef	AFFS_HARDBLOCKS_H
 #define	AFFS_HARDBLOCKS_H
 
 #include <linux/types.h>
@@ -65,3 +66,4 @@ struct PartitionBlock {
 
 #define RDB_ALLOCATION_LIMIT	16
 
+#endif	/* AFFS_HARDBLOCKS_H */

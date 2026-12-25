@@ -5,6 +5,7 @@
 /* Written 1999 by Greg Banks <gnb@linuxfan.com>. Copied from atm_suni.h. */
 
 
+#ifndef LINUX_ATM_IDT77105_H
 #define LINUX_ATM_IDT77105_H
 
 #include <linux/types.h>
@@ -25,3 +26,4 @@ struct idt77105_stats {
 #define IDT77105_GETSTAT	_IOW('a',ATMIOC_PHYPRV+2,struct atmif_sioc)	/* get stats */
 #define IDT77105_GETSTATZ	_IOW('a',ATMIOC_PHYPRV+3,struct atmif_sioc)	/* get stats and zero */
 
+#endif

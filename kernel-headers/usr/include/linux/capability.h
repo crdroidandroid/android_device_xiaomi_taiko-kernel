@@ -11,6 +11,7 @@
  * ftp://www.kernel.org/pub/linux/libs/security/linux-privs/kernel-2.6/
  */
 
+#ifndef _LINUX_CAPABILITY_H
 #define _LINUX_CAPABILITY_H
 
 #include <linux/types.h>
@@ -427,3 +428,4 @@ struct vfs_ns_cap_data {
 #define CAP_TO_MASK(x)      (1U << ((x) & 31)) /* mask for indexed __u32 */
 
 
+#endif /* _LINUX_CAPABILITY_H */

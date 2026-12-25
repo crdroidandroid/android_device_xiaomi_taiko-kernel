@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef __LINUX_MATROXFB_H__
 #define __LINUX_MATROXFB_H__
 
 #include <asm/ioctl.h>
@@ -38,4 +39,5 @@ enum matroxfb_ctrl_id {
   MATROXFB_CID_LAST
 };
 
+#endif
 

@@ -13,6 +13,7 @@
  * 	Port numbers are stored in HOST byte order.
  */
 
+#ifndef _IP6_TABLES_H
 #define _IP6_TABLES_H
 
 #include <linux/types.h>
@@ -266,3 +267,4 @@ ip6t_get_target(struct ip6t_entry *e)
  *	Main firewall chains definitions and global var's definitions.
  */
 
+#endif /* _IP6_TABLES_H */

@@ -128,6 +128,7 @@
  * If an error occurs, NLMSG_ERROR will reply containing an errno.
  */
 
+#ifndef _WG_UAPI_WIREGUARD_H
 #define _WG_UAPI_WIREGUARD_H
 
 #define WG_GENL_NAME "wireguard"
@@ -192,3 +193,4 @@ enum wgallowedip_attribute {
 };
 #define WGALLOWEDIP_A_MAX (__WGALLOWEDIP_A_LAST - 1)
 
+#endif /* _WG_UAPI_WIREGUARD_H */

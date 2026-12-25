@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _XT_SCTP_H_
 #define _XT_SCTP_H_
 
 #include <linux/types.h>
@@ -88,4 +89,5 @@ __sctp_chunkmap_is_all_set(const __u32 *chunkmap, unsigned int n)
 	return 1;
 }
 
+#endif /* _XT_SCTP_H_ */
 

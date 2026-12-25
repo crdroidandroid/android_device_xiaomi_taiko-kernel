@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _NETFILTER_NF_LOG_H
 #define _NETFILTER_NF_LOG_H
 
 #define NF_LOG_TCPSEQ		0x01	/* Log TCP sequence numbers */
@@ -11,3 +12,4 @@
 
 #define NF_LOG_PREFIXLEN	128
 
+#endif /* _NETFILTER_NF_LOG_H */

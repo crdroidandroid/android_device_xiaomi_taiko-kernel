@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef __LINUX_BRIDGE_EBT_LOG_H
 #define __LINUX_BRIDGE_EBT_LOG_H
 
 #include <linux/types.h>
@@ -17,3 +18,4 @@ struct ebt_log_info {
 	__u32 bitmask;
 };
 
+#endif

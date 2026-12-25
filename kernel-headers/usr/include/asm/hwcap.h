@@ -14,6 +14,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
+#ifndef __ASM_HWCAP_H
 #define __ASM_HWCAP_H
 
 /*
@@ -123,3 +124,4 @@
 #define HWCAP2_SME_SF8DP2	(1UL << 62)
 #define HWCAP2_POE		(1UL << 63)
 
+#endif /* __ASM_HWCAP_H */

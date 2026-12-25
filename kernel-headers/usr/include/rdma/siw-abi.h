@@ -3,6 +3,7 @@
 /* Authors: Bernard Metzler <bmt@zurich.ibm.com> */
 /* Copyright (c) 2008-2019, IBM Corporation */
 
+#ifndef _SIW_USER_H
 #define _SIW_USER_H
 
 #include <linux/types.h>
@@ -88,7 +89,9 @@ struct siw_sge {
  */
 #define SIW_MAX_INLINE (sizeof(struct siw_sge) * (SIW_MAX_SGE - 1))
 
+#if SIW_MAX_SGE < 2
 #error "SIW_MAX_SGE must be at least 2"
+#endif
 
 enum siw_wqe_flags {
 	SIW_WQE_VALID = 1,
@@ -180,3 +183,4 @@ struct siw_cq_ctrl {
 	__u32 flags;
 	__u32 pad;
 };
+#endif

@@ -8,6 +8,7 @@
  * option, any later version, incorporated herein by reference.
  */
 
+#ifndef _LINUX_AUTO_DEV_IOCTL_H
 #define _LINUX_AUTO_DEV_IOCTL_H
 
 #include <linux/auto_fs.h>
@@ -212,3 +213,4 @@ enum {
 	_IOWR(AUTOFS_IOCTL, \
 	      AUTOFS_DEV_IOCTL_ISMOUNTPOINT_CMD, struct autofs_dev_ioctl)
 
+#endif	/* _LINUX_AUTO_DEV_IOCTL_H */

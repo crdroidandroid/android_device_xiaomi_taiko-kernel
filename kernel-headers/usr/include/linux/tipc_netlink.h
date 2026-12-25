@@ -32,6 +32,7 @@
  * POSSIBILITY OF SUCH DAMAGE.
  */
 
+#ifndef _LINUX_TIPC_NETLINK_H_
 #define _LINUX_TIPC_NETLINK_H_
 
 #define TIPC_GENL_V2_NAME      "TIPCv2"
@@ -337,3 +338,4 @@ enum {
 	TIPC_NLA_STATS_MAX = __TIPC_NLA_STATS_MAX - 1
 };
 
+#endif

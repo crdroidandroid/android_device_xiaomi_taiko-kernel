@@ -8,6 +8,7 @@
  *            Matthew Rosato <mjrosato@linux.ibm.com>
  */
 
+#ifndef _VFIO_ZDEV_H_
 #define _VFIO_ZDEV_H_
 
 #include <linux/types.h>
@@ -81,3 +82,4 @@ struct vfio_device_info_cap_zpci_pfip {
 	__u8 pfip[];
 };
 
+#endif

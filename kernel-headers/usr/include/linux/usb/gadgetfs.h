@@ -16,6 +16,7 @@
  * then performing data transfers by reading or writing.
  */
 
+#ifndef __LINUX_USB_GADGETFS_H
 #define __LINUX_USB_GADGETFS_H
 
 #include <linux/types.h>
@@ -85,3 +86,4 @@ struct usb_gadgetfs_event {
  */
 #define	GADGETFS_CLEAR_HALT	_IO('g', 3)
 
+#endif /* __LINUX_USB_GADGETFS_H */

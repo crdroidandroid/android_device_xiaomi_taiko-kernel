@@ -30,6 +30,7 @@
  * SOFTWARE.
  */
 
+#ifndef RDMA_USER_IOCTL_CMDS_H
 #define RDMA_USER_IOCTL_CMDS_H
 
 #include <linux/types.h>
@@ -83,3 +84,4 @@ struct ib_uverbs_ioctl_hdr {
 	struct ib_uverbs_attr  attrs[];
 };
 
+#endif

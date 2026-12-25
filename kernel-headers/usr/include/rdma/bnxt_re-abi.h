@@ -37,6 +37,7 @@
  * Description: Uverbs ABI header file
  */
 
+#ifndef __BNXT_RE_UVERBS_ABI_H__
 #define __BNXT_RE_UVERBS_ABI_H__
 
 #include <linux/types.h>
@@ -214,3 +215,4 @@ enum bnxt_re_toggle_mem_methods {
 	BNXT_RE_METHOD_GET_TOGGLE_MEM = (1U << UVERBS_ID_NS_SHIFT),
 	BNXT_RE_METHOD_RELEASE_TOGGLE_MEM,
 };
+#endif /* __BNXT_RE_UVERBS_ABI_H__*/

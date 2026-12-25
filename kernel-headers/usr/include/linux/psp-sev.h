@@ -10,6 +10,7 @@
  * SEV API specification is available at: https://developer.amd.com/sev/
  */
 
+#ifndef __PSP_SEV_USER_H__
 #define __PSP_SEV_USER_H__
 
 #include <linux/types.h>
@@ -264,3 +265,4 @@ struct sev_issue_cmd {
 #define SEV_IOC_TYPE		'S'
 #define SEV_ISSUE_CMD	_IOWR(SEV_IOC_TYPE, 0x0, struct sev_issue_cmd)
 
+#endif /* __PSP_USER_SEV_H */

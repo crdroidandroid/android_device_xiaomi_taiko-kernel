@@ -12,6 +12,7 @@
  * a 8250, 16450, or 16550(A).
  */
 
+#ifndef _LINUX_SERIAL_REG_H
 #define _LINUX_SERIAL_REG_H
 
 /*
@@ -382,4 +383,5 @@
 #define UART_ALTR_EN_TXFIFO_LW	0x01	/* Enable the TX FIFO Low Watermark */
 #define UART_ALTR_TX_LOW	0x41	/* Tx FIFO Low Watermark */
 
+#endif /* _LINUX_SERIAL_REG_H */
 

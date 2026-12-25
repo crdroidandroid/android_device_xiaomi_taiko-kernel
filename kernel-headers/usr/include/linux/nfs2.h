@@ -4,6 +4,7 @@
  *
  * This file contains constants for Version 2 of the protocol.
  */
+#ifndef _LINUX_NFS2_H
 #define _LINUX_NFS2_H
 
 #define NFS2_PORT	2049
@@ -64,3 +65,4 @@ struct nfs2_fh {
 #define NFSPROC_READDIR		16
 #define NFSPROC_STATFS		17
 
+#endif /* _LINUX_NFS2_H */

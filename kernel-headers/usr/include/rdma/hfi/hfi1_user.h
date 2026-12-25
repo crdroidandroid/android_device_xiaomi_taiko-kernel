@@ -54,6 +54,7 @@
  * to communicate between kernel and user code.
  */
 
+#ifndef _LINUX__HFI1_USER_H
 #define _LINUX__HFI1_USER_H
 
 #include <linux/types.h>
@@ -264,3 +265,4 @@ enum hfi1_ureg {
 	ur_rcvtidflowtable = 256
 };
 
+#endif /* _LINIUX__HFI1_USER_H */

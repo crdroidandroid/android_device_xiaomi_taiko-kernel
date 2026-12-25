@@ -5,6 +5,7 @@
  * definition of the ax25_address structure.
  */
 
+#ifndef	ROSE_KERNEL_H
 #define	ROSE_KERNEL_H
 
 #include <linux/socket.h>
@@ -87,3 +88,4 @@ struct rose_facilities_struct {
 	ax25_address	fail_call;
 };
 
+#endif

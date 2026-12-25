@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef __ASM_MMAN_H
 #define __ASM_MMAN_H
 
 #include <asm-generic/mman.h>
@@ -15,3 +16,4 @@
 				PKEY_DISABLE_READ   |\
 				PKEY_DISABLE_EXECUTE)
 
+#endif /* ! _UAPI__ASM_MMAN_H */

@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _LINUX_ATMBR2684_H
 #define _LINUX_ATMBR2684_H
 
 #include <linux/types.h>
@@ -114,3 +115,4 @@ enum br2684_payload {
 #define BR2684_SETFILT	_IOW( 'a', ATMIOC_BACKEND + 0, \
 				struct br2684_filter_set)
 
+#endif /* _LINUX_ATMBR2684_H */

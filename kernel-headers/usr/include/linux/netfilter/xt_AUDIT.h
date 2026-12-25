@@ -6,6 +6,7 @@
  * (C) 2010-2011 Red Hat, Inc.
  */
 
+#ifndef _XT_AUDIT_TARGET_H
 #define _XT_AUDIT_TARGET_H
 
 #include <linux/types.h>
@@ -23,3 +24,4 @@ struct xt_audit_info {
 	__u8 type; /* XT_AUDIT_TYPE_* */
 };
 
+#endif /* _XT_AUDIT_TARGET_H */

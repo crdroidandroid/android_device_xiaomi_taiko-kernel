@@ -13,6 +13,7 @@
  * 	Port numbers are stored in HOST byte order.
  */
 
+#ifndef _IPTABLES_H
 #define _IPTABLES_H
 
 #include <linux/types.h>
@@ -225,3 +226,4 @@ ipt_get_target(struct ipt_entry *e)
 /*
  *	Main firewall chains definitions and global var's definitions.
  */
+#endif /* _IPTABLES_H */

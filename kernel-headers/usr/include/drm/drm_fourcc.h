@@ -21,11 +21,14 @@
  * OTHER DEALINGS IN THE SOFTWARE.
  */
 
+#ifndef DRM_FOURCC_H
 #define DRM_FOURCC_H
 
 #include "drm.h"
 
+#if defined(__cplusplus)
 extern "C" {
+#endif
 
 /**
  * DOC: overview
@@ -1604,5 +1607,8 @@ drm_fourcc_canonicalize_nvidia_format_mod(__u64 modifier)
 #define AMD_FMT_MOD_CLEAR(field) \
 	(~((__u64)AMD_FMT_MOD_##field##_MASK << AMD_FMT_MOD_##field##_SHIFT))
 
+#if defined(__cplusplus)
 }
+#endif
 
+#endif /* DRM_FOURCC_H */

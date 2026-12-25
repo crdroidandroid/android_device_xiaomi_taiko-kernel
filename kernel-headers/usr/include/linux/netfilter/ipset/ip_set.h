@@ -4,6 +4,7 @@
  *                         Martin Josefsson <gandalf@wlug.westbo.se>
  * Copyright (C) 2003-2011 Jozsef Kadlecsik <kadlec@netfilter.org>
  */
+#ifndef _IP_SET_H
 #define _IP_SET_H
 
 #include <linux/types.h>
@@ -308,3 +309,4 @@ struct ip_set_req_version {
 	unsigned int version;
 };
 
+#endif /* _IP_SET_H */

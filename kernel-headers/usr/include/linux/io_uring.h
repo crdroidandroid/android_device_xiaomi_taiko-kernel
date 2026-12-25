@@ -5,6 +5,7 @@
  * Copyright (C) 2019 Jens Axboe
  * Copyright (C) 2019 Christoph Hellwig
  */
+#ifndef LINUX_IO_URING_H
 #define LINUX_IO_URING_H
 
 #include <linux/fs.h>
@@ -15,8 +16,13 @@
  * define UAPI_LINUX_IO_URING_H_SKIP_LINUX_TIME_TYPES_H
  * if linux/time_types.h is not available
  */
+#ifndef UAPI_LINUX_IO_URING_H_SKIP_LINUX_TIME_TYPES_H
 #include <linux/time_types.h>
+#endif
 
+#ifdef __cplusplus
+extern "C" {
+#endif
 
 /*
  * IO submission data structure (Submission Queue Entry)
@@ -838,4 +844,8 @@ enum io_uring_socket_op {
 	SOCKET_URING_OP_SETSOCKOPT,
 };
 
+#ifdef __cplusplus
+}
+#endif
 
+#endif

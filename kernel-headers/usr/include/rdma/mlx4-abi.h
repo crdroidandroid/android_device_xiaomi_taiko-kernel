@@ -32,6 +32,7 @@
  * SOFTWARE.
  */
 
+#ifndef MLX4_ABI_USER_H
 #define MLX4_ABI_USER_H
 
 #include <linux/types.h>
@@ -187,3 +188,4 @@ struct mlx4_uverbs_ex_query_device_resp {
 	struct mlx4_ib_tso_caps tso_caps;
 };
 
+#endif /* MLX4_ABI_USER_H */

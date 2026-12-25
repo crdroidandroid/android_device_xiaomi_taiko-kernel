@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _CTTIMEOUT_NETLINK_H
 #define _CTTIMEOUT_NETLINK_H
 #include <linux/netfilter/nfnetlink.h>
 
@@ -115,3 +116,4 @@ enum ctattr_timeout_gre {
 
 #define CTNL_TIMEOUT_NAME_MAX	32
 
+#endif

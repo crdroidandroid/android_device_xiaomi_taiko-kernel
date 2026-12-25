@@ -9,6 +9,7 @@
  *                    for convergence integrated media GmbH
  */
 
+#ifndef _DVBOSD_H_
 #define _DVBOSD_H_
 
 
@@ -162,3 +163,4 @@ typedef struct osd_cap_s {
 #define OSD_SEND_CMD            _IOW('o', 160, osd_cmd_t)
 #define OSD_GET_CAPABILITY      _IOR('o', 161, osd_cap_t)
 
+#endif

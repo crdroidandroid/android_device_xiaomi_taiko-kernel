@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+#ifndef _LINUX_CABLEMODEM_H_
 #define _LINUX_CABLEMODEM_H_
 /*
  *		Author: Franco Venturi <fventuri@mediaone.net>
@@ -19,3 +20,4 @@
 #define SIOCGCMPIDS			(SIOCDEVPRIVATE+4)	/* get cable modem PIDs */
 #define SIOCSCMPIDS			(SIOCDEVPRIVATE+5)	/* set cable modem PIDs */
 
+#endif

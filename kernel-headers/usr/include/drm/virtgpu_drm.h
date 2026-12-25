@@ -21,11 +21,14 @@
  * ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
  * OTHER DEALINGS IN THE SOFTWARE.
  */
+#ifndef VIRTGPU_DRM_H
 #define VIRTGPU_DRM_H
 
 #include "drm.h"
 
+#if defined(__cplusplus)
 extern "C" {
+#endif
 
 /* Please note that modifications to all structs defined here are
  * subject to backwards-compatibility constraints.
@@ -260,5 +263,8 @@ struct drm_virtgpu_context_init {
 	DRM_IOWR(DRM_COMMAND_BASE + DRM_VIRTGPU_CONTEXT_INIT,		\
 		struct drm_virtgpu_context_init)
 
+#if defined(__cplusplus)
 }
+#endif
 
+#endif

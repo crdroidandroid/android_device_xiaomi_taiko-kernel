@@ -6,6 +6,7 @@
  * Do not make direct use of header or its definitions.
  */
 
+#ifndef __ASM_SVE_CONTEXT_H
 #define __ASM_SVE_CONTEXT_H
 
 #include <linux/types.h>
@@ -60,3 +61,4 @@
 #define __SVE_FFR_OFFSET(vq) \
 	(__SVE_PREGS_OFFSET(vq) + __SVE_PREGS_SIZE(vq))
 
+#endif /* ! _UAPI__ASM_SVE_CONTEXT_H */

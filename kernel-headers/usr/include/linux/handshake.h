@@ -3,6 +3,7 @@
 /*	Documentation/netlink/specs/handshake.yaml */
 /* YNL-GEN uapi header */
 
+#ifndef _LINUX_HANDSHAKE_H
 #define _LINUX_HANDSHAKE_H
 
 #define HANDSHAKE_FAMILY_NAME		"handshake"
@@ -70,3 +71,4 @@ enum {
 #define HANDSHAKE_MCGRP_NONE	"none"
 #define HANDSHAKE_MCGRP_TLSHD	"tlshd"
 
+#endif /* _LINUX_HANDSHAKE_H */

@@ -15,6 +15,7 @@
  *            Link to userspace extensions, favor cookie over handle.
  */
 
+#ifndef LINUX_NBD_H
 #define LINUX_NBD_H
 
 #include <linux/types.h>
@@ -104,3 +105,4 @@ struct nbd_reply {
 		char handle[8];	/* older spelling of cookie		*/
 	};
 };
+#endif /* LINUX_NBD_H */

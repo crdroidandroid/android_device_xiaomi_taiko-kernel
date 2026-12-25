@@ -17,6 +17,7 @@
  * GNU General Public License for more details.
  */
 
+#ifndef __LINUX_MEDIA_H
 #define __LINUX_MEDIA_H
 
 #include <linux/ioctl.h>
@@ -416,3 +417,4 @@ struct media_v2_topology {
 #define MEDIA_API_VERSION			((0U << 16) | (1U << 8) | 0U)
 
 
+#endif /* __LINUX_MEDIA_H */

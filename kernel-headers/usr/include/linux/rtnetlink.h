@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef __LINUX_RTNETLINK_H
 #define __LINUX_RTNETLINK_H
 
 #include <linux/types.h>
@@ -826,3 +827,4 @@ enum {
 
 
 
+#endif /* __LINUX_RTNETLINK_H */

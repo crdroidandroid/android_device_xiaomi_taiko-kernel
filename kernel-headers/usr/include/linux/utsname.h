@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _LINUX_UTSNAME_H
 #define _LINUX_UTSNAME_H
 
 #define __OLD_UTS_LEN 8
@@ -31,3 +32,4 @@ struct new_utsname {
 };
 
 
+#endif /* _LINUX_UTSNAME_H */

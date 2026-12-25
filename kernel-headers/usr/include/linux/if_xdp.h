@@ -7,6 +7,7 @@
  *	      Magnus Karlsson <magnus.karlsson@intel.com>
  */
 
+#ifndef _LINUX_IF_XDP_H
 #define _LINUX_IF_XDP_H
 
 #include <linux/types.h>
@@ -169,3 +170,4 @@ struct xdp_desc {
 /* TX packet carries valid metadata. */
 #define XDP_TX_METADATA (1 << 1)
 
+#endif /* _LINUX_IF_XDP_H */

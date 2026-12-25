@@ -18,6 +18,7 @@
  * GNU General Public License for more details.
  */
 
+#ifndef __UAPI_XILINX_V4L2_CONTROLS_H__
 #define __UAPI_XILINX_V4L2_CONTROLS_H__
 
 #include <linux/v4l2-controls.h>
@@ -70,3 +71,4 @@
 /* Noise level */
 #define V4L2_CID_XILINX_TPG_NOISE_GAIN		(V4L2_CID_XILINX_TPG + 17)
 
+#endif /* __UAPI_XILINX_V4L2_CONTROLS_H__ */

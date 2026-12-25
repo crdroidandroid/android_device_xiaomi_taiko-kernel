@@ -4,6 +4,7 @@
  * Copyright (C) 2013-2015 Intel Mobile Communications GmbH
  * Copyright (C) 2016-2017 Intel Deutschland GmbH
  */
+#ifndef __VENDOR_CMD_INTEL_H__
 #define __VENDOR_CMD_INTEL_H__
 
 #define INTEL_OUI	0x001735
@@ -102,3 +103,4 @@ enum iwl_mvm_vendor_attr {
 	MAX_IWL_MVM_VENDOR_ATTR = NUM_IWL_MVM_VENDOR_ATTR - 1,
 };
 
+#endif /* __VENDOR_CMD_INTEL_H__ */

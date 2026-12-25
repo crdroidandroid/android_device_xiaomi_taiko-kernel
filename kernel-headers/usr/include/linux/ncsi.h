@@ -7,6 +7,7 @@
  * (at your option) any later version.
  */
 
+#ifndef __UAPI_NCSI_NETLINK_H__
 #define __UAPI_NCSI_NETLINK_H__
 
 /**
@@ -132,3 +133,4 @@ enum ncsi_nl_channel_attrs {
 	NCSI_CHANNEL_ATTR_MAX = __NCSI_CHANNEL_ATTR_AFTER_LAST - 1
 };
 
+#endif /* __UAPI_NCSI_NETLINK_H__ */

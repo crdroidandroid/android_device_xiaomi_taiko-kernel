@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _FALLOC_H_
 #define _FALLOC_H_
 
 #define FALLOC_FL_ALLOCATE_RANGE 0x00 /* allocate range */
@@ -77,3 +78,4 @@
  */
 #define FALLOC_FL_UNSHARE_RANGE		0x40
 
+#endif /* _FALLOC_H_ */

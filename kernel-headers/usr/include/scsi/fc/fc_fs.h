@@ -5,6 +5,7 @@
  * Maintained at www.Open-FCoE.org
  */
 
+#ifndef _FC_FS_H_
 #define _FC_FS_H_
 
 #include <linux/types.h>
@@ -334,3 +335,4 @@ enum fc_pf_rjt_reason {
 #define FC_DEF_E_D_TOV	2000UL
 #define FC_DEF_R_A_TOV	10000UL
 
+#endif /* _FC_FS_H_ */

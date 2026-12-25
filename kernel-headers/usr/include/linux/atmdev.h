@@ -4,6 +4,7 @@
 /* Written 1995-2000 by Werner Almesberger, EPFL LRC/ICA */
  
 
+#ifndef LINUX_ATMDEV_H
 #define LINUX_ATMDEV_H
 
 
@@ -208,3 +209,4 @@ struct atm_cirange {
 
 
 
+#endif /* LINUX_ATMDEV_H */

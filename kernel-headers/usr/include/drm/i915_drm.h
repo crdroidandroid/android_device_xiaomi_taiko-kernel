@@ -24,11 +24,14 @@
  *
  */
 
+#ifndef _I915_DRM_H_
 #define _I915_DRM_H_
 
 #include "drm.h"
 
+#if defined(__cplusplus)
 extern "C" {
+#endif
 
 /* Please note that modifications to all structs defined here are
  * subject to backwards-compatibility constraints.
@@ -3906,5 +3909,8 @@ struct drm_i915_gem_create_ext_set_pat {
 /* ID of the protected content session managed by i915 when PXP is active */
 #define I915_PROTECTED_CONTENT_DEFAULT_SESSION 0xf
 
+#if defined(__cplusplus)
 }
+#endif
 
+#endif /* _I915_DRM_H_ */

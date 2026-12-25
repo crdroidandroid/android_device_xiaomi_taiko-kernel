@@ -3,6 +3,7 @@
  * Copyright (c) 2015 Jiri Pirko <jiri@resnulli.us>
  */
 
+#ifndef __LINUX_TC_BPF_H
 #define __LINUX_TC_BPF_H
 
 #include <linux/pkt_cls.h>
@@ -26,3 +27,4 @@ enum {
 };
 #define TCA_ACT_BPF_MAX (__TCA_ACT_BPF_MAX - 1)
 
+#endif

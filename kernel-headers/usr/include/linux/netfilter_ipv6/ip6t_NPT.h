@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef __NETFILTER_IP6T_NPT
 #define __NETFILTER_IP6T_NPT
 
 #include <linux/types.h>
@@ -13,3 +14,4 @@ struct ip6t_npt_tginfo {
 	__sum16			adjustment;
 };
 
+#endif /* __NETFILTER_IP6T_NPT */

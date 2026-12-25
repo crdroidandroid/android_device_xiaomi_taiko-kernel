@@ -3,6 +3,7 @@
 /*	Documentation/netlink/specs/mptcp_pm.yaml */
 /* YNL-GEN uapi header */
 
+#ifndef _LINUX_MPTCP_PM_H
 #define _LINUX_MPTCP_PM_H
 
 #define MPTCP_PM_NAME	"mptcp_pm"
@@ -148,3 +149,4 @@ enum {
 };
 #define MPTCP_PM_CMD_MAX (__MPTCP_PM_CMD_AFTER_LAST - 1)
 
+#endif /* _LINUX_MPTCP_PM_H */

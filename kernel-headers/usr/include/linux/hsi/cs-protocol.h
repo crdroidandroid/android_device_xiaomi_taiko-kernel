@@ -8,6 +8,7 @@
  * Original author: Peter Ujfalusi <peter.ujfalusi@nokia.com>
  */
 
+#ifndef _CS_PROTOCOL_H
 #define _CS_PROTOCOL_H
 
 #include <linux/types.h>
@@ -102,3 +103,4 @@ struct cs_mmap_config_block {
 #define CS_GET_IF_VERSION	CS_IOR(30, unsigned int)
 #define CS_CONFIG_BUFS		CS_IOW(31, struct cs_buffer_config)
 
+#endif /* _CS_PROTOCOL_H */

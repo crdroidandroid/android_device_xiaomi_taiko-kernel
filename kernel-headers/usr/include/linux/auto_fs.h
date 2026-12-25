@@ -10,6 +10,7 @@
  *
  * ----------------------------------------------------------------------- */
 
+#ifndef _LINUX_AUTO_FS_H
 #define _LINUX_AUTO_FS_H
 
 #include <linux/types.h>
@@ -29,7 +30,11 @@
  * autofs_wqt_t stays constant between 32- and 64-bit Linux kernels so that we
  * do not break the binary ABI interface by changing the structure size.
  */
+#if defined(__ia64__) || defined(__alpha__) /* pure 64bit architectures */
 typedef unsigned long autofs_wqt_t;
+#else
+typedef unsigned int autofs_wqt_t;
+#endif
 
 /* Packet types */
 #define autofs_ptype_missing	0	/* Missing entry (mount request) */
@@ -221,3 +226,4 @@ enum {
 #define AUTOFS_IOC_ASKUMOUNT		_IOR(AUTOFS_IOCTL, \
 					     AUTOFS_IOC_ASKUMOUNT_CMD, int)
 
+#endif /* _LINUX_AUTO_FS_H */

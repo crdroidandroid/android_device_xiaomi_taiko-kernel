@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _XT_TIME_H
 #define _XT_TIME_H 1
 
 #include <linux/types.h>
@@ -29,3 +30,4 @@ enum {
 
 #define XT_TIME_ALL_FLAGS (XT_TIME_LOCAL_TZ|XT_TIME_CONTIGUOUS)
 
+#endif /* _XT_TIME_H */

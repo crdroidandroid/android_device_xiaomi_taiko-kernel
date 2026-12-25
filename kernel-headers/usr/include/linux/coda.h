@@ -56,23 +56,55 @@ Mellon the rights to redistribute these changes without encumbrance.
  * Peter Braam, Aug 1996
  */
 
+#ifndef _CODA_HEADER_
 #define _CODA_HEADER_
 
 
 /* Catch new _KERNEL defn for NetBSD and DJGPP/__CYGWIN32__ */
+#if defined(__NetBSD__) || \
+  ((defined(DJGPP) || defined(__CYGWIN32__)) && !defined(KERNEL))
 #include <sys/types.h>
+#endif 
 
+#ifndef CODA_MAXSYMLINKS
 #define CODA_MAXSYMLINKS 10
+#endif
 
+#if defined(DJGPP) || defined(__CYGWIN32__)
+#ifdef KERNEL
+typedef unsigned long u_long;
+typedef unsigned int u_int;
+typedef unsigned short u_short;
+typedef u_long ino_t;
+typedef u_long dev_t;
+typedef void * caddr_t;
+#ifdef DOS
+typedef unsigned __int64 u_quad_t;
+#else 
+typedef unsigned long long u_quad_t;
+#endif
+
+#define __inline__
+
+#else  /* DJGPP but not KERNEL */
 #include <sys/time.h>
 typedef unsigned long long u_quad_t;
+#endif /* !KERNEL */
+#endif /* !DJGPP */
 
 
+#if defined(__linux__)
 #include <linux/time.h>
 #define cdev_t u_quad_t
+#if !defined(_UQUAD_T_) && (!defined(__GLIBC__) || __GLIBC__ < 2)
 #define _UQUAD_T_ 1
 typedef unsigned long long u_quad_t;
+#endif
+#else
+#define cdev_t dev_t
+#endif
 
+#ifndef __BIT_TYPES_DEFINED__
 #define __BIT_TYPES_DEFINED__
 typedef signed char	      int8_t;
 typedef unsigned char	    u_int8_t;
@@ -80,6 +112,7 @@ typedef short		     int16_t;
 typedef unsigned short	   u_int16_t;
 typedef int		     int32_t;
 typedef unsigned int	   u_int32_t;
+#endif
 
 
 /*
@@ -111,6 +144,7 @@ typedef unsigned int	   u_int32_t;
 
 
 
+#ifndef _VENUS_DIRENT_T_
 #define _VENUS_DIRENT_T_ 1
 struct venus_dirent {
         u_int32_t d_fileno;		/* file number of entry */
@@ -142,10 +176,13 @@ struct venus_dirent {
 #define	IFTOCDT(mode)	(((mode) & 0170000) >> 12)
 #define	CDTTOIF(dirtype)	((dirtype) << 12)
 
+#endif
 
+#ifndef _VUID_T_
 #define _VUID_T_
 typedef u_int32_t vuid_t;
 typedef u_int32_t vgid_t;
+#endif /*_VUID_T_ */
 
 struct CodaFid {
 	u_int32_t opaque[4];
@@ -154,6 +191,7 @@ struct CodaFid {
 #define coda_f2i(fid)\
 	(fid ? (fid->opaque[3] ^ (fid->opaque[2]<<10) ^ (fid->opaque[1]<<20) ^ fid->opaque[0]) : 0)
 
+#ifndef _VENUS_VATTR_T_
 #define _VENUS_VATTR_T_
 /*
  * Vnode types.  VNON means no type.
@@ -184,6 +222,7 @@ struct coda_vattr {
 	u_quad_t	va_filerev;	/* file modification number */
 };
 
+#endif 
 
 /* structure used by CODA_STATFS for getting cache information from venus */
 struct coda_statfs {
@@ -714,3 +753,4 @@ struct coda_mount_data {
 	int		fd;       /* Opened device */
 };
 
+#endif /* _CODA_HEADER_ */

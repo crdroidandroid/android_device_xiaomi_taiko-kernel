@@ -16,6 +16,7 @@
  * http://www.usb.org/developers/devclass_docs/midi10.pdf
  */
 
+#ifndef __LINUX_USB_MIDI_H
 #define __LINUX_USB_MIDI_H
 
 #include <linux/types.h>
@@ -109,3 +110,4 @@ struct usb_ms_endpoint_descriptor_##n {				\
 	__u8  baAssocJackID[n];					\
 } __attribute__ ((packed))
 
+#endif /* __LINUX_USB_MIDI_H */

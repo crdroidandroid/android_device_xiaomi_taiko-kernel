@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _LINUX_FDREG_H
 #define _LINUX_FDREG_H
 /*
  * This file contains some defines for the floppy disk controller.
@@ -136,3 +137,4 @@
  */
 
 #define FD_RESET_DELAY 20
+#endif

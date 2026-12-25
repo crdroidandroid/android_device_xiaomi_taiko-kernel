@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef __NETLINK_DIAG_H__
 #define __NETLINK_DIAG_H__
 
 #include <linux/types.h>
@@ -61,3 +62,4 @@ enum {
 #define NDIAG_FLAG_LISTEN_ALL_NSID	0x00000010
 #define NDIAG_FLAG_CAP_ACK		0x00000020
 
+#endif

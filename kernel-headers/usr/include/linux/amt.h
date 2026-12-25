@@ -2,6 +2,7 @@
 /*
  * Copyright (c) 2021 Taehee Yoo <ap420073@gmail.com>
  */
+#ifndef _AMT_H_
 #define _AMT_H_
 
 enum ifla_amt_mode {
@@ -58,3 +59,4 @@ enum {
 
 #define IFLA_AMT_MAX (__IFLA_AMT_MAX - 1)
 
+#endif /* _AMT_H_ */

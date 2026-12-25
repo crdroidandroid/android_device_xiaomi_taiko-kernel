@@ -35,6 +35,7 @@
  * SUCH DAMAGE.
  */
 
+#ifndef VIRTIO_GPU_HW_H
 #define VIRTIO_GPU_HW_H
 
 #include <linux/types.h>
@@ -455,3 +456,4 @@ struct virtio_gpu_resource_unmap_blob {
 	__le32 padding;
 };
 
+#endif

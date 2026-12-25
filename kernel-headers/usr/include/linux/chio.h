@@ -3,6 +3,7 @@
  * ioctl interface for the scsi media changer driver
  */
 
+#ifndef _LINUX_CHIO_H
 #define _LINUX_CHIO_H
 
 /* changer element types */
@@ -162,3 +163,4 @@ struct changer_set_voltag {
 #define CHIOSVOLTAG    _IOW('c',18,struct changer_set_voltag)
 #define CHIOGVPARAMS   _IOR('c',19,struct changer_vendor_params)
 
+#endif /* _LINUX_CHIO_H */

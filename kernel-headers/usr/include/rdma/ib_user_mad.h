@@ -32,6 +32,7 @@
  * SOFTWARE.
  */
 
+#ifndef IB_USER_MAD_H
 #define IB_USER_MAD_H
 
 #include <linux/types.h>
@@ -230,3 +231,4 @@ struct ib_user_mad_reg_req2 {
 	__u8	reserved[3];
 };
 
+#endif /* IB_USER_MAD_H */

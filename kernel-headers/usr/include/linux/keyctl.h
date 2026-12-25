@@ -10,6 +10,7 @@
  * 2 of the License, or (at your option) any later version.
  */
 
+#ifndef _LINUX_KEYCTL_H
 #define _LINUX_KEYCTL_H
 
 #include <linux/types.h>
@@ -73,7 +74,9 @@
 /* keyctl structures */
 struct keyctl_dh_params {
 	union {
+#ifndef __cplusplus
 		__s32 private;
+#endif
 		__s32 priv;
 	};
 	__s32 prime;
@@ -130,3 +133,4 @@ struct keyctl_pkey_params {
 #define KEYCTL_CAPS1_NS_KEY_TAG		0x02 /* Key indexing can include a namespace tag */
 #define KEYCTL_CAPS1_NOTIFICATIONS	0x04 /* Keys generate watchable notifications */
 
+#endif /*  _LINUX_KEYCTL_H */

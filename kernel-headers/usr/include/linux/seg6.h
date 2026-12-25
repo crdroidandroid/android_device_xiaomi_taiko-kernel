@@ -12,6 +12,7 @@
  *      2 of the License, or (at your option) any later version.
  */
 
+#ifndef _LINUX_SEG6_H
 #define _LINUX_SEG6_H
 
 #include <linux/types.h>
@@ -51,3 +52,4 @@ struct sr6_tlv {
 	__u8 data[0];
 };
 
+#endif

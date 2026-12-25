@@ -23,6 +23,7 @@
  * DEALINGS IN THE SOFTWARE.
  */
 
+#ifndef _LINUX_FIREWIRE_CDEV_H
 #define _LINUX_FIREWIRE_CDEV_H
 
 #include <linux/ioctl.h>
@@ -1175,3 +1176,4 @@ struct fw_cdev_receive_phy_packets {
 
 #define FW_CDEV_VERSION 3 /* Meaningless legacy macro; don't use it. */
 
+#endif /* _LINUX_FIREWIRE_CDEV_H */

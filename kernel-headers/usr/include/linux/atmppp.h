@@ -3,6 +3,7 @@
 
 /* Written 2000 by Mitchell Blank Jr */
 
+#ifndef _LINUX_ATMPPP_H
 #define _LINUX_ATMPPP_H
 
 #include <linux/atm.h>
@@ -21,3 +22,4 @@ struct atm_backend_ppp {
 	int		encaps;		/* PPPOATM_ENCAPS_* */
 };
 
+#endif	/* _LINUX_ATMPPP_H */

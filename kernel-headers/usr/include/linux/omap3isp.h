@@ -25,6 +25,7 @@
  * 02110-1301 USA
  */
 
+#ifndef OMAP3_ISP_USER_H
 #define OMAP3_ISP_USER_H
 
 #include <linux/types.h>
@@ -648,3 +649,4 @@ struct omap3isp_prev_update_config {
 	struct omap3isp_prev_gtables *gamma;
 };
 
+#endif	/* OMAP3_ISP_USER_H */

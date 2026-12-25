@@ -4,6 +4,7 @@
  *
  * Copyright(c) 2021 Intel Corporation. All rights reserved.
  */
+#ifndef __PFRUT_H__
 #define __PFRUT_H__
 
 #include <linux/ioctl.h>
@@ -259,3 +260,4 @@ struct pfrt_log_info {
  */
 #define PFRT_LOG_IOC_GET_DATA_INFO _IOR(PFRUT_IOCTL_MAGIC, 0x08, struct pfrt_log_data_info)
 
+#endif /* __PFRUT_H__ */

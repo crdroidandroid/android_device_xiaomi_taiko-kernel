@@ -17,8 +17,12 @@
  * Boston, MA 021110-1307, USA.
  */
 
+#ifndef _LINUX_BTRFS_H
 #define _LINUX_BTRFS_H
 
+#ifdef __cplusplus
+extern "C" {
+#endif
 
 #include <linux/types.h>
 #include <linux/ioctl.h>
@@ -1176,4 +1180,8 @@ enum btrfs_err_code {
 #define BTRFS_IOC_ENCODED_WRITE _IOW(BTRFS_IOCTL_MAGIC, 64, \
 				     struct btrfs_ioctl_encoded_io_args)
 
+#ifdef __cplusplus
+}
+#endif
 
+#endif /* _LINUX_BTRFS_H */

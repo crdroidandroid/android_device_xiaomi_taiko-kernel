@@ -1,5 +1,6 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
 
+#ifndef _LINUX_ZRAM_IOCTL_H
 #define _LINUX_ZRAM_IOCTL_H
 
 #include <linux/types.h>
@@ -67,4 +68,5 @@ struct zram_android_ioc_process_prefetch {
 
 #define ZRAM_ANDROID_IOC_GET_VERSION _IO(ZRAM_ANDROID_IOC_MAGIC, 4)
 
+#endif /* _LINUX_ZRAM_IOCTL_H */
 

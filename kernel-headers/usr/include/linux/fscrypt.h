@@ -5,6 +5,7 @@
  * These ioctls can be used on filesystems that support fscrypt.  See the
  * "User API" section of Documentation/filesystems/fscrypt.rst.
  */
+#ifndef _LINUX_FSCRYPT_H
 #define _LINUX_FSCRYPT_H
 
 #include <linux/ioctl.h>
@@ -194,3 +195,4 @@ struct fscrypt_get_key_status_arg {
 #define FS_KEY_DESC_PREFIX_SIZE		FSCRYPT_KEY_DESC_PREFIX_SIZE
 #define FS_MAX_KEY_SIZE			FSCRYPT_MAX_KEY_SIZE
 
+#endif /* _LINUX_FSCRYPT_H */

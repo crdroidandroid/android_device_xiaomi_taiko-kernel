@@ -5,6 +5,7 @@
  *
  *  Copyright (C) 2006   James Smart, Emulex Corporation
  */
+#ifndef SCSI_NETLINK_H
 #define SCSI_NETLINK_H
 
 #include <linux/netlink.h>
@@ -104,4 +105,5 @@ struct scsi_nl_host_vendor_msg {
 	(hdr)->msglen = mlen;					\
 	}
 
+#endif /* SCSI_NETLINK_H */
 

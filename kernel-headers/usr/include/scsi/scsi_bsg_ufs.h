@@ -5,6 +5,7 @@
  * Copyright (C) 2011-2013 Samsung India Software Operations
  * Copyright (C) 2018 Western Digital Corporation
  */
+#ifndef SCSI_BSG_UFS_H
 #define SCSI_BSG_UFS_H
 
 #include <asm/byteorder.h>
@@ -70,8 +71,15 @@ struct utp_upiu_header {
 			__u8 flags;
 			__u8 lun;
 			__u8 task_tag;
+#if defined(__BIG_ENDIAN)
 			__u8 iid: 4;
 			__u8 command_set_type: 4;
+#elif defined(__LITTLE_ENDIAN)
+			__u8 command_set_type: 4;
+			__u8 iid: 4;
+#else
+#error
+#endif
 			union {
 				__u8 tm_function;
 				__u8 query_function;
@@ -211,3 +219,4 @@ struct ufs_rpmb_reply {
 	struct ufs_bsg_reply bsg_reply;
 	struct ufs_ehs ehs_rsp;
 };
+#endif /* UFS_BSG_H */

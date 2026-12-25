@@ -3,6 +3,7 @@
  * Copyright (c) 2022-2023 Qualcomm Innovation Center, Inc. All rights reserved.
  */
 
+#ifndef _LINUX_GUNYAH_H
 #define _LINUX_GUNYAH_H
 
 /*
@@ -455,3 +456,4 @@ struct gunyah_auth_desc {
 };
 #define GH_VM_ANDROID_SET_AUTH_TYPE		_IOW(GH_ANDROID_IOCTL_TYPE, 0x16, \
 							struct gunyah_auth_desc)
+#endif

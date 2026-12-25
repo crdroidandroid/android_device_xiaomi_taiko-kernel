@@ -15,6 +15,7 @@
  *		as published by the Free Software Foundation; either version
  *		2 of the License, or (at your option) any later version.
  */
+#ifndef _LINUX_TCP_H
 #define _LINUX_TCP_H
 
 #include <linux/types.h>
@@ -26,6 +27,7 @@ struct tcphdr {
 	__be16	dest;
 	__be32	seq;
 	__be32	ack_seq;
+#if defined(__LITTLE_ENDIAN_BITFIELD)
 	__u16	res1:4,
 		doff:4,
 		fin:1,
@@ -36,6 +38,20 @@ struct tcphdr {
 		urg:1,
 		ece:1,
 		cwr:1;
+#elif defined(__BIG_ENDIAN_BITFIELD)
+	__u16	doff:4,
+		res1:4,
+		cwr:1,
+		ece:1,
+		urg:1,
+		ack:1,
+		psh:1,
+		rst:1,
+		syn:1,
+		fin:1;
+#else
+#error	"Adjust your <asm/byteorder.h> defines"
+#endif
 	__be16	window;
 	__sum16	check;
 	__be16	urg_ptr;
@@ -469,3 +485,4 @@ struct tcp_zerocopy_receive {
 	__u32 msg_flags;
 	__u32 reserved; /* set to 0 for now */
 };
+#endif /* _LINUX_TCP_H */

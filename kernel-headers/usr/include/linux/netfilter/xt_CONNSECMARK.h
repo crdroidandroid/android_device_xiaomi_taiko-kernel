@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _XT_CONNSECMARK_H_target
 #define _XT_CONNSECMARK_H_target
 
 #include <linux/types.h>
@@ -12,3 +13,4 @@ struct xt_connsecmark_target_info {
 	__u8 mode;
 };
 
+#endif /*_XT_CONNSECMARK_H_target */

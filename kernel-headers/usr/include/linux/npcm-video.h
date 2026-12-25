@@ -5,6 +5,7 @@
  * Copyright (C) 2022 Nuvoton Technologies
  */
 
+#ifndef _LINUX_NPCM_VIDEO_H
 #define _LINUX_NPCM_VIDEO_H
 
 #include <linux/v4l2-controls.h>
@@ -37,3 +38,4 @@ enum v4l2_npcm_capture_mode {
  */
 #define V4L2_CID_NPCM_RECT_COUNT	(V4L2_CID_USER_NPCM_BASE + 1)
 
+#endif /* _LINUX_NPCM_VIDEO_H */

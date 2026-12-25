@@ -1,5 +1,6 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
 /* Copyright (c) 2022/23 Siemens Mobility GmbH */
+#ifndef _LINUX_GSMMUX_H
 #define _LINUX_GSMMUX_H
 
 #include <linux/const.h>
@@ -144,3 +145,4 @@ struct gsm_dlci_config {
 #define GSMIOC_GETCONF_DLCI	_IOWR('G', 7, struct gsm_dlci_config)
 #define GSMIOC_SETCONF_DLCI	_IOW('G', 8, struct gsm_dlci_config)
 
+#endif

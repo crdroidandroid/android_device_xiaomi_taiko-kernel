@@ -2,6 +2,7 @@
 /* industrial I/O buffer definitions needed both in and out of kernel
  */
 
+#ifndef _IIO_BUFFER_H_
 #define _IIO_BUFFER_H_
 
 #include <linux/types.h>
@@ -28,3 +29,4 @@ struct iio_dmabuf {
 #define IIO_BUFFER_DMABUF_DETACH_IOCTL		_IOW('i', 0x93, int)
 #define IIO_BUFFER_DMABUF_ENQUEUE_IOCTL		_IOW('i', 0x94, struct iio_dmabuf)
 
+#endif /* _IIO_BUFFER_H_ */

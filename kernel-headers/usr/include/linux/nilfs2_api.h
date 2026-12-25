@@ -10,6 +10,7 @@
  * (at your option) any later version.
  */
 
+#ifndef _LINUX_NILFS2_API_H
 #define _LINUX_NILFS2_API_H
 
 #include <linux/types.h>
@@ -289,3 +290,4 @@ struct nilfs_bdesc {
 #define NILFS_IOCTL_SET_SUINFO						\
 	_IOW(NILFS_IOCTL_IDENT, 0x8D, struct nilfs_argv)
 
+#endif /* _LINUX_NILFS2_API_H */

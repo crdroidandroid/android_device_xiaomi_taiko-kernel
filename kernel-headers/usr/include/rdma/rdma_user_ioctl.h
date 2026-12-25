@@ -31,6 +31,7 @@
  * SOFTWARE.
  */
 
+#ifndef RDMA_USER_IOCTL_H
 #define RDMA_USER_IOCTL_H
 
 #include <rdma/ib_user_mad.h>
@@ -81,3 +82,4 @@
 /* get the version of the user cdev */
 #define HFI1_IOCTL_GET_VERS		_IOR(RDMA_IOCTL_MAGIC,  0xEE, int)
 
+#endif /* RDMA_USER_IOCTL_H */

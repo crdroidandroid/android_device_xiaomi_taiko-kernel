@@ -10,6 +10,7 @@
  * Firmware file format .
  */
 
+#ifndef __INCLUDE_UAPI_SOF_FW_H__
 #define __INCLUDE_UAPI_SOF_FW_H__
 
 #include <linux/types.h>
@@ -76,3 +77,4 @@ struct snd_sof_fw_header {
 	__u32 abi;		/* version of header format */
 } __attribute__((packed));
 
+#endif

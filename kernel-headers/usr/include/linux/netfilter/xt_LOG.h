@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _XT_LOG_H
 #define _XT_LOG_H
 
 /* make sure not to change this without changing nf_log.h:NF_LOG_* (!) */
@@ -16,3 +17,4 @@ struct xt_log_info {
 	char prefix[30];
 };
 
+#endif /* _XT_LOG_H */

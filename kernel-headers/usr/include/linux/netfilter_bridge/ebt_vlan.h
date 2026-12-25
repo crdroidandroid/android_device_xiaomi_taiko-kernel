@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef __LINUX_BRIDGE_EBT_VLAN_H
 #define __LINUX_BRIDGE_EBT_VLAN_H
 
 #include <linux/types.h>
@@ -19,3 +20,4 @@ struct ebt_vlan_info {
 				   bit 2=1 - inversed Pirority arg */
 };
 
+#endif

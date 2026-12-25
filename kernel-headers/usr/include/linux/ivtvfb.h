@@ -19,6 +19,7 @@
     Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA  02111-1307  USA
  */
 
+#ifndef __LINUX_IVTVFB_H__
 #define __LINUX_IVTVFB_H__
 
 
@@ -34,3 +35,4 @@ struct ivtvfb_dma_frame {
 
 #define IVTVFB_IOC_DMA_FRAME 	_IOW('V', BASE_VIDIOC_PRIVATE+0, struct ivtvfb_dma_frame)
 
+#endif

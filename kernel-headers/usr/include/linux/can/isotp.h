@@ -41,6 +41,7 @@
  * DAMAGE.
  */
 
+#ifndef _CAN_ISOTP_H
 #define _CAN_ISOTP_H
 
 #include <linux/types.h>
@@ -179,3 +180,4 @@ struct can_isotp_ll_options {
  */
 #define CAN_ISOTP_FRAME_TXTIME_ZERO	0xFFFFFFFF
 
+#endif /* !_UAPI_CAN_ISOTP_H */

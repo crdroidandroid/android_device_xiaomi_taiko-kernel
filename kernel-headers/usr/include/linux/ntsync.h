@@ -5,6 +5,7 @@
  * Copyright (C) 2021-2022 Elizabeth Figura <zfigura@codeweavers.com>
  */
 
+#ifndef __LINUX_NTSYNC_H
 #define __LINUX_NTSYNC_H
 
 #include <linux/types.h>
@@ -19,3 +20,4 @@ struct ntsync_sem_args {
 
 #define NTSYNC_IOC_SEM_POST		_IOWR('N', 0x81, __u32)
 
+#endif

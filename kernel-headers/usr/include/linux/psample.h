@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef __UAPI_PSAMPLE_H
 #define __UAPI_PSAMPLE_H
 
 enum {
@@ -67,3 +68,4 @@ enum psample_tunnel_key_attr {
 #define PSAMPLE_GENL_NAME "psample"
 #define PSAMPLE_GENL_VERSION 1
 
+#endif

@@ -35,6 +35,7 @@
  * POSSIBILITY OF SUCH DAMAGE.
  */
 
+#ifndef _LINUX_TIPC_CONFIG_H_
 #define _LINUX_TIPC_CONFIG_H_
 
 #include <linux/types.h>
@@ -168,7 +169,9 @@
 #define TIPC_DEF_LINK_TOL 1500
 #define TIPC_MAX_LINK_TOL 30000
 
+#if (TIPC_MIN_LINK_TOL < 16)
 #error "TIPC_MIN_LINK_TOL is too small (abort limit may be NaN)"
+#endif
 
 /*
  * Link window limits (min, default, max), in packets
@@ -407,3 +410,4 @@ static __inline__ int TCM_SET(void *msg, __u16 cmd, __u16 flags,
 	return TCM_SPACE(data_len);
 }
 
+#endif

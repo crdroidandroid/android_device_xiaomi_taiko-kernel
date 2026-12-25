@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+#ifndef _LINUX_RSEQ_H
 #define _LINUX_RSEQ_H
 
 /*
@@ -153,3 +154,4 @@ struct rseq {
 	char end[];
 } __attribute__((aligned(4 * sizeof(__u64))));
 
+#endif /* _LINUX_RSEQ_H */

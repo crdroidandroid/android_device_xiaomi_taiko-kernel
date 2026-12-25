@@ -3,6 +3,7 @@
  * Copyright (c) 2016, Jamal Hadi Salim
  */
 
+#ifndef __LINUX_TC_SKBMOD_H
 #define __LINUX_TC_SKBMOD_H
 
 #include <linux/pkt_cls.h>
@@ -30,3 +31,4 @@ enum {
 };
 #define TCA_SKBMOD_MAX (__TCA_SKBMOD_MAX - 1)
 
+#endif

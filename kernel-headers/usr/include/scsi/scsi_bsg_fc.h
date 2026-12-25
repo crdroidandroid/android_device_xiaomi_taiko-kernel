@@ -5,6 +5,7 @@
  *  Copyright (C) 2008   James Smart, Emulex Corporation
  */
 
+#ifndef SCSI_BSG_FC_H
 #define SCSI_BSG_FC_H
 
 #include <linux/types.h>
@@ -303,4 +304,5 @@ struct fc_bsg_reply {
 };
 
 
+#endif /* SCSI_BSG_FC_H */
 

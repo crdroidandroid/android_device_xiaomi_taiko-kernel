@@ -3,6 +3,7 @@
  * Copyright 2018-2024 Amazon.com, Inc. or its affiliates. All rights reserved.
  */
 
+#ifndef EFA_ABI_USER_H
 #define EFA_ABI_USER_H
 
 #include <linux/types.h>
@@ -159,3 +160,4 @@ enum efa_mr_methods {
 	EFA_IB_METHOD_MR_QUERY = (1U << UVERBS_ID_NS_SHIFT),
 };
 
+#endif /* EFA_ABI_USER_H */

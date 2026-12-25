@@ -42,6 +42,7 @@
  * DAMAGE.
  */
 
+#ifndef _CAN_GW_H
 #define _CAN_GW_H
 
 #include <linux/types.h>
@@ -218,3 +219,4 @@ enum {
  *         Beware of sending unpacked or aligned structs!
  */
 
+#endif /* !_UAPI_CAN_GW_H */

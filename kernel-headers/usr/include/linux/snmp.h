@@ -5,6 +5,7 @@
  * Author: Hideaki YOSHIFUJI <yoshfuji@linux-ipv6.org>
  */
 
+#ifndef _LINUX_SNMP_H
 #define _LINUX_SNMP_H
 
 /* ipstats mib definitions */
@@ -360,3 +361,4 @@ enum
 	__LINUX_MIB_TLSMAX
 };
 
+#endif	/* _LINUX_SNMP_H */

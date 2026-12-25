@@ -4,6 +4,7 @@
  * Copyright (C) 2017 Rockchip Electronics Co., Ltd.
  */
 
+#ifndef _RKISP1_CONFIG_H
 #define _RKISP1_CONFIG_H
 
 #include <linux/types.h>
@@ -1573,3 +1574,4 @@ struct rkisp1_ext_params_cfg {
 	__u8 data[RKISP1_EXT_PARAMS_MAX_SIZE];
 };
 
+#endif /* _RKISP1_CONFIG_H */

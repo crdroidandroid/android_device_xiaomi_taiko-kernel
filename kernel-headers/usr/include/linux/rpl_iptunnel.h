@@ -6,6 +6,7 @@
  *  (C) 2020 Alexander Aring <alex.aring@gmail.com>
  */
 
+#ifndef _LINUX_RPL_IPTUNNEL_H
 #define _LINUX_RPL_IPTUNNEL_H
 
 enum {
@@ -17,3 +18,4 @@ enum {
 
 #define RPL_IPTUNNEL_SRH_SIZE(srh) (((srh)->hdrlen + 1) << 3)
 
+#endif

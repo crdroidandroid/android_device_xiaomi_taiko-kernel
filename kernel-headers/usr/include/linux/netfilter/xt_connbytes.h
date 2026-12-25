@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _XT_CONNBYTES_H
 #define _XT_CONNBYTES_H
 
 #include <linux/types.h>
@@ -23,3 +24,4 @@ struct xt_connbytes_info {
 	__u8 what;		/* ipt_connbytes_what */
 	__u8 direction;	/* ipt_connbytes_direction */
 };
+#endif

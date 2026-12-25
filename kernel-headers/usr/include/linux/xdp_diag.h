@@ -4,6 +4,7 @@
  * Copyright(c) 2019 Intel Corporation.
  */
 
+#ifndef _LINUX_XDP_DIAG_H
 #define _LINUX_XDP_DIAG_H
 
 #include <linux/types.h>
@@ -79,3 +80,4 @@ struct xdp_diag_stats {
 	__u64	n_tx_ring_empty;
 };
 
+#endif /* _LINUX_XDP_DIAG_H */

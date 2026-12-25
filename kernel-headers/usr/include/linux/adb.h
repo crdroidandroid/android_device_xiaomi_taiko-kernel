@@ -2,6 +2,7 @@
 /*
  * Definitions for ADB (Apple Desktop Bus) support.
  */
+#ifndef __ADB_H
 #define __ADB_H
 
 /* ADB commands */
@@ -41,3 +42,4 @@
 #define ADB_QUERY_GETDEVINFO	1
 
 
+#endif /* __ADB_H */

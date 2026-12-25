@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _XT_ADDRTYPE_H
 #define _XT_ADDRTYPE_H
 
 #include <linux/types.h>
@@ -41,3 +42,4 @@ struct xt_addrtype_info {
 	__u32	invert_dest;
 };
 
+#endif

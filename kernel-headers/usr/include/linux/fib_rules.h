@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef __LINUX_FIB_RULES_H
 #define __LINUX_FIB_RULES_H
 
 #include <linux/types.h>
@@ -87,3 +88,4 @@ enum {
 
 #define FR_ACT_MAX (__FR_ACT_MAX - 1)
 
+#endif

@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _LINUX_SOUND_H
 #define _LINUX_SOUND_H
 
 /*
@@ -28,3 +29,4 @@
 #define SND_DEV_ADMMIDI		14	/* Like /dev/dmmidi (onsolete) */
 
 
+#endif /* _LINUX_SOUND_H */

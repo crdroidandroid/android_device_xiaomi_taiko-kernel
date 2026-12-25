@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _SMC_DIAG_H_
 #define _SMC_DIAG_H_
 
 #include <linux/types.h>
@@ -110,3 +111,4 @@ struct smcd_diag_dmbinfo {		/* SMC-D Socket internals */
 	__aligned_u64	my_gid_ext;	/* My GID (extended part) */
 };
 
+#endif /* _SMC_DIAG_H_ */

@@ -6,6 +6,7 @@ on whether they contain certain headers */
  * Rewritten by: Andras Kis-Szabo <kisza@sch.bme.hu> */
 
 
+#ifndef __IPV6HEADER_H
 #define __IPV6HEADER_H
 
 #include <linux/types.h>
@@ -25,3 +26,4 @@ struct ip6t_ipv6header_info {
 #define MASK_NONE       2
 #define MASK_PROTO      1
 
+#endif /* __IPV6HEADER_H */

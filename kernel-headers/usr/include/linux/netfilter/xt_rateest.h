@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _XT_RATEEST_MATCH_H
 #define _XT_RATEEST_MATCH_H
 
 #include <linux/types.h>
@@ -35,3 +36,4 @@ struct xt_rateest_match_info {
 	struct xt_rateest	*est2 __attribute__((aligned(8)));
 };
 
+#endif /* _XT_RATEEST_MATCH_H */

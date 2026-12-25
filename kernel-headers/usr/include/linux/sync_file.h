@@ -9,6 +9,7 @@
  *
  */
 
+#ifndef _LINUX_SYNC_H
 #define _LINUX_SYNC_H
 
 #include <linux/ioctl.h>
@@ -109,3 +110,4 @@ struct sync_set_deadline {
 #define SYNC_IOC_FILE_INFO	_IOWR(SYNC_IOC_MAGIC, 4, struct sync_file_info)
 #define SYNC_IOC_SET_DEADLINE	_IOW(SYNC_IOC_MAGIC, 5, struct sync_set_deadline)
 
+#endif /* _LINUX_SYNC_H */

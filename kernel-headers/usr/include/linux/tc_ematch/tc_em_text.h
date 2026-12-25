@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef __LINUX_TC_EM_TEXT_H
 #define __LINUX_TC_EM_TEXT_H
 
 #include <linux/types.h>
@@ -16,3 +17,4 @@ struct tcf_em_text {
 	__u8		pad;
 };
 
+#endif

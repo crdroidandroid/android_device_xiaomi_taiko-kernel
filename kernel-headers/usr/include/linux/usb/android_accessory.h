@@ -6,6 +6,7 @@
  *
  */
 
+#ifndef _ANDROID_ACCESSORY_H
 #define _ANDROID_ACCESSORY_H
 
 /* Use Google Vendor ID when in accessory mode */
@@ -136,3 +137,4 @@
 /* returns audio mode (set via the ACCESSORY_SET_AUDIO_MODE control request) */
 #define ACCESSORY_GET_AUDIO_MODE            _IO('M', 8)
 
+#endif /* _ANDROID__ACCESSORY_H */

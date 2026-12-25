@@ -4,8 +4,12 @@
  *		     Creative Labs, Inc.
  *  Definitions for EMU10K1 (SB Live!) chips
  */
+#ifndef __SOUND_EMU10K1_H
 #define __SOUND_EMU10K1_H
 
+#ifdef __linux__
+#include <linux/types.h>
+#endif
 
 /*
  * ---- FX8010 ----
@@ -410,3 +414,4 @@ struct snd_emu10k1_fx8010_pcm_rec {
 #define SNDRV_EMU10K1_IOCTL_SINGLE_STEP	_IOW ('H', 0x83, int)
 #define SNDRV_EMU10K1_IOCTL_DBG_READ	_IOR ('H', 0x84, int)
 
+#endif /* __SOUND_EMU10K1_H */

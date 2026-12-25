@@ -44,6 +44,7 @@
  * OF THE POSSIBILITY OF SUCH DAMAGE.
  */
 
+#ifndef __VMW_PVRDMA_ABI_H__
 #define __VMW_PVRDMA_ABI_H__
 
 #include <linux/types.h>
@@ -306,3 +307,4 @@ struct pvrdma_cqe {
 	__u8 reserved2[6]; /* Pad to next power of 2 (64). */
 };
 
+#endif /* __VMW_PVRDMA_ABI_H__ */

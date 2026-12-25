@@ -5,6 +5,7 @@
  * License terms: GNU General Public License (GPL) version 2
  */
 
+#ifndef IF_CAIF_H_
 #define IF_CAIF_H_
 #include <linux/sockios.h>
 #include <linux/types.h>
@@ -31,3 +32,4 @@ enum ifla_caif {
 };
 #define	IFLA_CAIF_MAX (__IFLA_CAIF_MAX-1)
 
+#endif /*IF_CAIF_H_*/

@@ -30,6 +30,7 @@
  * CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
  * SOFTWARE.
  */
+#ifndef __QEDR_USER_H__
 #define __QEDR_USER_H__
 
 #include <linux/types.h>
@@ -170,3 +171,4 @@ struct qedr_user_db_rec {
 	__aligned_u64 db_data; /* doorbell data */
 };
 
+#endif /* __QEDR_USER_H__ */

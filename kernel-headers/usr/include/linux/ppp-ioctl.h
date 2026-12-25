@@ -8,6 +8,7 @@
  *  modify it under the terms of the GNU General Public License
  *  version 2 as published by the Free Software Foundation.
  */
+#ifndef _PPP_IOCTL_H
 #define _PPP_IOCTL_H
 
 #include <linux/types.h>
@@ -121,3 +122,4 @@ struct pppol2tp_ioc_stats {
 #define SIOCGPPPVER     (SIOCDEVPRIVATE + 1)	/* NEVER change this!! */
 #define SIOCGPPPCSTATS  (SIOCDEVPRIVATE + 2)
 
+#endif /* _PPP_IOCTL_H */

@@ -18,6 +18,7 @@
  * Author: Lucy Liu <lucy.liu@intel.com>
  */
 
+#ifndef __LINUX_DCBNL_H__
 #define __LINUX_DCBNL_H__
 
 #include <linux/types.h>
@@ -775,3 +776,4 @@ enum dcbnl_featcfg_attrs {
 	DCB_FEATCFG_ATTR_MAX = __DCB_FEATCFG_ATTR_ENUM_MAX - 1,
 };
 
+#endif /* __LINUX_DCBNL_H__ */

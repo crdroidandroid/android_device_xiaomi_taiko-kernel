@@ -4,6 +4,7 @@
 /* Written 1995-2000 by Werner Almesberger, EPFL LRC/ICA */
  
 
+#ifndef _LINUX_ATMSVC_H
 #define _LINUX_ATMSVC_H
 
 #include <linux/atmapi.h>
@@ -52,3 +53,4 @@ struct atmsvc_msg {
   (tp).max_pcr && (tp).max_pcr != ATM_MAX_PCR ? (tp).max_pcr : \
   (tp).min_pcr ? (tp).min_pcr : ATM_MAX_PCR)
 
+#endif

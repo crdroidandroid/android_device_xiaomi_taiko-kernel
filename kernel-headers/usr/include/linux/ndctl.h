@@ -10,6 +10,7 @@
  * FOR A PARTICULAR PURPOSE.  See the GNU Lesser General Public License for
  * more details.
  */
+#ifndef __NDCTL_H__
 #define __NDCTL_H__
 
 #include <linux/types.h>
@@ -251,3 +252,4 @@ struct nd_cmd_pkg {
 #define ND_IOCTL_CALL			_IOWR(ND_IOCTL, ND_CMD_CALL,\
 					struct nd_cmd_pkg)
 
+#endif /* __NDCTL_H__ */

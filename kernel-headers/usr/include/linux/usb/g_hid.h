@@ -1,5 +1,6 @@
 /* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
 
+#ifndef __UAPI_LINUX_USB_G_HID_H
 #define __UAPI_LINUX_USB_G_HID_H
 
 #include <linux/types.h>
@@ -36,3 +37,4 @@ struct usb_hidg_report {
 #define GADGET_HID_READ_GET_REPORT_ID   _IOR('g', 0x41, __u8)
 #define GADGET_HID_WRITE_GET_REPORT     _IOW('g', 0x42, struct usb_hidg_report)
 
+#endif /* __UAPI_LINUX_USB_G_HID_H */

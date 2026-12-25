@@ -15,6 +15,7 @@
  * along with this program; if not, write to the Free Software Foundation,
  * Inc.,  51 Franklin St, Fifth Floor, Boston, MA  02110-1301  USA
  */
+#ifndef _LINUX_DQBLK_XFS_H
 #define _LINUX_DQBLK_XFS_H
 
 #include <linux/types.h>
@@ -224,3 +225,4 @@ struct fs_quota_statv {
 	__u64			qs_pad2[7];	/* for future proofing */
 };
 
+#endif	/* _LINUX_DQBLK_XFS_H */

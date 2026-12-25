@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _LINUX_ELF_H
 #define _LINUX_ELF_H
 
 #include <linux/types.h>
@@ -363,7 +364,9 @@ typedef struct elf64_shdr {
 #define ELFOSABI_NONE	0
 #define ELFOSABI_LINUX	3
 
+#ifndef ELF_OSABI
 #define ELF_OSABI ELFOSABI_NONE
+#endif
 
 /*
  * Notes used in ET_CORE. Architectures export some of the arch register sets
@@ -478,3 +481,4 @@ typedef struct elf64_note {
 /* Bits for GNU_PROPERTY_AARCH64_FEATURE_1_BTI */
 #define GNU_PROPERTY_AARCH64_FEATURE_1_BTI	(1U << 0)
 
+#endif /* _LINUX_ELF_H */

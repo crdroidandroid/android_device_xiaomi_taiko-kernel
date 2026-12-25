@@ -12,12 +12,15 @@
 
 #include <linux/libc-compat.h>
 
+#ifndef _LINUX_XATTR_H
 #define _LINUX_XATTR_H
 
+#if __UAPI_DEF_XATTR
 #define __USE_KERNEL_XATTR_DEFS
 
 #define XATTR_CREATE	0x1	/* set value, fail if attr already exists */
 #define XATTR_REPLACE	0x2	/* set value, fail if attr does not exist */
+#endif
 
 /* Namespaces */
 #define XATTR_OS2_PREFIX "os2."
@@ -79,3 +82,4 @@
 #define XATTR_NAME_POSIX_ACL_DEFAULT XATTR_SYSTEM_PREFIX XATTR_POSIX_ACL_DEFAULT
 
 
+#endif /* _LINUX_XATTR_H */

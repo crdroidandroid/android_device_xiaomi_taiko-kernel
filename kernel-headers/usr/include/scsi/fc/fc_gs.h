@@ -5,6 +5,7 @@
  * Maintained at www.Open-FCoE.org
  */
 
+#ifndef _FC_GS_H_
 #define	_FC_GS_H_
 
 #include <linux/types.h>
@@ -80,3 +81,4 @@ enum fc_ct_explan {
 	/* definitions not complete */
 };
 
+#endif /* _FC_GS_H_ */

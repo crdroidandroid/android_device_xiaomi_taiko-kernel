@@ -1,10 +1,13 @@
 /* SPDX-License-Identifier: MIT */
 /* Copyright (C) 2023 Collabora ltd. */
+#ifndef _PANTHOR_DRM_H_
 #define _PANTHOR_DRM_H_
 
 #include "drm.h"
 
+#if defined(__cplusplus)
 extern "C" {
+#endif
 
 /**
  * DOC: Introduction
@@ -959,5 +962,8 @@ struct drm_panthor_tiler_heap_destroy {
 	__u32 pad;
 };
 
+#if defined(__cplusplus)
 }
+#endif
 
+#endif /* _PANTHOR_DRM_H_ */

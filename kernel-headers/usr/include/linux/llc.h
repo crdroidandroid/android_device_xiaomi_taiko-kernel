@@ -11,6 +11,7 @@
  *
  * See the GNU General Public License for more details.
  */
+#ifndef __LINUX_LLC_H
 #define __LINUX_LLC_H
 
 #include <linux/socket.h>
@@ -82,3 +83,4 @@ struct llc_pktinfo {
 	unsigned char lpi_mac[IFHWADDRLEN];
 };
 
+#endif /* __LINUX_LLC_H */

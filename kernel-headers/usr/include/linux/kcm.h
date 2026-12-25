@@ -12,6 +12,7 @@
  * multiplexor.
  */
 
+#ifndef KCM_KERNEL_H
 #define KCM_KERNEL_H
 
 struct kcm_attach {
@@ -36,4 +37,5 @@ struct kcm_clone {
 /* Socket options */
 #define KCM_RECV_DISABLE	1
 
+#endif
 

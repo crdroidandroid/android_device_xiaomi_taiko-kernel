@@ -1,5 +1,6 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
 
+#ifndef __QCOM_FASTRPC_H__
 #define __QCOM_FASTRPC_H__
 
 #include <linux/types.h>
@@ -139,3 +140,4 @@ struct fastrpc_ioctl_capability {
 	__u32 reserved[4];
 };
 
+#endif /* __QCOM_FASTRPC_H__ */

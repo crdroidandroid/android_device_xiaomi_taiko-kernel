@@ -3,6 +3,7 @@
  * Copyright (c) 2016, Linaro Ltd.
  */
 
+#ifndef _RPMSG_H_
 #define _RPMSG_H_
 
 #include <linux/ioctl.h>
@@ -52,3 +53,4 @@ struct rpmsg_endpoint_info {
  */
 #define RPMSG_SET_INCOMING_FLOWCONTROL _IOR(0xb5, 0x6, int)
 
+#endif

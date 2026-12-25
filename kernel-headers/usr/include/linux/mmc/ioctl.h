@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef LINUX_MMC_IOCTL_H
 #define LINUX_MMC_IOCTL_H
 
 #include <linux/types.h>
@@ -75,3 +76,4 @@ struct mmc_ioc_multi_cmd {
  */
 #define MMC_IOC_MAX_BYTES  (512L * 1024)
 #define MMC_IOC_MAX_CMDS    255
+#endif /* LINUX_MMC_IOCTL_H */

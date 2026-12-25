@@ -10,6 +10,7 @@
  * it under the terms of the GNU General Public License version 2,
  * as published by the Free Software Foundation.
  */
+#ifndef _LINUX_SELINUX_NETLINK_H
 #define _LINUX_SELINUX_NETLINK_H
 
 #include <linux/types.h>
@@ -45,3 +46,4 @@ struct selnl_msg_policyload {
 	__u32	seqno;
 };
 
+#endif /* _LINUX_SELINUX_NETLINK_H */

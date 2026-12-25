@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _NF_CONNTRACK_SCTP_H
 #define _NF_CONNTRACK_SCTP_H
 /* SCTP tracking. */
 
@@ -18,3 +19,4 @@ enum sctp_conntrack {
 	SCTP_CONNTRACK_MAX
 };
 
+#endif /* _NF_CONNTRACK_SCTP_H */

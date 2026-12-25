@@ -1,5 +1,6 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
 
+#ifndef __SND_AR_TOKENS_H__
 #define __SND_AR_TOKENS_H__
 
 #define APM_SUB_GRAPH_PERF_MODE_LOW_POWER	0x1
@@ -231,3 +232,4 @@ enum ar_event_types {
 #define AR_TKN_U32_MODULE_LOG_TAP_POINT_ID	260
 #define AR_TKN_U32_MODULE_LOG_MODE		261
 
+#endif /* __SND_AR_TOKENS_H__ */

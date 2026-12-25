@@ -6,6 +6,7 @@
  *
  *   Copyright (c) 2023 by Geoffrey D. Bennett <g at b4.vu>
  */
+#ifndef __UAPI_SOUND_SCARLETT2_H
 #define __UAPI_SOUND_SCARLETT2_H
 
 #include <linux/types.h>
@@ -50,3 +51,4 @@ struct scarlett2_flash_segment_erase_progress {
 #define SCARLETT2_IOCTL_GET_ERASE_PROGRESS \
 	_IOR('S', 0x64, struct scarlett2_flash_segment_erase_progress)
 
+#endif /* __UAPI_SOUND_SCARLETT2_H */

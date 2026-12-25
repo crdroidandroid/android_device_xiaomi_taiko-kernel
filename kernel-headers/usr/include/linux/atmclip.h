@@ -4,6 +4,7 @@
 /* Written 1995-1998 by Werner Almesberger, EPFL LRC/ICA */
  
 
+#ifndef LINUX_ATMCLIP_H
 #define LINUX_ATMCLIP_H
 
 #include <linux/sockios.h>
@@ -18,3 +19,4 @@
 
 #define	SIOCMKCLIP	_IO('a',ATMIOC_CLIP)	/* create IP interface */
 
+#endif

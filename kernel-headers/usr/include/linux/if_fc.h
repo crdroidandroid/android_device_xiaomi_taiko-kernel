@@ -18,6 +18,7 @@
  *		as published by the Free Software Foundation; either version
  *		2 of the License, or (at your option) any later version.
  */
+#ifndef _LINUX_IF_FC_H
 #define _LINUX_IF_FC_H
 
 #include <linux/types.h>
@@ -48,3 +49,4 @@ struct fcllc {
 	__be16 ethertype;		/* ether type field */
 };
 
+#endif	/* _LINUX_IF_FC_H */

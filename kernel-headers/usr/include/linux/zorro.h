@@ -9,6 +9,7 @@
  *  for more details.
  */
 
+#ifndef _LINUX_ZORRO_H
 #define _LINUX_ZORRO_H
 
 #include <linux/types.h>
@@ -110,3 +111,4 @@ struct ConfigDev {
 
 #define ZORRO_NUM_AUTO		16
 
+#endif /* _LINUX_ZORRO_H */

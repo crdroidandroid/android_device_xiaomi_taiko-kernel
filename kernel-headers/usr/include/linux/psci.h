@@ -9,6 +9,7 @@
  * Author: Anup Patel <anup.patel@linaro.org>
  */
 
+#ifndef _LINUX_PSCI_H
 #define _LINUX_PSCI_H
 
 /*
@@ -133,3 +134,4 @@
 #define PSCI_RET_DISABLED			-8
 #define PSCI_RET_INVALID_ADDRESS		-9
 
+#endif /* _LINUX_PSCI_H */

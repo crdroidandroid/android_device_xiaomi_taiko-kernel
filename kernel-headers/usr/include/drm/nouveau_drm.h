@@ -22,13 +22,16 @@
  * OTHER DEALINGS IN THE SOFTWARE.
  */
 
+#ifndef __NOUVEAU_DRM_H__
 #define __NOUVEAU_DRM_H__
 
 #define DRM_NOUVEAU_EVENT_NVIF                                       0x80000000
 
 #include "drm.h"
 
+#if defined(__cplusplus)
 extern "C" {
+#endif
 
 #define NOUVEAU_GETPARAM_PCI_VENDOR      3
 #define NOUVEAU_GETPARAM_PCI_DEVICE      4
@@ -510,5 +513,8 @@ struct drm_nouveau_svm_bind {
 #define DRM_IOCTL_NOUVEAU_VM_INIT            DRM_IOWR(DRM_COMMAND_BASE + DRM_NOUVEAU_VM_INIT, struct drm_nouveau_vm_init)
 #define DRM_IOCTL_NOUVEAU_VM_BIND            DRM_IOWR(DRM_COMMAND_BASE + DRM_NOUVEAU_VM_BIND, struct drm_nouveau_vm_bind)
 #define DRM_IOCTL_NOUVEAU_EXEC               DRM_IOWR(DRM_COMMAND_BASE + DRM_NOUVEAU_EXEC, struct drm_nouveau_exec)
+#if defined(__cplusplus)
 }
+#endif
 
+#endif /* __NOUVEAU_DRM_H__ */

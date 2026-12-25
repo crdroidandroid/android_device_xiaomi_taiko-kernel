@@ -6,6 +6,7 @@
  *          Amadeusz Slawinski <amadeuszx.slawinski@linux.intel.com>
  */
 
+#ifndef __UAPI_SOUND_INTEL_AVS_TOKENS_H
 #define __UAPI_SOUND_INTEL_AVS_TOKENS_H
 
 enum avs_tplg_token {
@@ -135,3 +136,4 @@ enum avs_tplg_token {
 	AVS_TKN_INIT_CONFIG_LENGTH_U32			= 2403,
 };
 
+#endif

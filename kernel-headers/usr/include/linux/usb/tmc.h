@@ -14,6 +14,7 @@
  * usbtmc kernel driver that userspace needs to know about.
  */
 
+#ifndef __LINUX_USB_TMC_H
 #define __LINUX_USB_TMC_H
 
 #include <linux/types.h>   /* __u8 etc */
@@ -120,3 +121,4 @@ struct usbtmc_message {
 #define USBTMC488_CAPABILITY_SR1             64
 #define USBTMC488_CAPABILITY_FULL_SCPI       128
 
+#endif

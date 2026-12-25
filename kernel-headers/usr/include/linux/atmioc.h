@@ -10,6 +10,7 @@
  */
 
 
+#ifndef _LINUX_ATMIOC_H
 #define _LINUX_ATMIOC_H
 
 #include <asm/ioctl.h>
@@ -38,3 +39,4 @@
 #define	ATMIOC_SPECIAL	  0xf0 /* Special-purpose controls, globally unique */
 #define	ATMIOC_SPECIAL_END 0xff
 
+#endif

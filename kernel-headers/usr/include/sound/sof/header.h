@@ -6,6 +6,7 @@
  * Copyright(c) 2018 Intel Corporation
  */
 
+#ifndef __INCLUDE_UAPI_SOUND_SOF_USER_HEADER_H__
 #define __INCLUDE_UAPI_SOUND_SOF_USER_HEADER_H__
 
 #include <linux/types.h>
@@ -66,3 +67,4 @@ struct sof_manifest {
 	struct sof_manifest_tlv items[];
 };
 
+#endif

@@ -8,6 +8,7 @@
  * Public License (GPL)
  */
 
+#ifndef _LINUX_SERIAL_H
 #define _LINUX_SERIAL_H
 
 #include <linux/const.h>
@@ -185,3 +186,4 @@ struct serial_iso7816 {
 	__u32	reserved[5];
 };
 
+#endif /* _LINUX_SERIAL_H */

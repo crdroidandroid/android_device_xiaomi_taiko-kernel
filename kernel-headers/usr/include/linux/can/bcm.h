@@ -42,6 +42,7 @@
  * DAMAGE.
  */
 
+#ifndef _CAN_BCM_H
 #define _CAN_BCM_H
 
 #include <linux/types.h>
@@ -101,3 +102,4 @@ enum {
 #define RX_RTR_FRAME        0x0400
 #define CAN_FD_FRAME        0x0800
 
+#endif /* !_UAPI_CAN_BCM_H */

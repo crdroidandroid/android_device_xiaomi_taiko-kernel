@@ -6,6 +6,7 @@
  * Copyright (c) 2021 Google
  */
 
+#ifndef __UAPI_MCTP_H
 #define __UAPI_MCTP_H
 
 #include <linux/types.h>
@@ -96,3 +97,4 @@ struct mctp_ioc_tag_ctl2 {
 
 };
 
+#endif /* __UAPI_MCTP_H */

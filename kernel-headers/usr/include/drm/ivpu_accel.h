@@ -3,11 +3,14 @@
  * Copyright (C) 2020-2025 Intel Corporation
  */
 
+#ifndef __UAPI_IVPU_DRM_H__
 #define __UAPI_IVPU_DRM_H__
 
 #include "drm.h"
 
+#if defined(__cplusplus)
 extern "C" {
+#endif
 
 #define DRM_IVPU_DRIVER_MAJOR 1
 #define DRM_IVPU_DRIVER_MINOR 0
@@ -396,5 +399,8 @@ struct drm_ivpu_metric_streamer_stop {
 	__u64 metric_group_mask;
 };
 
+#if defined(__cplusplus)
 }
+#endif
 
+#endif /* __UAPI_IVPU_DRM_H__ */

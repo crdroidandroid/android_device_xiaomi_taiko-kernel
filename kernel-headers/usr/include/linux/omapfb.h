@@ -22,6 +22,7 @@
  * 59 Temple Place - Suite 330, Boston, MA  02111-1307, USA.
  */
 
+#ifndef __LINUX_OMAPFB_H__
 #define __LINUX_OMAPFB_H__
 
 #include <linux/fb.h>
@@ -219,3 +220,4 @@ struct omapfb_display_info {
 };
 
 
+#endif /* __LINUX_OMAPFB_H__ */

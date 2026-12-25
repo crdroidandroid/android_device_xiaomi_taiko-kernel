@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _LINUX_ERRQUEUE_H
 #define _LINUX_ERRQUEUE_H
 
 #include <linux/types.h>
@@ -70,3 +71,4 @@ enum {
 	SCM_TSTAMP_ACK,		/* data acknowledged by peer */
 };
 
+#endif /* _LINUX_ERRQUEUE_H */

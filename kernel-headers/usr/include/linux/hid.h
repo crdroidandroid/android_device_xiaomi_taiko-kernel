@@ -23,6 +23,7 @@
  * e-mail - mail your message to <vojtech@ucw.cz>, or by paper mail:
  * Vojtech Pavlik, Simunkova 1594, Prague 8, 182 00 Czech Republic
  */
+#ifndef __HID_H
 #define __HID_H
 
 
@@ -77,3 +78,4 @@ enum hid_class_request {
 #define HID_MAX_DESCRIPTOR_SIZE		4096
 
 
+#endif /* __HID_H */

@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _LINUX_SEM_H
 #define _LINUX_SEM_H
 
 #include <linux/ipc.h>
@@ -90,3 +91,4 @@ struct  seminfo {
 #define SEMUSZ  20		/* sizeof struct sem_undo */
 
 
+#endif /* _LINUX_SEM_H */

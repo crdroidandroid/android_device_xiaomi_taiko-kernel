@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _XT_TCPUDP_H
 #define _XT_TCPUDP_H
 
 #include <linux/types.h>
@@ -33,3 +34,4 @@ struct xt_udp {
 #define XT_UDP_INV_MASK	0x03	/* All possible flags. */
 
 
+#endif

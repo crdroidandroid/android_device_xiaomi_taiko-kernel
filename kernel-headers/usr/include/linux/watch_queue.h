@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _LINUX_WATCH_QUEUE_H
 #define _LINUX_WATCH_QUEUE_H
 
 #include <linux/types.h>
@@ -100,3 +101,4 @@ struct key_notification {
 	__u32	aux;		/* Per-type auxiliary data */
 };
 
+#endif /* _LINUX_WATCH_QUEUE_H */

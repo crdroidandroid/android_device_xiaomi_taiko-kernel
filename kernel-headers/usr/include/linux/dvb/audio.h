@@ -9,6 +9,7 @@
  *                    for convergence integrated media GmbH
  */
 
+#ifndef _DVBAUDIO_H_
 #define _DVBAUDIO_H_
 
 #include <linux/types.h>
@@ -82,3 +83,4 @@ typedef struct audio_status {
 #define AUDIO_SET_STREAMTYPE       _IO('o', 15)
 #define AUDIO_BILINGUAL_CHANNEL_SELECT _IO('o', 20)
 
+#endif /* _DVBAUDIO_H_ */

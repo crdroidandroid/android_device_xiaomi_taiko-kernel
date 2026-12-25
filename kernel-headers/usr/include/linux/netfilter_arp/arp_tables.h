@@ -7,6 +7,7 @@
  * 	flags are stored in host byte order (of course).
  */
 
+#ifndef _ARPTABLES_H
 #define _ARPTABLES_H
 
 #include <linux/types.h>
@@ -202,3 +203,4 @@ static __inline__ struct xt_entry_target *arpt_get_target(struct arpt_entry *e)
 /*
  *	Main firewall chains definitions and global var's definitions.
  */
+#endif /* _ARPTABLES_H */

@@ -5,6 +5,7 @@
  * Copyright (C) 2021 - Raspberry Pi Ltd
  *
  */
+#ifndef _PISP_BE_CONFIG_H_
 #define _PISP_BE_CONFIG_H_
 
 #include <linux/types.h>
@@ -964,3 +965,4 @@ struct pisp_be_tiles_config {
 	__u32 num_tiles;
 } __attribute__((packed));
 
+#endif /* _PISP_BE_CONFIG_H_ */

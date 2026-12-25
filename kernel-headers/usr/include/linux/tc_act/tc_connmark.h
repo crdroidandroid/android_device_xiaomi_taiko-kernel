@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef __UAPI_TC_CONNMARK_H
 #define __UAPI_TC_CONNMARK_H
 
 #include <linux/types.h>
@@ -18,3 +19,4 @@ enum {
 };
 #define TCA_CONNMARK_MAX (__TCA_CONNMARK_MAX - 1)
 
+#endif

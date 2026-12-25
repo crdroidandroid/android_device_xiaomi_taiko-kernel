@@ -9,6 +9,7 @@
  *               1998-2002    Jens Axboe, axboe@suse.de
  */
  
+#ifndef _LINUX_CDROM_H
 #define _LINUX_CDROM_H
 
 #include <linux/types.h>
@@ -717,13 +718,25 @@ typedef union {
 } dvd_authinfo;
 
 struct request_sense {
+#if defined(__BIG_ENDIAN_BITFIELD)
 	__u8 valid		: 1;
 	__u8 error_code		: 7;
+#elif defined(__LITTLE_ENDIAN_BITFIELD)
+	__u8 error_code		: 7;
+	__u8 valid		: 1;
+#endif
 	__u8 segment_number;
+#if defined(__BIG_ENDIAN_BITFIELD)
 	__u8 reserved1		: 2;
 	__u8 ili		: 1;
 	__u8 reserved2		: 1;
 	__u8 sense_key		: 4;
+#elif defined(__LITTLE_ENDIAN_BITFIELD)
+	__u8 sense_key		: 4;
+	__u8 reserved2		: 1;
+	__u8 ili		: 1;
+	__u8 reserved1		: 2;
+#endif
 	__u8 information[4];
 	__u8 add_sense_len;
 	__u8 command_info[4];
@@ -764,13 +777,25 @@ struct request_sense {
 
 struct mrw_feature_desc {
 	__be16 feature_code;
+#if defined(__BIG_ENDIAN_BITFIELD)
 	__u8 reserved1		: 2;
 	__u8 feature_version	: 4;
 	__u8 persistent		: 1;
 	__u8 curr		: 1;
+#elif defined(__LITTLE_ENDIAN_BITFIELD)
+	__u8 curr		: 1;
+	__u8 persistent		: 1;
+	__u8 feature_version	: 4;
+	__u8 reserved1		: 2;
+#endif
 	__u8 add_len;
+#if defined(__BIG_ENDIAN_BITFIELD)
 	__u8 reserved2		: 7;
 	__u8 write		: 1;
+#elif defined(__LITTLE_ENDIAN_BITFIELD)
+	__u8 write		: 1;
+	__u8 reserved2		: 7;
+#endif
 	__u8 reserved3;
 	__u8 reserved4;
 	__u8 reserved5;
@@ -779,35 +804,65 @@ struct mrw_feature_desc {
 /* cf. mmc4r02g.pdf 5.3.10 Random Writable Feature (0020h) pg 197 of 635 */
 struct rwrt_feature_desc {
 	__be16 feature_code;
+#if defined(__BIG_ENDIAN_BITFIELD)
 	__u8 reserved1		: 2;
 	__u8 feature_version	: 4;
 	__u8 persistent		: 1;
 	__u8 curr		: 1;
+#elif defined(__LITTLE_ENDIAN_BITFIELD)
+	__u8 curr		: 1;
+	__u8 persistent		: 1;
+	__u8 feature_version	: 4;
+	__u8 reserved1		: 2;
+#endif
 	__u8 add_len;
 	__u32 last_lba;
 	__u32 block_size;
 	__u16 blocking;
+#if defined(__BIG_ENDIAN_BITFIELD)
 	__u8 reserved2		: 7;
 	__u8 page_present	: 1;
+#elif defined(__LITTLE_ENDIAN_BITFIELD)
+	__u8 page_present	: 1;
+	__u8 reserved2		: 7;
+#endif
 	__u8 reserved3;
 };
 
 typedef struct {
 	__be16 disc_information_length;
+#if defined(__BIG_ENDIAN_BITFIELD)
 	__u8 reserved1			: 3;
         __u8 erasable			: 1;
         __u8 border_status		: 2;
         __u8 disc_status		: 2;
+#elif defined(__LITTLE_ENDIAN_BITFIELD)
+        __u8 disc_status		: 2;
+        __u8 border_status		: 2;
+        __u8 erasable			: 1;
+	__u8 reserved1			: 3;
+#else
+#error "Please fix <asm/byteorder.h>"
+#endif
 	__u8 n_first_track;
 	__u8 n_sessions_lsb;
 	__u8 first_track_lsb;
 	__u8 last_track_lsb;
+#if defined(__BIG_ENDIAN_BITFIELD)
 	__u8 did_v			: 1;
         __u8 dbc_v			: 1;
         __u8 uru			: 1;
         __u8 reserved2			: 2;
 	__u8 dbit			: 1;
 	__u8 mrw_status			: 2;
+#elif defined(__LITTLE_ENDIAN_BITFIELD)
+	__u8 mrw_status			: 2;
+	__u8 dbit			: 1;
+        __u8 reserved2			: 2;
+        __u8 uru			: 1;
+        __u8 dbc_v			: 1;
+	__u8 did_v			: 1;
+#endif
 	__u8 disc_type;
 	__u8 n_sessions_msb;
 	__u8 first_track_msb;
@@ -825,6 +880,7 @@ typedef struct {
 	__u8 track_lsb;
 	__u8 session_lsb;
 	__u8 reserved1;
+#if defined(__BIG_ENDIAN_BITFIELD)
 	__u8 reserved2			: 2;
         __u8 damage			: 1;
         __u8 copy			: 1;
@@ -837,6 +893,20 @@ typedef struct {
 	__u8 reserved3			: 6;
 	__u8 lra_v			: 1;
 	__u8 nwa_v			: 1;
+#elif defined(__LITTLE_ENDIAN_BITFIELD)
+        __u8 track_mode			: 4;
+        __u8 copy			: 1;
+        __u8 damage			: 1;
+	__u8 reserved2			: 2;
+	__u8 data_mode			: 4;
+	__u8 fp				: 1;
+	__u8 packet			: 1;
+	__u8 blank			: 1;
+	__u8 rt				: 1;
+	__u8 nwa_v			: 1;
+	__u8 lra_v			: 1;
+	__u8 reserved3			: 6;
+#endif
 	__be32 track_start;
 	__be32 next_writable;
 	__be32 free_blocks;
@@ -864,19 +934,36 @@ struct mode_page_header {
 /* removable medium feature descriptor */
 struct rm_feature_desc {
 	__be16 feature_code;
+#if defined(__BIG_ENDIAN_BITFIELD)
 	__u8 reserved1:2;
 	__u8 feature_version:4;
 	__u8 persistent:1;
 	__u8 curr:1;
+#elif defined(__LITTLE_ENDIAN_BITFIELD)
+	__u8 curr:1;
+	__u8 persistent:1;
+	__u8 feature_version:4;
+	__u8 reserved1:2;
+#endif
 	__u8 add_len;
+#if defined(__BIG_ENDIAN_BITFIELD)
 	__u8 mech_type:3;
 	__u8 load:1;
 	__u8 eject:1;
 	__u8 pvnt_jmpr:1;
 	__u8 dbml:1;
 	__u8 lock:1;
+#elif defined(__LITTLE_ENDIAN_BITFIELD)
+	__u8 lock:1;
+	__u8 dbml:1;
+	__u8 pvnt_jmpr:1;
+	__u8 eject:1;
+	__u8 load:1;
+	__u8 mech_type:3;
+#endif
 	__u8 reserved2;
 	__u8 reserved3;
 	__u8 reserved4;
 };
 
+#endif /* _LINUX_CDROM_H */

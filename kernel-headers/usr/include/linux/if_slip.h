@@ -6,6 +6,7 @@
  *	KISS TNC driver.
  */
  
+#ifndef __LINUX_SLIP_H
 #define __LINUX_SLIP_H
 
 #define		SL_MODE_SLIP		0
@@ -27,3 +28,4 @@
 #define	SIOCGLEASE	(SIOCDEVPRIVATE+5)		/* Get line type */
 
 
+#endif

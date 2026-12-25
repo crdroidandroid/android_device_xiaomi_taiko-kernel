@@ -4,6 +4,7 @@
  * Marek Lindner, Simon Wunderlich
  */
 
+#ifndef _LINUX_BATADV_PACKET_H_
 #define _LINUX_BATADV_PACKET_H_
 
 #include <asm/byteorder.h>
@@ -454,9 +455,17 @@ struct batadv_frag_packet {
 	__u8   packet_type;
 	__u8   version;  /* batman version field */
 	__u8   ttl;
+#if defined(__BIG_ENDIAN_BITFIELD)
 	__u8   no:4;
 	__u8   priority:3;
 	__u8   reserved:1;
+#elif defined(__LITTLE_ENDIAN_BITFIELD)
+	__u8   reserved:1;
+	__u8   priority:3;
+	__u8   no:4;
+#else
+#error "unknown bitfield endianness"
+#endif
 	__u8   dest[ETH_ALEN];
 	__u8   orig[ETH_ALEN];
 	__be16 seqno;
@@ -654,3 +663,4 @@ struct batadv_tvlv_mcast_tracker {
 
 #pragma pack()
 
+#endif /* _LINUX_BATADV_PACKET_H_ */

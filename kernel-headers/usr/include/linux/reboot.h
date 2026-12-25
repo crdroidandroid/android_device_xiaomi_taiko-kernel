@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _LINUX_REBOOT_H
 #define _LINUX_REBOOT_H
 
 /*
@@ -36,3 +37,4 @@
 
 
 
+#endif /* _LINUX_REBOOT_H */

@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _XT_MULTIPORT_H
 #define _XT_MULTIPORT_H
 
 #include <linux/types.h>
@@ -26,3 +27,4 @@ struct xt_multiport_v1 {
 	__u8 invert;			/* Invert flag */
 };
 
+#endif /*_XT_MULTIPORT_H*/

@@ -222,6 +222,7 @@
  *  - add FUSE_ALLOW_IDMAP
  */
 
+#ifndef _LINUX_FUSE_H
 #define _LINUX_FUSE_H
 
 #include <stdint.h>
@@ -1213,3 +1214,4 @@ struct fuse_supp_groups {
 	uint32_t	groups[];
 };
 
+#endif /* _LINUX_FUSE_H */

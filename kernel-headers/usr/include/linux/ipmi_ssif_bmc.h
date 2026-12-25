@@ -3,6 +3,7 @@
  * Copyright (c) 2022, Ampere Computing LLC.
  */
 
+#ifndef _LINUX_IPMI_SSIF_BMC_H
 #define _LINUX_IPMI_SSIF_BMC_H
 
 #include <linux/types.h>
@@ -14,3 +15,4 @@ struct ipmi_ssif_msg {
 	__u8    payload[IPMI_SSIF_PAYLOAD_MAX];
 };
 
+#endif /* _LINUX_IPMI_SSIF_BMC_H */

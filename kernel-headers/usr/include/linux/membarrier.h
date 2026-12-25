@@ -1,3 +1,4 @@
+#ifndef _LINUX_MEMBARRIER_H
 #define _LINUX_MEMBARRIER_H
 
 /*
@@ -165,3 +166,4 @@ enum membarrier_cmd_flag {
 	MEMBARRIER_CMD_FLAG_CPU		= (1 << 0),
 };
 
+#endif /* _LINUX_MEMBARRIER_H */

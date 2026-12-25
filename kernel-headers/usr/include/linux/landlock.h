@@ -6,6 +6,7 @@
  * Copyright © 2018-2020 ANSSI
  */
 
+#ifndef _LINUX_LANDLOCK_H
 #define _LINUX_LANDLOCK_H
 
 #include <linux/types.h>
@@ -305,3 +306,4 @@ struct landlock_net_port_attr {
 #define LANDLOCK_SCOPE_SIGNAL		                (1ULL << 1)
 /* clang-format on*/
 
+#endif /* _LINUX_LANDLOCK_H */

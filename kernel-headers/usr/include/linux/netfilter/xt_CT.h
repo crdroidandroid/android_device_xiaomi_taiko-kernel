@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _XT_CT_H
 #define _XT_CT_H
 
 #include <linux/types.h>
@@ -38,3 +39,4 @@ struct xt_ct_target_info_v1 {
 	struct nf_conn	*ct __attribute__((aligned(8)));
 };
 
+#endif /* _XT_CT_H */

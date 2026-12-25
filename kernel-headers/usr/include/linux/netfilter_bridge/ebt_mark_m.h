@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef __LINUX_BRIDGE_EBT_MARK_M_H
 #define __LINUX_BRIDGE_EBT_MARK_M_H
 
 #include <linux/types.h>
@@ -13,3 +14,4 @@ struct ebt_mark_m_info {
 };
 #define EBT_MARK_MATCH "mark_m"
 
+#endif

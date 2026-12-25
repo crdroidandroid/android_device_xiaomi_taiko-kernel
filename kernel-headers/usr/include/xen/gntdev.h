@@ -32,6 +32,7 @@
  * IN THE SOFTWARE.
  */
 
+#ifndef __LINUX_PUBLIC_GNTDEV_H__
 #define __LINUX_PUBLIC_GNTDEV_H__
 
 #include <linux/types.h>
@@ -311,3 +312,4 @@ struct ioctl_gntdev_dmabuf_imp_release {
 	__u32 reserved;
 };
 
+#endif /* __LINUX_PUBLIC_GNTDEV_H__ */

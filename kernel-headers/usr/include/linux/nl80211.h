@@ -1,3 +1,4 @@
+#ifndef __LINUX_NL80211_H
 #define __LINUX_NL80211_H
 /*
  * 802.11 netlink interface public header
@@ -8107,3 +8108,4 @@ enum nl80211_wiphy_radio_freq_range {
 	NL80211_WIPHY_RADIO_FREQ_ATTR_MAX = __NL80211_WIPHY_RADIO_FREQ_ATTR_LAST - 1,
 };
 
+#endif /* __LINUX_NL80211_H */

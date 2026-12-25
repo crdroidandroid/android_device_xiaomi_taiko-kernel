@@ -5,6 +5,7 @@
  * Copyright 2016 Cisco Systems, Inc. and/or its affiliates. All rights reserved.
  */
 
+#ifndef _CEC_UAPI_FUNCS_H
 #define _CEC_UAPI_FUNCS_H
 
 #include <linux/cec.h>
@@ -1954,3 +1955,4 @@ static __inline__ void cec_ops_cdc_hpd_report_state(const struct cec_msg *msg,
 	*hpd_error = msg->msg[5] & 0xf;
 }
 
+#endif

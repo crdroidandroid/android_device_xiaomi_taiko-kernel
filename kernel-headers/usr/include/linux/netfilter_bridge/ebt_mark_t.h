@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef __LINUX_BRIDGE_EBT_MARK_T_H
 #define __LINUX_BRIDGE_EBT_MARK_T_H
 
 /* The target member is reused for adding new actions, the
@@ -20,3 +21,4 @@ struct ebt_mark_t_info {
 };
 #define EBT_MARK_TARGET "mark"
 
+#endif

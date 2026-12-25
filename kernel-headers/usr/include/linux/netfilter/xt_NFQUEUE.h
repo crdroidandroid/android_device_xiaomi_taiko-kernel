@@ -6,6 +6,7 @@
  * This software is distributed under GNU GPL v2, 1991
  * 
 */
+#ifndef _XT_NFQ_TARGET_H
 #define _XT_NFQ_TARGET_H
 
 #include <linux/types.h>
@@ -35,3 +36,4 @@ struct xt_NFQ_info_v3 {
 #define NFQ_FLAG_MASK		0x03
 };
 
+#endif /* _XT_NFQ_TARGET_H */

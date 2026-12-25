@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _XT_IPVS_H
 #define _XT_IPVS_H
 
 #include <linux/types.h>
@@ -27,3 +28,4 @@ struct xt_ipvs_mtinfo {
 	__u8			bitmask;
 };
 
+#endif /* _XT_IPVS_H */

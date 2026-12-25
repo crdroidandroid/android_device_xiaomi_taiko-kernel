@@ -17,9 +17,15 @@
  * You should have received a copy of the GNU General Public License
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
+#ifndef __ASM_PTRACE_H
 #define __ASM_PTRACE_H
 
 #include <linux/types.h>
+
+#if !defined(__SIZEOF_INT128__) && !defined(__UINT128_T_COMPAT)
+#define __UINT128_T_COMPAT
+typedef struct { __u64 val[2]; } __attribute__((aligned(16))) __uint128_t;
+#endif
 
 #include <asm/hwcap.h>
 #include <asm/sve_context.h>
@@ -79,6 +85,7 @@
 #define PTRACE_PEEKMTETAGS	  33
 #define PTRACE_POKEMTETAGS	  34
 
+#ifndef __ASSEMBLY__
 
 /*
  * User structures for general purpose, floating point and debug registers.
@@ -322,4 +329,6 @@ struct user_za_header {
 #define ZA_PT_SIZE(vq)						\
 	(ZA_PT_ZA_OFFSET + ZA_PT_ZA_SIZE(vq))
 
+#endif /* __ASSEMBLY__ */
 
+#endif /* __ASM_PTRACE_H */

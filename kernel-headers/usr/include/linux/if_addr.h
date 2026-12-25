@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef __LINUX_IF_ADDR_H
 #define __LINUX_IF_ADDR_H
 
 #include <linux/types.h>
@@ -73,3 +74,4 @@ struct ifa_cacheinfo {
 #define IFAPROT_KERNEL_RA	2	/* set by kernel from router announcement */
 #define IFAPROT_KERNEL_LL	3	/* link-local set by kernel */
 
+#endif

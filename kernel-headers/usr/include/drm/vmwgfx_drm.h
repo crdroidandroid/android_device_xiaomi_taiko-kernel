@@ -26,11 +26,14 @@
  *
  **************************************************************************/
 
+#ifndef __VMWGFX_DRM_H__
 #define __VMWGFX_DRM_H__
 
 #include "drm.h"
 
+#if defined(__cplusplus)
 extern "C" {
+#endif
 
 #define DRM_VMW_MAX_SURFACE_FACES 6
 #define DRM_VMW_MAX_MIP_LEVELS 24
@@ -1284,5 +1287,8 @@ struct drm_vmw_mksstat_remove_arg {
 	__u64 id;
 };
 
+#if defined(__cplusplus)
 }
+#endif
 
+#endif

@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _LINUX_MMAN_H
 #define _LINUX_MMAN_H
 
 #include <asm/mman.h>
@@ -55,3 +56,4 @@ struct cachestat {
 	__u64 nr_recently_evicted;
 };
 
+#endif /* _LINUX_MMAN_H */

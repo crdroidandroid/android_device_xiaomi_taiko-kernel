@@ -7,6 +7,7 @@
  * Copyright (C) 1998-2001 David A. Schleef <ds@schleef.org>
  */
 
+#ifndef _COMEDI_H
 #define _COMEDI_H
 
 #define COMEDI_MAJORVERSION	0
@@ -1524,3 +1525,4 @@ enum ke_counter_clock_source {
 	KE_CLK_EXT	/* external clock on pin 21 of D-Sub */
 };
 
+#endif /* _COMEDI_H */

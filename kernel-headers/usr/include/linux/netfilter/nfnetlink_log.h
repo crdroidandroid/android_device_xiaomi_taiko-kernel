@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _NFNETLINK_LOG_H
 #define _NFNETLINK_LOG_H
 
 /* This file describes the netlink messages (i.e. 'protocol packets'),
@@ -108,3 +109,4 @@ enum nfulnl_attr_config {
 #define NFULNL_CFG_F_SEQ_GLOBAL	0x0002
 #define NFULNL_CFG_F_CONNTRACK	0x0004
 
+#endif /* _NFNETLINK_LOG_H */

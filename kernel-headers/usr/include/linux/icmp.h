@@ -15,6 +15,7 @@
  *		as published by the Free Software Foundation; either version
  *		2 of the License, or (at your option) any later version.
  */
+#ifndef _LINUX_ICMP_H
 #define _LINUX_ICMP_H
 
 #include <linux/types.h>
@@ -96,7 +97,11 @@ struct icmphdr {
 	} echo;
 	__be32	gateway;
 	struct {
+#ifdef __BIONIC__
+		__be16	__linux_unused;
+#else
 		__be16	__unused;
+#endif
 		__be16	mtu;
 	} frag;
 	__u8	reserved[4];
@@ -116,8 +121,15 @@ struct icmp_filter {
 
 /* RFC 4884 extension struct: one per message */
 struct icmp_ext_hdr {
+#if defined(__LITTLE_ENDIAN_BITFIELD)
 	__u8		reserved1:4,
 			version:4;
+#elif defined(__BIG_ENDIAN_BITFIELD)
+	__u8		version:4,
+			reserved1:4;
+#else
+#error	"Please fix <asm/byteorder.h>"
+#endif
 	__u8		reserved2;
 	__sum16		checksum;
 };
@@ -151,3 +163,4 @@ struct icmp_ext_echo_iio {
 		} addr;
 	} ident;
 };
+#endif /* _LINUX_ICMP_H */

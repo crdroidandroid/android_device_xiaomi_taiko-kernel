@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _XT_BPF_H
 #define _XT_BPF_H
 
 #include <linux/filter.h>
@@ -38,3 +39,4 @@ struct xt_bpf_info_v1 {
 	struct bpf_prog *filter __attribute__((aligned(8)));
 };
 
+#endif /*_XT_BPF_H */

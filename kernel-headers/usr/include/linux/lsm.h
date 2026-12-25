@@ -6,6 +6,7 @@
  * Copyright (C) 2022 Intel Corporation
  */
 
+#ifndef _LINUX_LSM_H
 #define _LINUX_LSM_H
 
 #include <linux/stddef.h>
@@ -89,3 +90,4 @@ struct lsm_ctx {
  */
 #define LSM_FLAG_SINGLE	0x0001
 
+#endif /* _LINUX_LSM_H */

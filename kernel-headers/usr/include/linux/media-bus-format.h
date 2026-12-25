@@ -9,6 +9,7 @@
  * published by the Free Software Foundation.
  */
 
+#ifndef __LINUX_MEDIA_BUS_FORMAT_H
 #define __LINUX_MEDIA_BUS_FORMAT_H
 
 /*
@@ -182,3 +183,4 @@
 #define MEDIA_BUS_FMT_META_20			0x8006
 #define MEDIA_BUS_FMT_META_24			0x8007
 
+#endif /* __LINUX_MEDIA_BUS_FORMAT_H */

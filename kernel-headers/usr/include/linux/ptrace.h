@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _LINUX_PTRACE_H
 #define _LINUX_PTRACE_H
 /* ptrace.h */
 /* structs and defines to help the user use the ptrace system call. */
@@ -182,3 +183,4 @@ struct ptrace_sud_config {
 #include <asm/ptrace.h>
 
 
+#endif /* _LINUX_PTRACE_H */

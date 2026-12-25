@@ -10,6 +10,7 @@
  *
  */
 
+#ifndef __LINUX_CAPI_H__
 #define __LINUX_CAPI_H__
 
 #include <linux/types.h>
@@ -128,3 +129,4 @@ typedef union capi_ioctl_struct {
 
 #define CAPI_NCCI_GETUNIT	_IOR('C',0x27, unsigned)
 
+#endif				/* __LINUX_CAPI_H__ */

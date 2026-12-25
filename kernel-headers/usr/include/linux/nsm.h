@@ -3,6 +3,7 @@
  * Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved.
  */
 
+#ifndef __UAPI_LINUX_NSM_H
 #define __UAPI_LINUX_NSM_H
 
 #include <linux/ioctl.h>
@@ -27,3 +28,4 @@ struct nsm_raw {
 };
 #define NSM_IOCTL_RAW		_IOWR(NSM_MAGIC, 0x0, struct nsm_raw)
 
+#endif /* __UAPI_LINUX_NSM_H */

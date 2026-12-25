@@ -3,6 +3,7 @@
  * Copyright (c) 2022, Microsoft Corporation. All rights reserved.
  */
 
+#ifndef MANA_ABI_USER_H
 #define MANA_ABI_USER_H
 
 #include <linux/types.h>
@@ -83,3 +84,4 @@ struct mana_ib_create_qp_rss_resp {
 	struct rss_resp_entry entries[64];
 };
 
+#endif

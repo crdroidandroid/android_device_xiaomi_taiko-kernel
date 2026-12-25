@@ -17,6 +17,7 @@
  *    Phone: 1-703-847-0040 ext 103
  */
 
+#ifndef _LINUX_IF_EQL_H
 #define _LINUX_IF_EQL_H
 
 #define EQL_DEFAULT_SLAVE_PRIORITY 28800
@@ -51,3 +52,4 @@ typedef struct slaving_request {
 } slaving_request_t;
 
 
+#endif /* _LINUX_IF_EQL_H */

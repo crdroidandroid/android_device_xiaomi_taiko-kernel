@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _XT_CONNLIMIT_H
 #define _XT_CONNLIMIT_H
 
 #include <linux/types.h>
@@ -27,3 +28,4 @@ struct xt_connlimit_info {
 	struct nf_conncount_data *data __attribute__((aligned(8)));
 };
 
+#endif /* _XT_CONNLIMIT_H */

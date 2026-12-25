@@ -1,8 +1,13 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _LINUX_BYTEORDER_BIG_ENDIAN_H
 #define _LINUX_BYTEORDER_BIG_ENDIAN_H
 
+#ifndef __BIG_ENDIAN
 #define __BIG_ENDIAN 4321
+#endif
+#ifndef __BIG_ENDIAN_BITFIELD
 #define __BIG_ENDIAN_BITFIELD
+#endif
 
 #include <linux/stddef.h>
 #include <linux/types.h>
@@ -99,3 +104,4 @@ static __always_inline __u16 __be16_to_cpup(const __be16 *p)
 #define __be16_to_cpus(x) do { (void)(x); } while (0)
 
 
+#endif /* _LINUX_BYTEORDER_BIG_ENDIAN_H */

@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _LINUX_FB_H
 #define _LINUX_FB_H
 
 #include <linux/types.h>
@@ -390,3 +391,4 @@ struct fb_cursor {
 #define FB_BACKLIGHT_MAX	0xFF
 
 
+#endif /* _LINUX_FB_H */

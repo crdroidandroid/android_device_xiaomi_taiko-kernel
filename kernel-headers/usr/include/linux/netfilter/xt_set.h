@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _XT_SET_H
 #define _XT_SET_H
 
 #include <linux/types.h>
@@ -90,3 +91,4 @@ struct xt_set_info_match_v4 {
 	__u32 flags;
 };
 
+#endif /*_XT_SET_H*/

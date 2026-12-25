@@ -29,6 +29,7 @@
  * Copyright (C) Red Hat, Inc., 2009, 2010, 2011
  * Copyright (C) Amit Shah <amit.shah@redhat.com>, 2009, 2010, 2011
  */
+#ifndef _LINUX_VIRTIO_CONSOLE_H
 #define _LINUX_VIRTIO_CONSOLE_H
 #include <linux/types.h>
 #include <linux/virtio_types.h>
@@ -74,3 +75,4 @@ struct virtio_console_control {
 #define VIRTIO_CONSOLE_PORT_NAME	7
 
 
+#endif /* _LINUX_VIRTIO_CONSOLE_H */

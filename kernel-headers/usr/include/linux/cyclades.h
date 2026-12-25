@@ -1,5 +1,6 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
 
+#ifndef _LINUX_CYCLADES_H
 #define _LINUX_CYCLADES_H
 
 #warning "Support for features provided by this header has been removed"
@@ -31,3 +32,4 @@ struct cyclades_monitor {
 #define CYSETWAIT		0x435912
 #define CYGETWAIT		0x435913
 
+#endif /* _LINUX_CYCLADES_H */

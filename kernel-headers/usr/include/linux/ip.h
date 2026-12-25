@@ -15,6 +15,7 @@
  *		as published by the Free Software Foundation; either version
  *		2 of the License, or (at your option) any later version.
  */
+#ifndef _LINUX_IP_H
 #define _LINUX_IP_H
 #include <linux/types.h>
 #include <linux/stddef.h>
@@ -84,8 +85,15 @@
 #define IPV4_BEET_PHMAXLEN 8
 
 struct iphdr {
+#if defined(__LITTLE_ENDIAN_BITFIELD)
 	__u8	ihl:4,
 		version:4;
+#elif defined (__BIG_ENDIAN_BITFIELD)
+	__u8	version:4,
+  		ihl:4;
+#else
+#error	"Please fix <asm/byteorder.h>"
+#endif
 	__u8	tos;
 	__be16	tot_len;
 	__be16	id;
@@ -170,3 +178,4 @@ enum
 
 #define IPV4_DEVCONF_MAX (__IPV4_DEVCONF_MAX - 1)
 
+#endif /* _LINUX_IP_H */

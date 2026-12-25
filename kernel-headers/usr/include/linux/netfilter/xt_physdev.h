@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _XT_PHYSDEV_H
 #define _XT_PHYSDEV_H
 
 #include <linux/types.h>
@@ -20,3 +21,4 @@ struct xt_physdev_info {
 	__u8 bitmask;
 };
 
+#endif /* _XT_PHYSDEV_H */

@@ -4,6 +4,7 @@
  *
  */
 
+#ifndef __MTD_INFTL_USER_H__
 #define __MTD_INFTL_USER_H__
 
 #include <linux/types.h>
@@ -86,5 +87,6 @@ struct INFTLMediaHeader {
 #define	INFTL_BDTL	0x40000000
 #define	INFTL_LAST	0x80000000
 
+#endif /* __MTD_INFTL_USER_H__ */
 
 

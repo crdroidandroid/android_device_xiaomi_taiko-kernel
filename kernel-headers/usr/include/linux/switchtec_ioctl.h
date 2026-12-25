@@ -14,6 +14,7 @@
  *
  */
 
+#ifndef _LINUX_SWITCHTEC_IOCTL_H
 #define _LINUX_SWITCHTEC_IOCTL_H
 
 #include <linux/types.h>
@@ -157,3 +158,4 @@ struct switchtec_ioctl_pff_port {
 #define SWITCHTEC_IOCTL_PORT_TO_PFF \
 	_IOWR('W', 0x45, struct switchtec_ioctl_pff_port)
 
+#endif

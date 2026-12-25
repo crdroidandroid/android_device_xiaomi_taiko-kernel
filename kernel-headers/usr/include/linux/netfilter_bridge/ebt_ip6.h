@@ -10,6 +10,7 @@
  *
  */
 
+#ifndef __LINUX_BRIDGE_EBT_IP6_H
 #define __LINUX_BRIDGE_EBT_IP6_H
 
 #include <linux/types.h>
@@ -48,3 +49,4 @@ struct ebt_ip6_info {
 	};
 };
 
+#endif

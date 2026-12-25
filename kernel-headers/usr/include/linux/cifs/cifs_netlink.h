@@ -6,6 +6,7 @@
  */
 
 
+#ifndef LINUX_CIFS_NETLINK_H
 #define LINUX_CIFS_NETLINK_H
 
 #define CIFS_GENL_NAME			"cifs"
@@ -59,3 +60,4 @@ enum cifs_swn_resource_state {
 	CIFS_SWN_RESOURCE_STATE_UNAVAILABLE = 0xFF
 };
 
+#endif /* LINUX_CIFS_NETLINK_H */

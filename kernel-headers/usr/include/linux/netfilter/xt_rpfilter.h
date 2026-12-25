@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _XT_RPATH_H
 #define _XT_RPATH_H
 
 #include <linux/types.h>
@@ -14,3 +15,4 @@ struct xt_rpfilter_info {
 	__u8 flags;
 };
 
+#endif

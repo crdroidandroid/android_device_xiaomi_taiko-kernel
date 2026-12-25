@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef __LINUX_TC_SAMPLE_H
 #define __LINUX_TC_SAMPLE_H
 
 #include <linux/types.h>
@@ -21,3 +22,4 @@ enum {
 };
 #define TCA_SAMPLE_MAX (__TCA_SAMPLE_MAX - 1)
 
+#endif

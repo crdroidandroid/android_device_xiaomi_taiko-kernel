@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _ASM_GENERIC_SIGINFO_H
 #define _ASM_GENERIC_SIGINFO_H
 
 
@@ -16,11 +17,17 @@ typedef union sigval {
  * However, some architectures want to override this to "int"
  * for historical compatibility reasons, so we allow that.
  */
+#ifndef __ARCH_SI_BAND_T
 #define __ARCH_SI_BAND_T long
+#endif
 
+#ifndef __ARCH_SI_CLOCK_T
 #define __ARCH_SI_CLOCK_T __kernel_clock_t
+#endif
 
+#ifndef __ARCH_SI_ATTRIBUTES
 #define __ARCH_SI_ATTRIBUTES
+#endif
 
 /*
  * Be careful when extending this union.  On 32bit siginfo_t is 32bit
@@ -106,6 +113,7 @@ union __sifields {
 	} _sigsys;
 };
 
+#ifndef __ARCH_HAS_SWAPPED_SIGINFO
 #define __SIGINFO 			\
 struct {				\
 	int si_signo;			\
@@ -113,6 +121,15 @@ struct {				\
 	int si_code;			\
 	union __sifields _sifields;	\
 }
+#else
+#define __SIGINFO 			\
+struct {				\
+	int si_signo;			\
+	int si_code;			\
+	int si_errno;			\
+	union __sifields _sifields;	\
+}
+#endif /* __ARCH_HAS_SWAPPED_SIGINFO */
 
 typedef struct siginfo {
 	union {
@@ -210,7 +227,11 @@ typedef struct siginfo {
 #define SEGV_MAPERR	1	/* address not mapped to object */
 #define SEGV_ACCERR	2	/* invalid permissions for mapped object */
 #define SEGV_BNDERR	3	/* failed address bound checks */
+#ifdef __ia64__
+# define __SEGV_PSTKOVF	4	/* paragraph stack overflow */
+#else
 # define SEGV_PKUERR	4	/* failed protection key checks */
+#endif
 #define SEGV_ACCADI	5	/* ADI not enabled for mapped object */
 #define SEGV_ADIDERR	6	/* Disrupting MCD error */
 #define SEGV_ADIPERR	7	/* Precise MCD exception */
@@ -304,7 +325,9 @@ typedef struct siginfo {
  * This works because the alignment is ok on all current architectures
  * but we leave open this being overridden in the future
  */
+#ifndef __ARCH_SIGEV_PREAMBLE_SIZE
 #define __ARCH_SIGEV_PREAMBLE_SIZE	(sizeof(int) * 2 + sizeof(sigval_t))
+#endif
 
 #define SIGEV_MAX_SIZE	64
 #define SIGEV_PAD_SIZE	((SIGEV_MAX_SIZE - __ARCH_SIGEV_PREAMBLE_SIZE) \
@@ -330,3 +353,4 @@ typedef struct sigevent {
 #define sigev_notify_thread_id	 _sigev_un._tid
 
 
+#endif /* _ASM_GENERIC_SIGINFO_H */

@@ -7,6 +7,7 @@
  *                    for convergence integrated media GmbH
  */
 
+#ifndef _DVBNET_H_
 #define _DVBNET_H_
 
 #include <linux/types.h>
@@ -49,3 +50,4 @@ struct __dvb_net_if_old {
 #define __NET_GET_IF_OLD _IOWR('o', 54, struct __dvb_net_if_old)
 
 
+#endif /*_DVBNET_H_*/

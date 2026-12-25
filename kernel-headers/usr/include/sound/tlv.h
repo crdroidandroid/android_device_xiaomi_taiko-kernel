@@ -1,5 +1,6 @@
 /* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
 
+#ifndef __UAPI_SOUND_TLV_H
 #define __UAPI_SOUND_TLV_H
 
 #define SNDRV_CTL_TLVT_CONTAINER 0	/* one level down - group of TLVs */
@@ -102,3 +103,4 @@
 
 #define SNDRV_CTL_TLVD_DB_GAIN_MUTE	-9999999
 
+#endif

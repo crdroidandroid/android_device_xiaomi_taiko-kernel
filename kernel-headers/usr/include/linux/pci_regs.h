@@ -18,6 +18,7 @@
  *	The HyperTransport I/O Link Specification
  */
 
+#ifndef LINUX_PCI_REGS_H
 #define LINUX_PCI_REGS_H
 
 /*
@@ -1191,3 +1192,4 @@
 #define PCI_DVSEC_CXL_PORT_CTL				0x0c
 #define PCI_DVSEC_CXL_PORT_CTL_UNMASK_SBR		0x00000001
 
+#endif /* LINUX_PCI_REGS_H */

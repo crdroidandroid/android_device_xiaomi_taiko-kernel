@@ -2,6 +2,7 @@
 /*
  *  Copyright (C) 2000 Deep Blue Solutions Ltd.
  */
+#ifndef LINUX_SERIAL_CORE_H
 #define LINUX_SERIAL_CORE_H
 
 #include <linux/serial.h>
@@ -233,3 +234,4 @@
 /* Generic type identifier for ports which type is not important to userspace. */
 #define PORT_GENERIC	(-1)
 
+#endif /* LINUX_SERIAL_CORE_H */

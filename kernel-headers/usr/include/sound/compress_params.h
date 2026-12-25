@@ -15,6 +15,7 @@
  *
  * Copyright (c) 2007-2010 The Khronos Group Inc.
  */
+#ifndef __SND_COMPRESS_PARAMS_H
 #define __SND_COMPRESS_PARAMS_H
 
 #include <linux/types.h>
@@ -432,3 +433,4 @@ struct snd_codec {
 	__u32 reserved[2];
 } __attribute__((packed, aligned(4)));
 
+#endif

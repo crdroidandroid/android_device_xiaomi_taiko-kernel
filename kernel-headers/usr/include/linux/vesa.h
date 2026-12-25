@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _LINUX_VESA_H
 #define _LINUX_VESA_H
 
 /* VESA Blanking Levels */
@@ -14,3 +15,4 @@ enum vesa_blank_mode {
 	VESA_BLANK_MAX		= VESA_POWERDOWN,
 };
 
+#endif

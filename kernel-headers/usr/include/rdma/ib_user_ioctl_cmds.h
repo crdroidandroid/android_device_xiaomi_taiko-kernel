@@ -31,6 +31,7 @@
  * SOFTWARE.
  */
 
+#ifndef IB_USER_IOCTL_CMDS_H
 #define IB_USER_IOCTL_CMDS_H
 
 #define UVERBS_ID_NS_MASK 0xF000
@@ -380,3 +381,4 @@ enum uverbs_attrs_query_gid_entry_cmd_attr_ids {
 	UVERBS_ATTR_QUERY_GID_ENTRY_RESP_ENTRY,
 };
 
+#endif

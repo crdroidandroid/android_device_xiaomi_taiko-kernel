@@ -1,6 +1,7 @@
 /* SPDX-License-Identifier: GPL-2.0-only WITH Linux-syscall-note */
 /* Copyright (C) 2020 Intel Corporation */
 
+#ifndef __UAPI_CCS_H__
 #define __UAPI_CCS_H__
 
 #include <linux/v4l2-controls.h>
@@ -14,3 +15,4 @@
 #define V4L2_CID_CCS_SHADING_CORRECTION		(V4L2_CID_USER_CCS_BASE + 8)
 #define V4L2_CID_CCS_LUMINANCE_CORRECTION_LEVEL	(V4L2_CID_USER_CCS_BASE + 9)
 
+#endif

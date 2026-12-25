@@ -9,6 +9,7 @@
  *          Instead, #include <atm.h>
  */
 
+#ifndef _LINUX_ATM_H
 #define _LINUX_ATM_H
 
 /*
@@ -238,3 +239,4 @@ struct atmif_sioc {
 
 
 typedef unsigned short atm_backend_t;
+#endif /* _LINUX_ATM_H */

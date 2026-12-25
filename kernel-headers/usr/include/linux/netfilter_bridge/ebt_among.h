@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef __LINUX_BRIDGE_EBT_AMONG_H
 #define __LINUX_BRIDGE_EBT_AMONG_H
 
 #include <linux/types.h>
@@ -61,3 +62,4 @@ struct ebt_among_info {
 
 #define EBT_AMONG_MATCH "among"
 
+#endif

@@ -14,6 +14,7 @@
  *
  */
 
+#ifndef __LINUX_IF_PPPOX_H
 #define __LINUX_IF_PPPOX_H
 
 
@@ -30,8 +31,10 @@
 /* For user-space programs to pick up these definitions
  * which they wouldn't get otherwise without defining __KERNEL__
  */
+#ifndef AF_PPPOX
 #define AF_PPPOX	24
 #define PF_PPPOX	AF_PPPOX
+#endif /* !(AF_PPPOX) */
 
 /************************************************************************ 
  * PPPoE addressing definition 
@@ -135,8 +138,15 @@ struct pppoe_tag {
 #define PTT_GEN_ERR  	__cpu_to_be16(0x0203)
 
 struct pppoe_hdr {
+#if defined(__LITTLE_ENDIAN_BITFIELD)
 	__u8 type : 4;
 	__u8 ver : 4;
+#elif defined(__BIG_ENDIAN_BITFIELD)
+	__u8 ver : 4;
+	__u8 type : 4;
+#else
+#error	"Please fix <asm/byteorder.h>"
+#endif
 	__u8 code;
 	__be16 sid;
 	__be16 length;
@@ -147,3 +157,4 @@ struct pppoe_hdr {
 #define PPPOE_SES_HLEN	8
 
 
+#endif /* __LINUX_IF_PPPOX_H */

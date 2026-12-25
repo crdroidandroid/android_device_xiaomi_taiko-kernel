@@ -4,6 +4,7 @@
  * Intel Management Engine Interface (Intel MEI) Linux driver
  * Intel MEI Interface Header
  */
+#ifndef _LINUX_MEI_H
 #define _LINUX_MEI_H
 
 #include <linux/mei_uuid.h>
@@ -114,3 +115,4 @@ struct mei_connect_client_data_vtag {
 #define IOCTL_MEI_CONNECT_CLIENT_VTAG \
 	_IOWR('H', 0x04, struct mei_connect_client_data_vtag)
 
+#endif /* _LINUX_MEI_H  */

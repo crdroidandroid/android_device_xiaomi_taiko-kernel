@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _XT_TPROXY_H
 #define _XT_TPROXY_H
 
 #include <linux/types.h>
@@ -21,3 +22,4 @@ struct xt_tproxy_target_info_v1 {
 	__be16 lport;
 };
 
+#endif /* _XT_TPROXY_H */

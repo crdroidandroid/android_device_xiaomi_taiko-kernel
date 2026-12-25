@@ -9,6 +9,7 @@
  * algorithms, equalisers, DAIs, widgets etc.
 */
 
+#ifndef __LINUX_UAPI_SND_ASOC_H
 #define __LINUX_UAPI_SND_ASOC_H
 
 #include <linux/types.h>
@@ -575,3 +576,4 @@ struct snd_soc_tplg_dai {
 	struct snd_soc_tplg_private priv;
 } __attribute__((packed));
 
+#endif

@@ -5,6 +5,7 @@
  * Copyright (C) 2009-2010 Laurent Pinchart <laurent.pinchart@ideasonboard.com>
  */
 
+#ifndef __LINUX_USB_G_UVC_H
 #define __LINUX_USB_G_UVC_H
 
 #include <linux/ioctl.h>
@@ -38,3 +39,4 @@ struct uvc_event {
 
 #define UVCIOC_SEND_RESPONSE		_IOW('U', 1, struct uvc_request_data)
 
+#endif /* __LINUX_USB_G_UVC_H */

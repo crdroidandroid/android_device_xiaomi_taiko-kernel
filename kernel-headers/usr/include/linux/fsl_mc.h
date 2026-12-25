@@ -5,6 +5,7 @@
  * Copyright 2021 NXP
  *
  */
+#ifndef _FSL_MC_H_
 #define _FSL_MC_H_
 
 #include <linux/types.h>
@@ -30,3 +31,4 @@ struct fsl_mc_command {
 	_IOWR(FSL_MC_SEND_CMD_IOCTL_TYPE, FSL_MC_SEND_CMD_IOCTL_SEQ, \
 	struct fsl_mc_command)
 
+#endif /* _FSL_MC_H_ */

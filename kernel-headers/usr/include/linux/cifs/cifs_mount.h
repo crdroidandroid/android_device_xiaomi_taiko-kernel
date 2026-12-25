@@ -13,6 +13,7 @@
  *   MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See
  *   the GNU Lesser General Public License for more details.
  */
+#ifndef _CIFS_MOUNT_H
 #define _CIFS_MOUNT_H
 
 /* Max string lengths for cifs mounting options. */
@@ -23,3 +24,4 @@
 #define CIFS_NI_MAXHOST        1024 /* max host name length (256 * 4 bytes) */
 
 
+#endif /* _CIFS_MOUNT_H */

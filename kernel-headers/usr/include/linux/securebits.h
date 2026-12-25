@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _LINUX_SECUREBITS_H
 #define _LINUX_SECUREBITS_H
 
 /* Each securesetting is implemented using two bits. One bit specifies
@@ -57,3 +58,4 @@
 				 issecure_mask(SECURE_NO_CAP_AMBIENT_RAISE))
 #define SECURE_ALL_LOCKS	(SECURE_ALL_BITS << 1)
 
+#endif /* _LINUX_SECUREBITS_H */

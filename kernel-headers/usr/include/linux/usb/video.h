@@ -12,6 +12,7 @@
  * http://www.usb.org/developers/devclass_docs/USB_Video_Class_1_1.zip
  */
 
+#ifndef __LINUX_USB_VIDEO_H
 #define __LINUX_USB_VIDEO_H
 
 #include <linux/types.h>
@@ -655,4 +656,5 @@ struct UVC_FRAME_FRAMEBASED(n) {			\
 	__u32 dwFrameInterval[n];                       \
 } __attribute__ ((packed))
 
+#endif /* __LINUX_USB_VIDEO_H */
 

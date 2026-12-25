@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+#ifndef UUACCE_H
 #define UUACCE_H
 
 #include <linux/types.h>
@@ -34,3 +35,4 @@ enum uacce_qfrt {
 	UACCE_QFRT_DUS = 1,
 };
 
+#endif

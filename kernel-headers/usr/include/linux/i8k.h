@@ -15,6 +15,7 @@
  * General Public License for more details.
  */
 
+#ifndef _LINUX_I8K_H
 #define _LINUX_I8K_H
 
 #define I8K_PROC		"/proc/i8k"
@@ -44,3 +45,4 @@
 #define I8K_AC			1
 #define I8K_BATTERY		0
 
+#endif

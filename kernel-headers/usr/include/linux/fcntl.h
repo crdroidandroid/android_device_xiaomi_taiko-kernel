@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _LINUX_FCNTL_H
 #define _LINUX_FCNTL_H
 
 #include <asm/fcntl.h>
@@ -154,3 +155,4 @@
 #define AT_HANDLE_MNT_ID_UNIQUE	0x001	/* Return the u64 unique mount ID. */
 
 
+#endif /* _LINUX_FCNTL_H */

@@ -1,5 +1,6 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
 
+#ifndef _LINUX_EXT4_H
 #define _LINUX_EXT4_H
 #include <linux/fiemap.h>
 #include <linux/fs.h>
@@ -113,3 +114,4 @@ struct ext4_new_group_input {
  */
 #define EXT4_FIEMAP_EXTENT_HOLE		0x08000000
 
+#endif /* _LINUX_EXT4_H */

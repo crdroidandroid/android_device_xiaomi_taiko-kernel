@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _LINUX_SECCOMP_H
 #define _LINUX_SECCOMP_H
 
 
@@ -153,3 +154,4 @@ struct seccomp_notif_addfd {
 
 #define SECCOMP_IOCTL_NOTIF_SET_FLAGS	SECCOMP_IOW(4, __u64)
 
+#endif /* _LINUX_SECCOMP_H */

@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef __ASM_GENERIC_TERMBITS_COMMON_H
 #define __ASM_GENERIC_TERMBITS_COMMON_H
 
 typedef unsigned char	cc_t;
@@ -62,3 +63,4 @@ typedef unsigned int	speed_t;
 #define TCOFLUSH	1		/* Discard data written but not yet sent */
 #define TCIOFLUSH	2		/* Discard all pending data */
 
+#endif /* __ASM_GENERIC_TERMBITS_COMMON_H */

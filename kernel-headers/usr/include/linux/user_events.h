@@ -5,6 +5,7 @@
  * Authors:
  *   Beau Belgrave <beaub@linux.microsoft.com>
  */
+#ifndef _LINUX_USER_EVENTS_H
 #define _LINUX_USER_EVENTS_H
 
 #include <linux/types.h>
@@ -90,3 +91,4 @@ struct user_unreg {
 /* Requests to unregister a user_event */
 #define DIAG_IOCSUNREG _IOW(DIAG_IOC_MAGIC, 2, struct user_unreg*)
 
+#endif /* _LINUX_USER_EVENTS_H */

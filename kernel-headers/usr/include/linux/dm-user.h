@@ -4,6 +4,7 @@
  * Copyright (C) 2020 Palmer Dabbelt <palmerdabbelt@google.com>
  */
 
+#ifndef _LINUX_DM_USER_H
 #define _LINUX_DM_USER_H
 
 #include <linux/types.h>
@@ -64,3 +65,4 @@ struct dm_user_message {
 	__u8 buf[];
 };
 
+#endif

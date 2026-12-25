@@ -14,6 +14,7 @@
  *              2 of the License, or (at your option) any later version.
  */
 
+#ifndef _LINUX_IF_ARCNET_H
 #define _LINUX_IF_ARCNET_H
 
 #include <linux/types.h>
@@ -126,3 +127,4 @@ struct archdr {
 	} soft;
 };
 
+#endif				/* _LINUX_IF_ARCNET_H */

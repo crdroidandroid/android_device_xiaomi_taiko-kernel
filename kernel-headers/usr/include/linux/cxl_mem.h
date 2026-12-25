@@ -3,6 +3,7 @@
  * CXL IOCTLs for Memory Devices
  */
 
+#ifndef _CXL_MEM_H_
 #define _CXL_MEM_H_
 
 #include <linux/types.h>
@@ -229,3 +230,4 @@ struct cxl_send_command {
 	} out;
 };
 
+#endif

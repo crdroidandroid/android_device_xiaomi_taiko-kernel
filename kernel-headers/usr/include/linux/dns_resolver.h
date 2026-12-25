@@ -10,6 +10,7 @@
  * 2 of the Licence, or (at your option) any later version.
  */
 
+#ifndef _LINUX_DNS_RESOLVER_H
 #define _LINUX_DNS_RESOLVER_H
 
 #include <linux/types.h>
@@ -112,3 +113,4 @@ struct dns_server_list_v1_address {
 	__u8		address_type;	/* enum dns_payload_address_type */
 } __attribute__((packed));
 
+#endif /* _LINUX_DNS_RESOLVER_H */

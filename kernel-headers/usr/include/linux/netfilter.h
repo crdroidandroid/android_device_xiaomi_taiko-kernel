@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef __LINUX_NETFILTER_H
 #define __LINUX_NETFILTER_H
 
 #include <linux/types.h>
@@ -72,3 +73,4 @@ union nf_inet_addr {
 	struct in6_addr	in6;
 };
 
+#endif /* __LINUX_NETFILTER_H */

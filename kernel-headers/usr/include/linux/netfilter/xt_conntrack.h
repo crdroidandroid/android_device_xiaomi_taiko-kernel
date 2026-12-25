@@ -3,6 +3,7 @@
  * GPL (C) 2001  Marc Boucher (marc@mbsi.ca).
  */
 
+#ifndef _XT_CONNTRACK_H
 #define _XT_CONNTRACK_H
 
 #include <linux/types.h>
@@ -75,3 +76,4 @@ struct xt_conntrack_mtinfo3 {
 	__u16 replsrc_port_high, repldst_port_high;
 };
 
+#endif /*_XT_CONNTRACK_H*/

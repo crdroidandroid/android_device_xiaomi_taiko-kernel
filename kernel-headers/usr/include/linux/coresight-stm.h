@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef __UAPI_CORESIGHT_STM_H_
 #define __UAPI_CORESIGHT_STM_H_
 
 #include <linux/const.h>
@@ -21,3 +22,4 @@ enum {
 	STM_OPTION_INVARIANT,
 };
 
+#endif

@@ -7,6 +7,7 @@
  *
  */
 
+#ifndef _NET_TIMESTAMPING_H
 #define _NET_TIMESTAMPING_H
 
 #include <linux/types.h>
@@ -202,3 +203,4 @@ struct sock_txtime {
 	__u32			flags;	/* as defined by enum txtime_flags */
 };
 
+#endif /* _NET_TIMESTAMPING_H */

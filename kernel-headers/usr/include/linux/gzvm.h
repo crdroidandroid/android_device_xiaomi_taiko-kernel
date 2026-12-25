@@ -9,6 +9,7 @@
  * This file declares common data structure shared among user space,
  * kernel space, and GenieZone hypervisor.
  */
+#ifndef __GZVM_H__
 #define __GZVM_H__
 
 #include <linux/const.h>
@@ -403,3 +404,4 @@ struct gzvm_dtb_config {
 #define GZVM_SET_DTB_CONFIG       _IOW(GZVM_IOC_MAGIC, 0xff, \
 				       struct gzvm_dtb_config)
 
+#endif /* __GZVM_H__ */

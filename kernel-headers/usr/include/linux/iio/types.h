@@ -8,6 +8,7 @@
  * the Free Software Foundation.
  */
 
+#ifndef _IIO_TYPES_H_
 #define _IIO_TYPES_H_
 
 enum iio_chan_type {
@@ -129,3 +130,4 @@ enum iio_event_direction {
 	IIO_EV_DIR_DOUBLETAP,
 };
 
+#endif /* _IIO_TYPES_H_ */

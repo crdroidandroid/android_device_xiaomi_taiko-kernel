@@ -7,6 +7,7 @@
  * Author(s): Dong Jia Shi <bjsdjshi@linux.vnet.ibm.com>
  */
 
+#ifndef _VFIO_CCW_H_
 #define _VFIO_CCW_H_
 
 #include <linux/types.h>
@@ -52,3 +53,4 @@ struct ccw_crw_region {
 	__u32 pad;
 } __attribute__((packed));
 
+#endif

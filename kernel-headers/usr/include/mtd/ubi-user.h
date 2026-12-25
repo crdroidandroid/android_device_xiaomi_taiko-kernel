@@ -19,6 +19,7 @@
  * Author: Artem Bityutskiy (Битюцкий Артём)
  */
 
+#ifndef __UBI_USER_H__
 #define __UBI_USER_H__
 
 #include <linux/types.h>
@@ -469,3 +470,4 @@ struct ubi_blkcreate_req {
 	__s8  padding[128];
 }  __attribute__((packed));
 
+#endif /* __UBI_USER_H__ */

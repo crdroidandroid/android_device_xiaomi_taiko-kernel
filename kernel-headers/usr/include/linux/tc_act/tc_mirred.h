@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef __LINUX_TC_MIR_H
 #define __LINUX_TC_MIR_H
 
 #include <linux/types.h>
@@ -25,3 +26,4 @@ enum {
 };
 #define TCA_MIRRED_MAX (__TCA_MIRRED_MAX - 1)
 
+#endif

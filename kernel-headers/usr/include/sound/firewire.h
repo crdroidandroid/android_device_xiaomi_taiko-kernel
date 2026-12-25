@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _SOUND_FIREWIRE_H_INCLUDED
 #define _SOUND_FIREWIRE_H_INCLUDED
 
 #include <linux/ioctl.h>
@@ -279,3 +280,4 @@ struct snd_firewire_motu_command_dsp_meter {
 	float data[SNDRV_FIREWIRE_MOTU_COMMAND_DSP_METER_COUNT];
 };
 
+#endif /* _SOUND_FIREWIRE_H_INCLUDED */

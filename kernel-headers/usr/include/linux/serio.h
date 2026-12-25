@@ -6,6 +6,7 @@
  * under the terms of the GNU General Public License version 2 as published by
  * the Free Software Foundation.
  */
+#ifndef _SERIO_H
 #define _SERIO_H
 
 #include <linux/const.h>
@@ -84,3 +85,4 @@
 #define SERIO_FSIA6B	0x42
 #define SERIO_EXTRON_DA_HD_4K_PLUS	0x43
 
+#endif /* _SERIO_H */

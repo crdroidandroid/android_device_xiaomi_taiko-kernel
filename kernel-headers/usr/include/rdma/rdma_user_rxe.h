@@ -31,6 +31,7 @@
  * SOFTWARE.
  */
 
+#ifndef RDMA_USER_RXE_H
 #define RDMA_USER_RXE_H
 
 #include <linux/types.h>
@@ -217,3 +218,4 @@ struct rxe_queue_buf {
 	__u8			data[];
 };
 
+#endif /* RDMA_USER_RXE_H */

@@ -5,6 +5,7 @@
  * definition of the ax25_address structure.
  */
 
+#ifndef	NETROM_KERNEL_H
 #define	NETROM_KERNEL_H
 
 #include <linux/ax25.h>
@@ -33,3 +34,4 @@ struct nr_route_struct {
 	ax25_address	digipeaters[AX25_MAX_DIGIS];
 };
 
+#endif

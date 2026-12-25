@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+#ifndef _SPI_H
 #define _SPI_H
 
 #include <linux/const.h>
@@ -40,3 +41,4 @@
  */
 #define SPI_MODE_USER_MASK	(_BITUL(19) - 1)
 
+#endif /* _SPI_H */

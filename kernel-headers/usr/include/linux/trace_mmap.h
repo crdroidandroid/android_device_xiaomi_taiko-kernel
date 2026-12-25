@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _TRACE_MMAP_H_
 #define _TRACE_MMAP_H_
 
 #include <linux/types.h>
@@ -44,3 +45,4 @@ struct trace_buffer_meta {
 
 #define TRACE_MMAP_IOCTL_GET_READER		_IO('R', 0x20)
 
+#endif /* _TRACE_MMAP_H_ */

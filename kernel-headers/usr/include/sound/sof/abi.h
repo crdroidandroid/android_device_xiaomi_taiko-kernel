@@ -21,6 +21,7 @@
  * 3) Increment PATCH version if you add backwards compatible bug fixes.
  */
 
+#ifndef __INCLUDE_UAPI_SOUND_SOF_ABI_H__
 #define __INCLUDE_UAPI_SOUND_SOF_ABI_H__
 
 #include <linux/types.h>
@@ -62,3 +63,4 @@
 /* SOF IPC4 ABI magic number "SOF4". */
 #define SOF_IPC4_ABI_MAGIC	0x34464F53
 
+#endif

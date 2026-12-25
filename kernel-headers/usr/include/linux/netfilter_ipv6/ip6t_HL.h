@@ -3,6 +3,7 @@
  * Maciej Soltysiak <solt@dns.toxicfilms.tv>
  * Based on HW's TTL module */
 
+#ifndef _IP6T_HL_H
 #define _IP6T_HL_H
 
 #include <linux/types.h>
@@ -21,3 +22,4 @@ struct ip6t_HL_info {
 };
 
 
+#endif

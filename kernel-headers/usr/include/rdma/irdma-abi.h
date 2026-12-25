@@ -6,6 +6,7 @@
  * Copyright (c) 2005 Open Grid Computing, Inc. All rights reserved.
  */
 
+#ifndef IRDMA_ABI_H
 #define IRDMA_ABI_H
 
 #include <linux/types.h>
@@ -116,3 +117,4 @@ struct irdma_create_ah_resp {
 	__u32 ah_id;
 	__u8 rsvd[4];
 };
+#endif /* IRDMA_ABI_H */

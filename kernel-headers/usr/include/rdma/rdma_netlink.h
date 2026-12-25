@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _RDMA_NETLINK_H
 #define _RDMA_NETLINK_H
 
 #include <linux/types.h>
@@ -639,3 +640,4 @@ enum rdma_nl_notify_event_type {
 	RDMA_NETDEV_DETACH_EVENT,
 };
 
+#endif /* _RDMA_NETLINK_H */

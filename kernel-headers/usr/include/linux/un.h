@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _LINUX_UN_H
 #define _LINUX_UN_H
 
 #include <linux/socket.h>
@@ -12,3 +13,4 @@ struct sockaddr_un {
 
 #define SIOCUNIXFILE (SIOCPROTOPRIVATE + 0) /* open a socket file with O_PATH */
 
+#endif /* _LINUX_UN_H */

@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef __LINUX_BRIDGE_EBT_ARP_H
 #define __LINUX_BRIDGE_EBT_ARP_H
 
 #include <linux/types.h>
@@ -34,3 +35,4 @@ struct ebt_arp_info
 	__u8  invflags;
 };
 
+#endif

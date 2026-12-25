@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef __LINUX_KVM_PARA_H
 #define __LINUX_KVM_PARA_H
 
 /*
@@ -35,3 +36,4 @@
  */
 #include <asm/kvm_para.h>
 
+#endif /* __LINUX_KVM_PARA_H */

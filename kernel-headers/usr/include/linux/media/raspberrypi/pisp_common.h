@@ -5,6 +5,7 @@
  * Copyright (C) 2021 - Raspberry Pi Ltd.
  *
  */
+#ifndef _PISP_COMMON_H_
 #define _PISP_COMMON_H_
 
 #include <linux/types.h>
@@ -198,3 +199,4 @@ struct pisp_axi_config {
 	__u16 qos;
 } __attribute__((packed));
 
+#endif /* _PISP_COMMON_H_ */

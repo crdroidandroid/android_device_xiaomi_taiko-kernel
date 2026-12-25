@@ -5,6 +5,7 @@
  * Written by David Howells (dhowells@redhat.com)
  */
 
+#ifndef _LINUX_RXRPC_H
 #define _LINUX_RXRPC_H
 
 #include <linux/types.h>
@@ -117,3 +118,4 @@ enum rxrpc_cmsg_type {
 #define RXKADDATALEN		19270411	/* user data too long */
 #define RXKADILLEGALLEVEL	19270412	/* caller not authorised to use encrypted conns */
 
+#endif /* _LINUX_RXRPC_H */

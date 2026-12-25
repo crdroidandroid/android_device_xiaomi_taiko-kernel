@@ -25,6 +25,7 @@
  * POSSIBILITY OF SUCH DAMAGE.
  */
 
+#ifndef __TEE_H
 #define __TEE_H
 
 #include <linux/ioctl.h>
@@ -400,3 +401,4 @@ struct tee_ioctl_shm_register_data {
  * munmap(): unmaps previously shared memory
  */
 
+#endif /*__TEE_H*/

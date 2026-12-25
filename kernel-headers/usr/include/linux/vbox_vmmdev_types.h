@@ -6,6 +6,7 @@
  * Copyright (C) 2006-2016 Oracle Corporation
  */
 
+#ifndef __UAPI_VBOX_VMMDEV_TYPES_H__
 #define __UAPI_VBOX_VMMDEV_TYPES_H__
 
 #include <asm/bitsperlong.h>
@@ -98,7 +99,11 @@ enum vmmdev_request_type {
 	VMMDEVREQ_SIZEHACK                     = 0x7fffffff
 };
 
+#if __BITS_PER_LONG == 64
 #define VMMDEVREQ_HGCM_CALL VMMDEVREQ_HGCM_CALL64
+#else
+#define VMMDEVREQ_HGCM_CALL VMMDEVREQ_HGCM_CALL32
+#endif
 
 /* vmmdev_request_header.requestor defines */
 
@@ -258,7 +263,11 @@ struct vmmdev_hgcm_function_parameter64 {
 } __attribute__((packed));
 VMMDEV_ASSERT_SIZE(vmmdev_hgcm_function_parameter64, 4 + 12);
 
+#if __BITS_PER_LONG == 64
 #define vmmdev_hgcm_function_parameter vmmdev_hgcm_function_parameter64
+#else
+#define vmmdev_hgcm_function_parameter vmmdev_hgcm_function_parameter32
+#endif
 
 #define VMMDEV_HGCM_F_PARM_DIRECTION_NONE      0x00000000U
 #define VMMDEV_HGCM_F_PARM_DIRECTION_TO_HOST   0x00000001U
@@ -280,3 +289,4 @@ struct vmmdev_hgcm_pagelist {
 };
 VMMDEV_ASSERT_SIZE(vmmdev_hgcm_pagelist, 4 + 2 + 2 + 8);
 
+#endif

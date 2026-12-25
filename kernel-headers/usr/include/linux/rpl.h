@@ -6,6 +6,7 @@
  *  (C) 2020 Alexander Aring <alex.aring@gmail.com>
  */
 
+#ifndef _LINUX_RPL_H
 #define _LINUX_RPL_H
 
 #include <asm/byteorder.h>
@@ -20,11 +21,20 @@ struct ipv6_rpl_sr_hdr {
 	__u8	hdrlen;
 	__u8	type;
 	__u8	segments_left;
+#if defined(__LITTLE_ENDIAN_BITFIELD)
 	__u32	cmpre:4,
 		cmpri:4,
 		reserved:4,
 		pad:4,
 		reserved1:16;
+#elif defined(__BIG_ENDIAN_BITFIELD)
+	__u32	cmpri:4,
+		cmpre:4,
+		pad:4,
+		reserved:20;
+#else
+#error  "Please fix <asm/byteorder.h>"
+#endif
 
 	union {
 		__DECLARE_FLEX_ARRAY(struct in6_addr, addr);
@@ -35,3 +45,4 @@ struct ipv6_rpl_sr_hdr {
 #define rpl_segaddr	segments.addr
 #define rpl_segdata	segments.data
 
+#endif

@@ -14,6 +14,7 @@
  *	2 of the License, or (at your option) any later version.
  */
 
+#ifndef _LINUX_IGMP_H
 #define _LINUX_IGMP_H
 
 #include <linux/types.h>
@@ -64,9 +65,17 @@ struct igmpv3_query {
 	__u8 code;
 	__sum16 csum;
 	__be32 group;
+#if defined(__LITTLE_ENDIAN_BITFIELD)
 	__u8 qrv:3,
 	     suppress:1,
 	     resv:4;
+#elif defined(__BIG_ENDIAN_BITFIELD)
+	__u8 resv:4,
+	     suppress:1,
+	     qrv:3;
+#else
+#error "Please fix <asm/byteorder.h>"
+#endif
 	__u8 qqic;
 	__be16 nsrcs;
 	__be32 srcs[];
@@ -118,3 +127,4 @@ struct igmpv3_query {
  * struct for keeping the multicast list in
  */
 
+#endif /* _LINUX_IGMP_H */

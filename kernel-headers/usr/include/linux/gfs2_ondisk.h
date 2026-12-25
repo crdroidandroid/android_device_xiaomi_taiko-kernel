@@ -8,6 +8,7 @@
  * of the GNU General Public License v.2.
  */
 
+#ifndef __GFS2_ONDISK_DOT_H__
 #define __GFS2_ONDISK_DOT_H__
 
 #include <linux/types.h>
@@ -538,3 +539,4 @@ struct gfs2_quota_lvb {
         __be64 qb_value;       /* Current # blocks allocated */
 };
 
+#endif /* __GFS2_ONDISK_DOT_H__ */

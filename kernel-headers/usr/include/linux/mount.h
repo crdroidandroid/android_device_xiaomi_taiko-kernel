@@ -1,3 +1,4 @@
+#ifndef _LINUX_MOUNT_H
 #define _LINUX_MOUNT_H
 
 #include <linux/types.h>
@@ -213,3 +214,4 @@ struct mnt_id_req {
 #define LSMT_ROOT		0xffffffffffffffff	/* root mount */
 #define LISTMOUNT_REVERSE	(1 << 0) /* List later mounts first */
 
+#endif /* _LINUX_MOUNT_H */

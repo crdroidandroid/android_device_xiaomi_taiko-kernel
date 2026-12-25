@@ -20,6 +20,7 @@
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
 
+#ifndef __ARM_KVM_H__
 #define __ARM_KVM_H__
 
 #define KVM_SPSR_EL1	0
@@ -30,6 +31,7 @@
 #define KVM_SPSR_FIQ	4
 #define KVM_NR_SPSR	5
 
+#ifndef __ASSEMBLY__
 #include <linux/psci.h>
 #include <linux/types.h>
 #include <asm/ptrace.h>
@@ -536,4 +538,6 @@ struct reg_mask_range {
 	__u32 reserved[13];
 };
 
+#endif
 
+#endif /* __ARM_KVM_H__ */

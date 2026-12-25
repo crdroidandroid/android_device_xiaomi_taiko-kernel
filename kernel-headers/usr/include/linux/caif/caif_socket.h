@@ -6,6 +6,7 @@
  * License terms: GNU General Public License (GPL) version 2
  */
 
+#ifndef _LINUX_CAIF_SOCKET_H
 #define _LINUX_CAIF_SOCKET_H
 
 #include <linux/types.h>
@@ -191,3 +192,4 @@ enum caif_socket_opts {
 	CAIFSO_RSP_PARAM	= 129,
 };
 
+#endif /* _LINUX_CAIF_SOCKET_H */

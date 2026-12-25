@@ -1,11 +1,14 @@
 /* SPDX-License-Identifier: (GPL-2.0 WITH Linux-syscall-note) OR MIT */
 /* Copyright 2017-2018 Qiang Yu <yuq825@gmail.com> */
 
+#ifndef __LIMA_DRM_H__
 #define __LIMA_DRM_H__
 
 #include "drm.h"
 
+#if defined(__cplusplus)
 extern "C" {
+#endif
 
 enum drm_lima_param_gpu_id {
 	DRM_LIMA_PARAM_GPU_ID_UNKNOWN,
@@ -166,5 +169,8 @@ struct drm_lima_ctx_free {
 #define DRM_IOCTL_LIMA_CTX_CREATE DRM_IOR(DRM_COMMAND_BASE + DRM_LIMA_CTX_CREATE, struct drm_lima_ctx_create)
 #define DRM_IOCTL_LIMA_CTX_FREE DRM_IOW(DRM_COMMAND_BASE + DRM_LIMA_CTX_FREE, struct drm_lima_ctx_free)
 
+#if defined(__cplusplus)
 }
+#endif
 
+#endif /* __LIMA_DRM_H__ */

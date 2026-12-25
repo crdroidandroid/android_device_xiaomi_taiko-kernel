@@ -4,6 +4,7 @@
  *
  * Copyright (C) 2019 Arm Ltd.
  */
+#ifndef _LINUX_VIRTIO_IOMMU_H
 #define _LINUX_VIRTIO_IOMMU_H
 
 #include <linux/types.h>
@@ -167,3 +168,4 @@ struct virtio_iommu_fault {
 	__le64					address;
 };
 
+#endif

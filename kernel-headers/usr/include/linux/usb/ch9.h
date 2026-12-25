@@ -28,6 +28,7 @@
  *     particular descriptor type.
  */
 
+#ifndef __LINUX_USB_CH9_H
 #define __LINUX_USB_CH9_H
 
 #include <linux/types.h>	/* __u8 etc */
@@ -1271,3 +1272,4 @@ struct usb_set_sel_req {
  */
 #define USB_SELF_POWER_VBUS_MAX_DRAW		100
 
+#endif /* __LINUX_USB_CH9_H */

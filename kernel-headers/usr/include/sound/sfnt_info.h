@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+#ifndef __SOUND_SFNT_INFO_H
 #define __SOUND_SFNT_INFO_H
 
 /*
@@ -13,7 +14,11 @@
  * patch information record
  */
 
+#ifdef SNDRV_BIG_ENDIAN
+#define SNDRV_OSS_PATCHKEY(id) (0xfd00|id)
+#else
 #define SNDRV_OSS_PATCHKEY(id) ((id<<8)|0xfd)
+#endif
 
 /* patch interface header: 16 bytes */
 struct soundfont_patch_info {
@@ -190,3 +195,4 @@ struct snd_emux_misc_mode {
 #define SNDRV_EMUX_IOCTL_MEM_AVAIL	_IOW('H', 0x84, int)
 #define SNDRV_EMUX_IOCTL_MISC_MODE	_IOWR('H', 0x84, struct snd_emux_misc_mode)
 
+#endif /* __SOUND_SFNT_INFO_H */

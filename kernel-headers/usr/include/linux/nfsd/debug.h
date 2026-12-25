@@ -7,6 +7,7 @@
  * Copyright (C) 1995 Olaf Kirch <okir@monad.swb.de>
  */
 
+#ifndef LINUX_NFSD_DEBUG_H
 #define LINUX_NFSD_DEBUG_H
 
 #include <linux/sunrpc/debug.h>
@@ -30,3 +31,4 @@
 
 
 
+#endif /* LINUX_NFSD_DEBUG_H */

@@ -56,6 +56,7 @@
  * SCIF IOCTL interface information
  * -----------------------------------------
  */
+#ifndef SCIF_IOCTL_H
 #define SCIF_IOCTL_H
 
 #include <linux/types.h>
@@ -212,3 +213,4 @@ struct scifioctl_node_ids {
 #define SCIF_FENCE_WAIT		_IOWR('s', 16, __s32)
 #define SCIF_FENCE_SIGNAL	_IOWR('s', 17, struct scifioctl_fence_signal)
 
+#endif /* SCIF_IOCTL_H */

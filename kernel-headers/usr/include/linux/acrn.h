@@ -8,6 +8,7 @@
  * Copyright (C) 2021 Intel Corporation. All rights reserved.
  */
 
+#ifndef _ACRN_H
 #define _ACRN_H
 
 #include <linux/types.h>
@@ -645,3 +646,4 @@ struct acrn_irqfd {
 #define ACRN_IOCTL_IRQFD		\
 	_IOW(ACRN_IOCTL_TYPE, 0x71, struct acrn_irqfd)
 
+#endif /* _ACRN_H */

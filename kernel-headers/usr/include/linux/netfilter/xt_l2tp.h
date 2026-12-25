@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _LINUX_NETFILTER_XT_L2TP_H
 #define _LINUX_NETFILTER_XT_L2TP_H
 
 #include <linux/types.h>
@@ -24,3 +25,4 @@ enum {
 	XT_L2TP_TYPE	= (1 << 3),	/* match L2TP packet type */
 };
 
+#endif /* _LINUX_NETFILTER_XT_L2TP_H */

@@ -4,6 +4,7 @@
  *
  *  Copyright (C) 2017 Dell, Inc.
  */
+#ifndef _LINUX_WMI_H
 #define _LINUX_WMI_H
 
 #include <linux/ioctl.h>
@@ -66,3 +67,4 @@ struct dell_wmi_smbios_buffer {
 /* Dell SMBIOS calling IOCTL command used by dell-smbios-wmi */
 #define DELL_WMI_SMBIOS_CMD	_IOWR(WMI_IOC, 0, struct dell_wmi_smbios_buffer)
 
+#endif

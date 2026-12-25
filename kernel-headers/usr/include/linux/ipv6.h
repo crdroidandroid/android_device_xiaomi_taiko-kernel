@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _IPV6_H
 #define _IPV6_H
 
 #include <linux/libc-compat.h>
@@ -17,15 +18,19 @@
  *	*under construction*
  */
 
+#if __UAPI_DEF_IN6_PKTINFO
 struct in6_pktinfo {
 	struct in6_addr	ipi6_addr;
 	int		ipi6_ifindex;
 };
+#endif
 
+#if __UAPI_DEF_IP6_MTUINFO
 struct ip6_mtuinfo {
 	struct sockaddr_in6	ip6m_addr;
 	__u32			ip6m_mtu;
 };
+#endif
 
 struct in6_ifreq {
 	struct in6_addr	ifr6_addr;
@@ -111,8 +116,15 @@ struct ipv6_destopt_hao {
  */
 
 struct ipv6hdr {
+#if defined(__LITTLE_ENDIAN_BITFIELD)
 	__u8			priority:4,
 				version:4;
+#elif defined(__BIG_ENDIAN_BITFIELD)
+	__u8			version:4,
+				priority:4;
+#else
+#error	"Please fix <asm/byteorder.h>"
+#endif
 	__u8			flow_lbl[3];
 
 	__be16			payload_len;
@@ -191,3 +203,4 @@ enum {
 };
 
 
+#endif /* _IPV6_H */

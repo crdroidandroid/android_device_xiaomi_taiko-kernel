@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef __LINUX_MAGIC_H__
 #define __LINUX_MAGIC_H__
 
 #define ADFS_SUPER_MAGIC	0xadf5
@@ -103,3 +104,4 @@
 #define SECRETMEM_MAGIC		0x5345434d	/* "SECM" */
 #define PID_FS_MAGIC		0x50494446	/* "PIDF" */
 
+#endif /* __LINUX_MAGIC_H__ */

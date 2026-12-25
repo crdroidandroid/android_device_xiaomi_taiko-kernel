@@ -4,6 +4,7 @@
  *  Copyright (c) 1998-1999 by Frank van de Pol <fvdpol@coil.demon.nl>
  *            (c) 1998-1999 by Jaroslav Kysela <perex@perex.cz>
  */
+#ifndef __SOUND_ASEQUENCER_H
 #define __SOUND_ASEQUENCER_H
 
 #include <sound/asound.h>
@@ -647,3 +648,4 @@ struct snd_seq_client_ump_info {
 #define SNDRV_SEQ_IOCTL_QUERY_NEXT_CLIENT	_IOWR('S', 0x51, struct snd_seq_client_info)
 #define SNDRV_SEQ_IOCTL_QUERY_NEXT_PORT	_IOWR('S', 0x52, struct snd_seq_port_info)
 
+#endif /* __SOUND_ASEQUENCER_H */

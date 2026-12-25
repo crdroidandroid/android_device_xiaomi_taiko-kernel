@@ -12,6 +12,7 @@
  * Contact: Sakari Ailus <sakari.ailus@iki.fi>
  */
 
+#ifndef __V4L2_COMMON__
 #define __V4L2_COMMON__
 
 #include <linux/types.h>
@@ -65,3 +66,4 @@ struct v4l2_edid {
 #define V4L2_SUBDEV_SEL_FLAG_SIZE_LE	V4L2_SEL_FLAG_LE
 #define V4L2_SUBDEV_SEL_FLAG_KEEP_CONFIG V4L2_SEL_FLAG_KEEP_CONFIG
 
+#endif /* __V4L2_COMMON__ */

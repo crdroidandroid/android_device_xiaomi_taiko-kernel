@@ -5,6 +5,7 @@
  * Author: Naresh Solanki <Naresh.Solanki@9elements.com>
  */
 
+#ifndef _REGULATOR_H
 #define _REGULATOR_H
 
 #include <stdint.h>
@@ -82,3 +83,4 @@ enum {
 #define REG_GENL_VERSION		0x01
 #define REG_GENL_MCAST_GROUP_NAME	"reg_mc_group"
 
+#endif /* _REGULATOR_H */

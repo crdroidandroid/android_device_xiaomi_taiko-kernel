@@ -7,6 +7,7 @@
  *
  */
 
+#ifndef _QNX4TYPES_H
 #define _QNX4TYPES_H
 
 #include <linux/types.h>
@@ -25,3 +26,4 @@ typedef __le16 qnx4_mgid_t;
 typedef __le32 qnx4_off_t;
 typedef __le16 qnx4_nlink_t;
 
+#endif

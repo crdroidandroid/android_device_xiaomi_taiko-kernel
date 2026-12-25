@@ -6,6 +6,7 @@
  *
  */
 
+#ifndef __MRVL_CN10K_DPI_H__
 #define __MRVL_CN10K_DPI_H__
 
 #include <linux/types.h>
@@ -35,3 +36,4 @@ struct dpi_engine_cfg {
 /* Set Engine FIFO configuration */
 #define DPI_ENGINE_CFG   _IOW(DPI_MAGIC_NUM, 2, struct dpi_engine_cfg)
 
+#endif /* __MRVL_CN10K_DPI_H__ */

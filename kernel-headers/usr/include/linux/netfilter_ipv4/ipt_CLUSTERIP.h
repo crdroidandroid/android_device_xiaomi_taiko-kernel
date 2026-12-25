@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _IPT_CLUSTERIP_H_target
 #define _IPT_CLUSTERIP_H_target
 
 #include <linux/types.h>
@@ -34,3 +35,4 @@ struct ipt_clusterip_tgt_info {
 	struct clusterip_config *config;
 };
 
+#endif /*_IPT_CLUSTERIP_H_target*/

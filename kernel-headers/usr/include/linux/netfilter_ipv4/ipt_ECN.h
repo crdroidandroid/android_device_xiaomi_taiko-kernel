@@ -7,6 +7,7 @@
  * 
  * ipt_ECN.h,v 1.3 2002/05/29 12:17:40 laforge Exp
 */
+#ifndef _IPT_ECN_TARGET_H
 #define _IPT_ECN_TARGET_H
 
 #include <linux/types.h>
@@ -30,3 +31,4 @@ struct ipt_ECN_info {
 	} proto;
 };
 
+#endif /* _IPT_ECN_TARGET_H */

@@ -8,6 +8,7 @@
  * Copyright (c) 1997-2007 Jean Tourrilhes, All Rights Reserved.
  */
 
+#ifndef _LINUX_WIRELESS_H
 #define _LINUX_WIRELESS_H
 
 /************************** DOCUMENTATION **************************/
@@ -1107,3 +1108,4 @@ struct iw_event {
 #define IW_EV_QUAL_PK_LEN	(IW_EV_LCP_PK_LEN + sizeof(struct iw_quality))
 #define IW_EV_POINT_PK_LEN	(IW_EV_LCP_PK_LEN + 4)
 
+#endif /* _LINUX_WIRELESS_H */

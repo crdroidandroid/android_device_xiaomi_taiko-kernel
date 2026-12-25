@@ -5,6 +5,7 @@
  * Copyright 2016 Cisco Systems, Inc. and/or its affiliates. All rights reserved.
  */
 
+#ifndef _CEC_UAPI_H
 #define _CEC_UAPI_H
 
 #include <linux/types.h>
@@ -1209,3 +1210,4 @@ static __inline__ int cec_is_cdc_only(const struct cec_log_addrs *las)
 	       (las->flags & CEC_LOG_ADDRS_FL_CDC_ONLY);
 }
 
+#endif

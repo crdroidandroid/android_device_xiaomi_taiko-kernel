@@ -18,6 +18,7 @@
  * OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
  */
 
+#ifndef __LINUX_NFC_H
 #define __LINUX_NFC_H
 
 #include <linux/types.h>
@@ -313,3 +314,4 @@ struct sockaddr_nfc_llcp {
 #define NFC_LLCP_REMOTE_LTO	3
 #define NFC_LLCP_REMOTE_RW	4
 
+#endif /*__LINUX_NFC_H */

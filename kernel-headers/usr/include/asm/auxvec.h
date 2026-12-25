@@ -14,6 +14,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
+#ifndef __ASM_AUXVEC_H
 #define __ASM_AUXVEC_H
 
 /* vDSO location */
@@ -22,3 +23,4 @@
 
 #define AT_VECTOR_SIZE_ARCH 2 /* entries in ARCH_DLINFO */
 
+#endif

@@ -2,6 +2,7 @@
 /*
  * Copyright (C) 2021 OpenSynergy GmbH
  */
+#ifndef VIRTIO_SND_IF_H
 #define VIRTIO_SND_IF_H
 
 #include <linux/virtio_types.h>
@@ -484,3 +485,4 @@ struct virtio_snd_ctl_event {
 	__le16 mask;
 };
 
+#endif /* VIRTIO_SND_IF_H */

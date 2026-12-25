@@ -43,6 +43,7 @@
  * DAMAGE.
  */
 
+#ifndef _CAN_RAW_H
 #define _CAN_RAW_H
 
 #include <linux/can.h>
@@ -82,3 +83,4 @@ struct can_raw_vcid_options {
 #define CAN_RAW_XL_VCID_TX_PASS		0x02
 #define CAN_RAW_XL_VCID_RX_FILTER	0x04
 
+#endif /* !_UAPI_CAN_RAW_H */

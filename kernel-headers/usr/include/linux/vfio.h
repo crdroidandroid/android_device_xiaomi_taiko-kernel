@@ -9,6 +9,7 @@
  * it under the terms of the GNU General Public License version 2 as
  * published by the Free Software Foundation.
  */
+#ifndef VFIO_H
 #define VFIO_H
 
 #include <linux/types.h>
@@ -1834,3 +1835,4 @@ struct vfio_iommu_spapr_tce_remove {
 
 /* ***************************************************************** */
 
+#endif /* VFIO_H */

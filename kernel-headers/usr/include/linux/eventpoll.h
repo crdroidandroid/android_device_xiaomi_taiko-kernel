@@ -12,6 +12,7 @@
  *
  */
 
+#ifndef _LINUX_EVENTPOLL_H
 #define _LINUX_EVENTPOLL_H
 
 /* For O_CLOEXEC */
@@ -73,7 +74,11 @@
  *
  * UML/x86_64 needs the same packing as x86_64
  */
+#ifdef __x86_64__
+#define EPOLL_PACKED __attribute__((packed))
+#else
 #define EPOLL_PACKED
+#endif
 
 struct epoll_event {
 	__poll_t events;
@@ -93,3 +98,4 @@ struct epoll_params {
 #define EPIOCSPARAMS _IOW(EPOLL_IOC_TYPE, 0x01, struct epoll_params)
 #define EPIOCGPARAMS _IOR(EPOLL_IOC_TYPE, 0x02, struct epoll_params)
 
+#endif /* _LINUX_EVENTPOLL_H */

@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _ASM_GENERIC_RESOURCE_H
 #define _ASM_GENERIC_RESOURCE_H
 
 /*
@@ -18,15 +19,25 @@
 #define RLIMIT_STACK		3	/* max stack size */
 #define RLIMIT_CORE		4	/* max core file size */
 
+#ifndef RLIMIT_RSS
 # define RLIMIT_RSS		5	/* max resident set size */
+#endif
 
+#ifndef RLIMIT_NPROC
 # define RLIMIT_NPROC		6	/* max number of processes */
+#endif
 
+#ifndef RLIMIT_NOFILE
 # define RLIMIT_NOFILE		7	/* max number of open files */
+#endif
 
+#ifndef RLIMIT_MEMLOCK
 # define RLIMIT_MEMLOCK		8	/* max locked-in-memory address space */
+#endif
 
+#ifndef RLIMIT_AS
 # define RLIMIT_AS		9	/* address space limit */
+#endif
 
 #define RLIMIT_LOCKS		10	/* maximum file locks held */
 #define RLIMIT_SIGPENDING	11	/* max number of pending signals */
@@ -43,6 +54,9 @@
  *
  * Some architectures override this (for compatibility reasons):
  */
+#ifndef RLIM_INFINITY
 # define RLIM_INFINITY		(~0UL)
+#endif
 
 
+#endif /* _ASM_GENERIC_RESOURCE_H */

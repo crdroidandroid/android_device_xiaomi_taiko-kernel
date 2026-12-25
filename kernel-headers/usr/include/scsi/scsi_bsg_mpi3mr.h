@@ -7,6 +7,7 @@
  *
  */
 
+#ifndef SCSI_BSG_MPI3MR_H_INCLUDED
 #define SCSI_BSG_MPI3MR_H_INCLUDED
 
 #include <linux/types.h>
@@ -577,3 +578,4 @@ struct mpi3_scsi_task_mgmt_reply {
 #define MPI3_BSG_FUNCTION_SMP_PASSTHROUGH               (0x22)
 #define MPI3_BSG_FUNCTION_NVME_ENCAPSULATED             (0x24)
 
+#endif

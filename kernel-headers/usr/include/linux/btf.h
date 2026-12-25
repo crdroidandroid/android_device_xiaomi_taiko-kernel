@@ -1,5 +1,6 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
 /* Copyright (c) 2018 Facebook */
+#ifndef __LINUX_BTF_H__
 #define __LINUX_BTF_H__
 
 #include <linux/types.h>
@@ -196,3 +197,4 @@ struct btf_enum64 {
 	__u32	val_hi32;
 };
 
+#endif /* __LINUX_BTF_H__ */

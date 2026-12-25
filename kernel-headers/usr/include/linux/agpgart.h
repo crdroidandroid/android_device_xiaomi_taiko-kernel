@@ -24,6 +24,7 @@
  *
  */
 
+#ifndef _AGP_H
 #define _AGP_H
 
 #define AGPIOC_BASE       'A'
@@ -41,9 +42,13 @@
 
 #define AGP_DEVICE      "/dev/agpgart"
 
+#ifndef TRUE
 #define TRUE 1
+#endif
 
+#ifndef FALSE
 #define FALSE 0
+#endif
 
 #include <linux/types.h>
 
@@ -103,3 +108,4 @@ typedef struct _agp_unbind {
 } agp_unbind;
 
 
+#endif /* _AGP_H */

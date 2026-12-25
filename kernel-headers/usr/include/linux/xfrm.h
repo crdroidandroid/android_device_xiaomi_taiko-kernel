@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _LINUX_XFRM_H
 #define _LINUX_XFRM_H
 
 #include <linux/in6.h>
@@ -574,3 +575,4 @@ enum xfrm_nlgroups {
 };
 #define XFRMNLGRP_MAX	(__XFRMNLGRP_MAX - 1)
 
+#endif /* _LINUX_XFRM_H */

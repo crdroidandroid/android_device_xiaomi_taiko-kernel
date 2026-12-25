@@ -7,6 +7,7 @@
  *
  * This software is distributed under GNU GPL v2, 1991
 */
+#ifndef _XT_CHECKSUM_TARGET_H
 #define _XT_CHECKSUM_TARGET_H
 
 #include <linux/types.h>
@@ -17,3 +18,4 @@ struct xt_CHECKSUM_info {
 	__u8 operation;	/* bitset of operations */
 };
 
+#endif /* _XT_CHECKSUM_TARGET_H */

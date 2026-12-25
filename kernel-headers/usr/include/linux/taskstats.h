@@ -14,6 +14,7 @@
  * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
  */
 
+#ifndef _LINUX_TASKSTATS_H
 #define _LINUX_TASKSTATS_H
 
 #include <linux/types.h>
@@ -248,3 +249,4 @@ enum {
 #define TASKSTATS_GENL_NAME	"TASKSTATS"
 #define TASKSTATS_GENL_VERSION	0x1
 
+#endif /* _LINUX_TASKSTATS_H */

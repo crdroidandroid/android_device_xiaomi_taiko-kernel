@@ -4,6 +4,7 @@
  * Copyright (c) 2016, Mellanox Technologies. All rights reserved.
  */
 
+#ifndef __LINUX_TC_TUNNEL_KEY_H
 #define __LINUX_TC_TUNNEL_KEY_H
 
 #include <linux/pkt_cls.h>
@@ -91,3 +92,4 @@ enum {
 #define TCA_TUNNEL_KEY_ENC_OPT_ERSPAN_MAX \
 	(__TCA_TUNNEL_KEY_ENC_OPT_ERSPAN_MAX - 1)
 
+#endif

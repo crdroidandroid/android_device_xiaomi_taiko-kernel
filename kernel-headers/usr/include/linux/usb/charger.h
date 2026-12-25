@@ -3,6 +3,7 @@
  * USB device APIs.
  */
 
+#ifndef __LINUX_USB_CHARGER_H
 #define __LINUX_USB_CHARGER_H
 
 /*
@@ -27,3 +28,4 @@ enum usb_charger_state {
 	USB_CHARGER_ABSENT = 2,
 };
 
+#endif /* __LINUX_USB_CHARGER_H */

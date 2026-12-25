@@ -31,6 +31,7 @@
  * SOFTWARE.
  */
 
+#ifndef HNS_ABI_USER_H
 #define HNS_ABI_USER_H
 
 #include <linux/types.h>
@@ -152,3 +153,4 @@ struct hns_roce_ib_create_ah_resp {
 	__u8 tc_mode;
 };
 
+#endif /* HNS_ABI_USER_H */

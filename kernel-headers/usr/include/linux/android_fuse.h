@@ -1,6 +1,7 @@
 /* SPDX-License-Identifier: GPL-2.0 OR BSD-3-Clause WITH Linux-syscall-note */
 /* Copyright (c) 2022 Google LLC */
 
+#ifndef _LINUX_ANDROID_FUSE_H
 #define _LINUX_ANDROID_FUSE_H
 
 #include <stdint.h>
@@ -104,3 +105,4 @@ struct fuse_bpf_args {
 
 struct bpf_prog *fuse_get_bpf_prog(struct file *file);
 
+#endif  /* _LINUX_ANDROID_FUSE_H */

@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _BTRFS_CTREE_H_
 #define _BTRFS_CTREE_H_
 
 #include <linux/btrfs.h>
@@ -351,7 +352,9 @@
  * The key is built like this:
  * (UUID_upper_64_bits, BTRFS_UUID_KEY*, UUID_lower_64_bits).
  */
+#if BTRFS_UUID_SIZE != 16
 #error "UUID items require BTRFS_UUID_SIZE == 16!"
+#endif
 #define BTRFS_UUID_KEY_SUBVOL	251	/* for UUIDs assigned to subvols */
 #define BTRFS_UUID_KEY_RECEIVED_SUBVOL	252	/* for UUIDs assigned to
 						 * received subvols */
@@ -1316,3 +1319,4 @@ struct btrfs_verity_descriptor_item {
 	__u8 encryption;
 } __attribute__ ((__packed__));
 
+#endif /* _BTRFS_CTREE_H_ */

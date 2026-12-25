@@ -18,6 +18,7 @@
  * 9/17/04 - jbarnes - remove test program, move some #defines to the driver
  */
 
+#ifndef _LINUX_MMTIMER_H
 #define _LINUX_MMTIMER_H
 
 /*
@@ -53,3 +54,4 @@
 #define MMTIMER_MMAPAVAIL _IO(MMTIMER_IOCTL_BASE, 6)
 #define MMTIMER_GETCOUNTER _IOR(MMTIMER_IOCTL_BASE, 9, unsigned long)
 
+#endif /* _LINUX_MMTIMER_H */

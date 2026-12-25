@@ -20,6 +20,7 @@
  *		2 of the License, or (at your option) any later version.
  */
  
+#ifndef _LINUX_IF_HIPPI_H
 #define _LINUX_IF_HIPPI_H
 
 #include <linux/types.h>
@@ -77,23 +78,53 @@ struct hipnet_statistics {
 
 
 struct hippi_fp_hdr {
+#if 0
 	__u8		ulp;				/* must contain 4 */
+#if defined (__BIG_ENDIAN_BITFIELD)
 	__u8		d1_data_present:1;		/* must be 1 */
 	__u8		start_d2_burst_boundary:1;	/* must be zero */
 	__u8		reserved:6;			/* must be zero */
+#if 0
 	__u16		reserved1:5;
 	__u16		d1_area_size:8;			/* must be 3 */
 	__u16		d2_offset:3;			/* must be zero */
+#endif
+#elif defined(__LITTLE_ENDIAN_BITFIELD)
+	__u8		reserved:6;			/* must be zero */
+	__u8	 	start_d2_burst_boundary:1;	/* must be zero */
+	__u8		d1_data_present:1;		/* must be 1 */
+#if 0
+	__u16		d2_offset:3;			/* must be zero */
+	__u16		d1_area_size:8;			/* must be 3 */
+	__u16		reserved1:5;			/* must be zero */
+#endif
+#else
+#error	"Please fix <asm/byteorder.h>"
+#endif
+#else
+	__be32		fixed;
+#endif
 	__be32		d2_size;
 } __attribute__((packed));
 
 struct hippi_le_hdr {
+#if defined (__BIG_ENDIAN_BITFIELD)
 	__u8		fc:3;
 	__u8		double_wide:1;
 	__u8		message_type:4;
+#elif defined(__LITTLE_ENDIAN_BITFIELD)
+	__u8		message_type:4;
+	__u8		double_wide:1;
+	__u8		fc:3;
+#endif
 	__u8		dest_switch_addr[3];
+#if defined (__BIG_ENDIAN_BITFIELD)
 	__u8		dest_addr_type:4,
 			src_addr_type:4;
+#elif defined(__LITTLE_ENDIAN_BITFIELD)
+	__u8		src_addr_type:4,
+			dest_addr_type:4;
+#endif
 	__u8		src_switch_addr[3];
 	__u16		reserved;
 	__u8		daddr[HIPPI_ALEN];
@@ -120,3 +151,4 @@ struct hippi_hdr {
 	struct hippi_snap_hdr	snap;
 } __attribute__((packed));
 
+#endif	/* _LINUX_IF_HIPPI_H */

@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef CCISS_DEFS_H
 #define CCISS_DEFS_H
 
 #include <linux/types.h>
@@ -127,3 +128,4 @@ typedef struct _ErrorInfo_struct {
 
 #pragma pack()
 
+#endif /* CCISS_DEFS_H */

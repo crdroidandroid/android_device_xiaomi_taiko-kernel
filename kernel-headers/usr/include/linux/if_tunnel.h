@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _IF_TUNNEL_H_
 #define _IF_TUNNEL_H_
 
 #include <linux/types.h>
@@ -215,3 +216,4 @@ enum {
 	__IP_TUNNEL_FLAG_NUM,
 };
 
+#endif /* _IF_TUNNEL_H_ */

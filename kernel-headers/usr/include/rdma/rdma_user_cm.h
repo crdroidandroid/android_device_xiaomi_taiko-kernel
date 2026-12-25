@@ -31,6 +31,7 @@
  * SOFTWARE.
  */
 
+#ifndef RDMA_USER_CM_H
 #define RDMA_USER_CM_H
 
 #include <linux/types.h>
@@ -337,3 +338,4 @@ struct rdma_ucm_migrate_resp {
 	__u32 events_reported;
 };
 
+#endif /* RDMA_USER_CM_H */

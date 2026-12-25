@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _IP6T_RT_H
 #define _IP6T_RT_H
 
 #include <linux/types.h>
@@ -30,3 +31,4 @@ struct ip6t_rt {
 #define IP6T_RT_INV_LEN		0x04	/* Invert the sense of length. */
 #define IP6T_RT_INV_MASK	0x07	/* All possible flags. */
 
+#endif /*_IP6T_RT_H*/

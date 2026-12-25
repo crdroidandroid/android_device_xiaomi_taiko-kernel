@@ -2,6 +2,7 @@
 /*
  * Copyright (C) 2021 Intel Corporation.
  */
+#ifndef _WWAN_H_
 #define _WWAN_H_
 
 enum {
@@ -12,3 +13,4 @@ enum {
 };
 #define IFLA_WWAN_MAX (__IFLA_WWAN_MAX - 1)
 
+#endif /* _WWAN_H_ */

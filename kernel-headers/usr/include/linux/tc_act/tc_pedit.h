@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef __LINUX_TC_PED_H
 #define __LINUX_TC_PED_H
 
 #include <linux/types.h>
@@ -66,3 +67,4 @@ struct tc_pedit_sel {
 
 #define tc_pedit tc_pedit_sel
 
+#endif

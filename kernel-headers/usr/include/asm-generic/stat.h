@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef __ASM_GENERIC_STAT_H
 #define __ASM_GENERIC_STAT_H
 
 /*
@@ -44,6 +45,7 @@ struct stat {
 };
 
 /* This matches struct stat64 in glibc2.1. Only used for 32 bit. */
+#if __BITS_PER_LONG != 64 || defined(__ARCH_WANT_STAT64)
 struct stat64 {
 	unsigned long long st_dev;	/* Device.  */
 	unsigned long long st_ino;	/* File serial number.  */
@@ -66,4 +68,6 @@ struct stat64 {
 	unsigned int	__unused4;
 	unsigned int	__unused5;
 };
+#endif
 
+#endif /* __ASM_GENERIC_STAT_H */

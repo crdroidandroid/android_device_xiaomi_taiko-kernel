@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _LINUX_TTY_H
 #define _LINUX_TTY_H
 
 /*
@@ -42,3 +43,4 @@
 /* Always the newest line discipline + 1 */
 #define NR_LDISCS	31
 
+#endif /* _LINUX_TTY_H */

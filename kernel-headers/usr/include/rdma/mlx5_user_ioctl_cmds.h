@@ -30,6 +30,7 @@
  * SOFTWARE.
  */
 
+#ifndef MLX5_USER_IOCTL_CMDS_H
 #define MLX5_USER_IOCTL_CMDS_H
 
 #include <linux/types.h>
@@ -359,3 +360,4 @@ enum mlx5_ib_get_data_direct_sysfs_path_attrs {
 	MLX5_IB_ATTR_GET_DATA_DIRECT_SYSFS_PATH = (1U << UVERBS_ID_NS_SHIFT),
 };
 
+#endif

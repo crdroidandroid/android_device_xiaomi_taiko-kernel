@@ -4,6 +4,7 @@
 /* Written 1995-1999 by Werner Almesberger, EPFL LRC/ICA */
  
 
+#ifndef _LINUX_ATMARP_H
 #define _LINUX_ATMARP_H
 
 #include <linux/types.h>
@@ -38,3 +39,4 @@ struct atmarp_ctrl {
 	__be32			ip;	/* IP address (act_need only) */
 };
 
+#endif

@@ -7,6 +7,7 @@
  *
  * Copyright 2019 Google LLC
  */
+#ifndef _LINUX_FSVERITY_H
 #define _LINUX_FSVERITY_H
 
 #include <linux/ioctl.h>
@@ -92,3 +93,4 @@ struct fsverity_read_metadata_arg {
 #define FS_IOC_READ_VERITY_METADATA \
 	_IOWR('f', 135, struct fsverity_read_metadata_arg)
 
+#endif /* _LINUX_FSVERITY_H */

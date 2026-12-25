@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _LINUX_LIMITS_H
 #define _LINUX_LIMITS_H
 
 #define NR_OPEN	        1024
@@ -17,3 +18,4 @@
 
 #define RTSIG_MAX	  32
 
+#endif

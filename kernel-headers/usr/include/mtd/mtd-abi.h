@@ -18,6 +18,7 @@
  *
  */
 
+#ifndef __MTD_ABI_H__
 #define __MTD_ABI_H__
 
 #include <linux/types.h>
@@ -338,3 +339,4 @@ static __inline__ int mtd_type_is_nand_user(const struct mtd_info_user *mtd)
 	return mtd->type == MTD_NANDFLASH || mtd->type == MTD_MLCNANDFLASH;
 }
 
+#endif /* __MTD_ABI_H__ */

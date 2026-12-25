@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef __LINUX_NSFS_H
 #define __LINUX_NSFS_H
 
 #include <linux/ioctl.h>
@@ -41,3 +42,4 @@ struct mnt_ns_info {
 /* Get previous namespace. */
 #define NS_MNT_GET_PREV		_IOR(NSIO, 12, struct mnt_ns_info)
 
+#endif /* __LINUX_NSFS_H */

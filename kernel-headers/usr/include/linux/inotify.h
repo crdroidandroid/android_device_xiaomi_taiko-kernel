@@ -5,6 +5,7 @@
  * Copyright (C) 2005 John McCutchan
  */
 
+#ifndef _LINUX_INOTIFY_H
 #define _LINUX_INOTIFY_H
 
 /* For O_CLOEXEC and O_NONBLOCK */
@@ -80,3 +81,4 @@ struct inotify_event {
  */
 #define INOTIFY_IOC_SETNEXTWD	_IOW('I', 0, __s32)
 
+#endif /* _LINUX_INOTIFY_H */

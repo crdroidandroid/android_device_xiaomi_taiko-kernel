@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _LINUX_NETFILTER_XT_IPRANGE_H
 #define _LINUX_NETFILTER_XT_IPRANGE_H 1
 
 #include <linux/types.h>
@@ -17,3 +18,4 @@ struct xt_iprange_mtinfo {
 	__u8 flags;
 };
 
+#endif /* _LINUX_NETFILTER_XT_IPRANGE_H */

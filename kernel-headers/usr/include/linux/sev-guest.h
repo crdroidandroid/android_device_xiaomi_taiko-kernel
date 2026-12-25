@@ -9,6 +9,7 @@
  * SEV API specification is available at: https://developer.amd.com/sev/
  */
 
+#ifndef __UAPI_LINUX_SEV_GUEST_H_
 #define __UAPI_LINUX_SEV_GUEST_H_
 
 #include <linux/types.h>
@@ -95,3 +96,4 @@ struct snp_ext_report_req {
 #define SNP_GUEST_VMM_ERR_INVALID_LEN	1
 #define SNP_GUEST_VMM_ERR_BUSY		2
 
+#endif /* __UAPI_LINUX_SEV_GUEST_H_ */

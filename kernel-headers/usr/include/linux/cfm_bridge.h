@@ -1,5 +1,6 @@
 /* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
 
+#ifndef _LINUX_CFM_BRIDGE_H_
 #define _LINUX_CFM_BRIDGE_H_
 
 #include <linux/types.h>
@@ -60,3 +61,4 @@ enum br_cfm_ccm_interval {
 	BR_CFM_CCM_INTERVAL_10_MIN,
 };
 
+#endif

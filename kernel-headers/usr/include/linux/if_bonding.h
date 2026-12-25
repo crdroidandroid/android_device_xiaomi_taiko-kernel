@@ -41,6 +41,7 @@
  *      - added definitions for various XOR hashing policies
  */
 
+#ifndef _LINUX_IF_BONDING_H
 #define _LINUX_IF_BONDING_H
 
 #include <linux/if.h>
@@ -151,3 +152,4 @@ enum {
 };
 #define BOND_3AD_STAT_MAX (__BOND_3AD_STAT_MAX - 1)
 
+#endif /* _LINUX_IF_BONDING_H */

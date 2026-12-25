@@ -1,5 +1,6 @@
 /* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
 
+#ifndef _LINUX_MRP_BRIDGE_H_
 #define _LINUX_MRP_BRIDGE_H_
 
 #include <linux/types.h>
@@ -70,3 +71,4 @@ enum br_mrp_sub_tlv_header_type {
 	BR_MRP_SUB_TLV_HEADER_TEST_AUTO_MGR = 0x3,
 };
 
+#endif

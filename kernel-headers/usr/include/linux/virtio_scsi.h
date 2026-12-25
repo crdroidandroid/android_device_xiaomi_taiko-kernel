@@ -24,6 +24,7 @@
  * SUCH DAMAGE.
  */
 
+#ifndef _LINUX_VIRTIO_SCSI_H
 #define _LINUX_VIRTIO_SCSI_H
 
 #include <linux/virtio_types.h>
@@ -32,8 +33,12 @@
 #define VIRTIO_SCSI_CDB_DEFAULT_SIZE   32
 #define VIRTIO_SCSI_SENSE_DEFAULT_SIZE 96
 
+#ifndef VIRTIO_SCSI_CDB_SIZE
 #define VIRTIO_SCSI_CDB_SIZE VIRTIO_SCSI_CDB_DEFAULT_SIZE
+#endif
+#ifndef VIRTIO_SCSI_SENSE_SIZE
 #define VIRTIO_SCSI_SENSE_SIZE VIRTIO_SCSI_SENSE_DEFAULT_SIZE
+#endif
 
 /* SCSI command request, followed by data-out */
 struct virtio_scsi_cmd_req {
@@ -164,3 +169,4 @@ struct virtio_scsi_config {
 #define VIRTIO_SCSI_S_ACA                      3
 
 
+#endif /* _LINUX_VIRTIO_SCSI_H */

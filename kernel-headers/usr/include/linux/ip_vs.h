@@ -4,6 +4,7 @@
  *      data structure and functionality definitions
  */
 
+#ifndef _IP_VS_H
 #define _IP_VS_H
 
 #include <linux/types.h>	/* For __beXX types in userland */
@@ -470,3 +471,4 @@ enum {
 
 #define IPVS_INFO_ATTR_MAX (__IPVS_INFO_ATTR_MAX - 1)
 
+#endif	/* _IP_VS_H */

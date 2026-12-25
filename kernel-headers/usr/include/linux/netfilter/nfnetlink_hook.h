@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _NFNL_HOOK_H_
 #define _NFNL_HOOK_H_
 
 enum nfnl_hook_msg_types {
@@ -78,3 +79,4 @@ enum nfnl_hook_bpf_attributes {
 };
 #define NFNLA_HOOK_BPF_MAX (__NFNLA_HOOK_BPF_MAX - 1)
 
+#endif /* _NFNL_HOOK_H */

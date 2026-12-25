@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _NF_SYNPROXY_H
 #define _NF_SYNPROXY_H
 
 #include <linux/types.h>
@@ -19,3 +20,4 @@ struct nf_synproxy_info {
 	__u16	mss;
 };
 
+#endif /* _NF_SYNPROXY_H */

@@ -1,11 +1,17 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _LINUX_TYPES_H
 #define _LINUX_TYPES_H
 
 #include <asm/types.h>
 
+#ifndef __ASSEMBLY__
 
 #include <linux/posix_types.h>
 
+#ifdef __SIZEOF_INT128__
+typedef __signed__ __int128 __s128 __attribute__((aligned(16)));
+typedef unsigned __int128 __u128 __attribute__((aligned(16)));
+#endif
 
 /*
  * Below are truly Linux-specific types that should never collide with
@@ -13,7 +19,11 @@
  */
 
 /* sparse defines __CHECKER__; see Documentation/dev-tools/sparse.rst */
+#ifdef __CHECKER__
+#define __bitwise	__attribute__((bitwise))
+#else
 #define __bitwise
+#endif
 
 /* The kernel doesn't use this legacy form, but user space does */
 #define __bitwise__ __bitwise
@@ -44,3 +54,5 @@ typedef __u32 __bitwise __wsum;
 
 typedef unsigned __bitwise __poll_t;
 
+#endif /*  __ASSEMBLY__ */
+#endif /* _LINUX_TYPES_H */

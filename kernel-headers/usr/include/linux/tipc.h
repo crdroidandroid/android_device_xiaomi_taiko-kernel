@@ -35,6 +35,7 @@
  * POSSIBILITY OF SUCH DAMAGE.
  */
 
+#ifndef _LINUX_TIPC_H_
 #define _LINUX_TIPC_H_
 
 #include <linux/types.h>
@@ -136,11 +137,17 @@ struct tipc_event {
  * Socket API
  */
 
+#ifndef AF_TIPC
 #define AF_TIPC		30
+#endif
 
+#ifndef PF_TIPC
 #define PF_TIPC		AF_TIPC
+#endif
 
+#ifndef SOL_TIPC
 #define SOL_TIPC	271
+#endif
 
 #define TIPC_ADDR_MCAST         1
 #define TIPC_SERVICE_RANGE      1
@@ -305,3 +312,4 @@ static __inline__ unsigned int tipc_node(__u32 addr)
 	return addr & TIPC_NODE_MASK;
 }
 
+#endif

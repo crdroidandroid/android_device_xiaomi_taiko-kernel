@@ -13,6 +13,7 @@
  * 2 of the License, or (at your option) any later version.
  */
 
+#ifndef _CXLFLASH_IOCTL_H
 #define _CXLFLASH_IOCTL_H
 
 #include <linux/types.h>
@@ -272,3 +273,4 @@ union cxlflash_ht_ioctls {
 #define HT_CXLFLASH_AFU_DEBUG	  CXL_IOWR(0xBE, ht_cxlflash_afu_debug)
 
 
+#endif /* ifndef _CXLFLASH_IOCTL_H */

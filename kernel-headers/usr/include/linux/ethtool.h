@@ -11,6 +11,7 @@
  * Portions Copyright (C) Sun Microsystems 2008
  */
 
+#ifndef _LINUX_ETHTOOL_H
 #define _LINUX_ETHTOOL_H
 
 #include <linux/const.h>
@@ -2546,3 +2547,4 @@ enum phy_upstream {
 	PHY_UPSTREAM_PHY,
 };
 
+#endif /* _LINUX_ETHTOOL_H */

@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef CCISS_IOCTLH
 #define CCISS_IOCTLH
 
 #include <linux/types.h>
@@ -85,3 +86,4 @@ typedef struct _LogvolInfo_struct{
 #define CCISS_GETLUNINFO   _IOR(CCISS_IOC_MAGIC, 17, LogvolInfo_struct)
 #define CCISS_BIG_PASSTHRU _IOWR(CCISS_IOC_MAGIC, 18, BIG_IOCTL_Command_struct)
 
+#endif /* CCISS_IOCTLH */

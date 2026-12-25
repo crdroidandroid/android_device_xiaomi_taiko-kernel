@@ -19,6 +19,7 @@
  *  Foundation, Inc., 675 Mass Ave, Cambridge, MA 02139, USA.
  */
 
+#ifndef _PTP_CLOCK_H_
 #define _PTP_CLOCK_H_
 
 #include <linux/ioctl.h>
@@ -252,3 +253,4 @@ struct ptp_extts_event {
 	unsigned int rsv[2];     /* Reserved for future use. */
 };
 
+#endif

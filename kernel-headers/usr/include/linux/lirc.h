@@ -3,6 +3,7 @@
  * lirc.h - linux infrared remote control header file
  */
 
+#ifndef _LINUX_LIRC_H
 #define _LINUX_LIRC_H
 
 #include <linux/types.h>
@@ -233,3 +234,4 @@ enum rc_proto {
 	RC_PROTO_MAX		= RC_PROTO_XBOX_DVD,
 };
 
+#endif

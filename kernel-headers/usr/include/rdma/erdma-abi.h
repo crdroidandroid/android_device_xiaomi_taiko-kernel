@@ -3,6 +3,7 @@
  * Copyright (c) 2020-2022, Alibaba Group.
  */
 
+#ifndef __ERDMA_USER_H__
 #define __ERDMA_USER_H__
 
 #include <linux/types.h>
@@ -45,3 +46,4 @@ struct erdma_uresp_alloc_ctx {
 	__aligned_u64 cdb;
 };
 
+#endif

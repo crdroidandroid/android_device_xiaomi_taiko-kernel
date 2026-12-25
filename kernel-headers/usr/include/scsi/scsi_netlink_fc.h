@@ -4,6 +4,7 @@
  *
  *  Copyright (C) 2006   James Smart, Emulex Corporation
  */
+#ifndef SCSI_NETLINK_FC_H
 #define SCSI_NETLINK_FC_H
 
 #include <linux/types.h>
@@ -56,4 +57,5 @@ struct fc_nl_event {
 } __attribute__((aligned(sizeof(__u64))));
 
 
+#endif /* SCSI_NETLINK_FC_H */
 

@@ -3,6 +3,7 @@
  * Copyright 2020-2021 Amazon.com, Inc. or its affiliates. All Rights Reserved.
  */
 
+#ifndef _LINUX_NITRO_ENCLAVES_H_
 #define _LINUX_NITRO_ENCLAVES_H_
 
 #include <linux/types.h>
@@ -355,3 +356,4 @@ struct ne_enclave_start_info {
 	__u64	enclave_cid;
 };
 
+#endif /* _LINUX_NITRO_ENCLAVES_H_ */

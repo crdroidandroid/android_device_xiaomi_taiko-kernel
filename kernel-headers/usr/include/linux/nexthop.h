@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _LINUX_NEXTHOP_H
 #define _LINUX_NEXTHOP_H
 
 #include <linux/types.h>
@@ -153,3 +154,4 @@ enum {
 
 #define NHA_GROUP_STATS_ENTRY_MAX	(__NHA_GROUP_STATS_ENTRY_MAX - 1)
 
+#endif

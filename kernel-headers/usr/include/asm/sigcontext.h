@@ -14,10 +14,17 @@
  * You should have received a copy of the GNU General Public License
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
+#ifndef __ASM_SIGCONTEXT_H
 #define __ASM_SIGCONTEXT_H
 
+#ifndef __ASSEMBLY__
 
 #include <linux/types.h>
+
+#if !defined(__SIZEOF_INT128__) && !defined(__UINT128_T_COMPAT)
+#define __UINT128_T_COMPAT
+typedef struct { __u64 val[2]; } __attribute__((aligned(16))) __uint128_t;
+#endif
 
 /*
  * Signal context structure - contains all info to do with the state
@@ -181,6 +188,7 @@ struct zt_context {
 	__u16 __reserved[3];
 };
 
+#endif /* !__ASSEMBLY__ */
 
 #include <asm/sve_context.h>
 
@@ -343,3 +351,4 @@ struct zt_context {
 #define ZT_SIG_CONTEXT_SIZE(n) \
 	(sizeof(struct zt_context) + ZT_SIG_REGS_SIZE(n))
 
+#endif /* __ASM_SIGCONTEXT_H */

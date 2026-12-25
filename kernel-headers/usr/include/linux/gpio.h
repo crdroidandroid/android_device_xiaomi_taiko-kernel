@@ -8,6 +8,7 @@
  * under the terms of the GNU General Public License version 2 as published by
  * the Free Software Foundation.
  */
+#ifndef _GPIO_H_
 #define _GPIO_H_
 
 #include <linux/const.h>
@@ -530,3 +531,4 @@ struct gpioevent_data {
 #define GPIOHANDLE_SET_CONFIG_IOCTL _IOWR(0xB4, 0x0A, struct gpiohandle_config)
 #define GPIO_GET_LINEINFO_WATCH_IOCTL _IOWR(0xB4, 0x0B, struct gpioline_info)
 
+#endif /* _GPIO_H_ */

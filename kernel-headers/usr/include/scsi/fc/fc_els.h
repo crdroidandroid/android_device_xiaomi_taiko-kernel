@@ -5,6 +5,7 @@
  * Maintained at www.Open-FCoE.org
  */
 
+#ifndef _FC_ELS_H_
 #define	_FC_ELS_H_
 
 #include <linux/types.h>
@@ -1249,3 +1250,4 @@ struct fc_els_edc_resp {
 };
 
 
+#endif /* _FC_ELS_H_ */

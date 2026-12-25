@@ -21,6 +21,7 @@
  * 02110-1301 USA
  */
 
+#ifndef LINUX_PHONET_H
 #define LINUX_PHONET_H
 
 #include <linux/types.h>
@@ -182,3 +183,4 @@ static __inline__ __u8 pn_sockaddr_get_resource(const struct sockaddr_pn *spn)
 
 /* Phonet device ioctl requests */
 
+#endif /* LINUX_PHONET_H */

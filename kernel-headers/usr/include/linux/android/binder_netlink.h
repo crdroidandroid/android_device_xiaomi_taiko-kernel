@@ -3,6 +3,7 @@
 /*	Documentation/netlink/specs/binder.yaml */
 /* YNL-GEN uapi header */
 
+#ifndef _LINUX_ANDROID_BINDER_NETLINK_H
 #define _LINUX_ANDROID_BINDER_NETLINK_H
 
 #define BINDER_FAMILY_NAME	"binder"
@@ -33,3 +34,4 @@ enum {
 
 #define BINDER_MCGRP_REPORT	"report"
 
+#endif /* _LINUX_ANDROID_BINDER_NETLINK_H */

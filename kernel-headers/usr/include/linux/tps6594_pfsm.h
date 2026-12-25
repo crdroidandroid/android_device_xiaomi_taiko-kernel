@@ -5,6 +5,7 @@
  * Copyright (C) 2023 BayLibre Incorporated - https://www.baylibre.com/
  */
 
+#ifndef __TPS6594_PFSM_H
 #define __TPS6594_PFSM_H
 
 #include <linux/const.h>
@@ -33,3 +34,4 @@ struct pmic_state_opt {
 #define PMIC_SET_MCU_ONLY_STATE		_IOW(PMIC_BASE, 4, struct pmic_state_opt)
 #define PMIC_SET_RETENTION_STATE	_IOW(PMIC_BASE, 5, struct pmic_state_opt)
 
+#endif /*  __TPS6594_PFSM_H */

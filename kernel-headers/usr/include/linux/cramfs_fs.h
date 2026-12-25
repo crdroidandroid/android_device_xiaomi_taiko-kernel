@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef __CRAMFS_H
 #define __CRAMFS_H
 
 #include <linux/types.h>
@@ -109,3 +110,4 @@ struct cramfs_super {
  */
 #define CRAMFS_BLK_DIRECT_PTR_SHIFT	2
 
+#endif /* __CRAMFS_H */

@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef __LINUX_BRIDGE_EBT_STP_H
 #define __LINUX_BRIDGE_EBT_STP_H
 
 #include <linux/types.h>
@@ -43,3 +44,4 @@ struct ebt_stp_info {
 	__u16 invflags;
 };
 
+#endif

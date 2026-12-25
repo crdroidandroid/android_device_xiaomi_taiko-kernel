@@ -3,11 +3,14 @@
  * Copyright © 2023 Intel Corporation
  */
 
+#ifndef _XE_DRM_H_
 #define _XE_DRM_H_
 
 #include "drm.h"
 
+#if defined(__cplusplus)
 extern "C" {
+#endif
 
 /*
  * Please note that modifications to all structs defined here are
@@ -1711,5 +1714,8 @@ struct drm_xe_oa_stream_info {
 	__u64 reserved[3];
 };
 
+#if defined(__cplusplus)
 }
+#endif
 
+#endif /* _XE_DRM_H_ */

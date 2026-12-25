@@ -13,6 +13,7 @@
  *    September, 2002
  */
 
+#ifndef __LINUX_BRIDGE_EBT_IP_H
 #define __LINUX_BRIDGE_EBT_IP_H
 
 #include <linux/types.h>
@@ -50,3 +51,4 @@ struct ebt_ip_info {
 	};
 };
 
+#endif

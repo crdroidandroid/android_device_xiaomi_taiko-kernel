@@ -11,6 +11,7 @@
  *      2 of the License, or (at your option) any later version.
  */
 
+#ifndef _LINUX_IPV6_ROUTE_H
 #define _LINUX_IPV6_ROUTE_H
 
 #include <linux/types.h>
@@ -60,3 +61,4 @@ struct in6_rtmsg {
 #define IP6_RT_PRIO_USER	1024
 #define IP6_RT_PRIO_ADDRCONF	256
 
+#endif /* _LINUX_IPV6_ROUTE_H */

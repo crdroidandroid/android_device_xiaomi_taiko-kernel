@@ -7,6 +7,7 @@
  * Portions derived from IRIX header files (c) 1988 Silicon Graphics
  */
 
+#ifndef __EFS_FS_SB_H__
 #define __EFS_FS_SB_H__
 
 #include <linux/types.h>
@@ -58,4 +59,5 @@ struct efs_sb_info {
 	__u16	total_groups;	/* # of groups */
 };
 
+#endif /* __EFS_FS_SB_H__ */
 

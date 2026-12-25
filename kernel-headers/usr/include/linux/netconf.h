@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _LINUX_NETCONF_H_
 #define _LINUX_NETCONF_H_
 
 #include <linux/types.h>
@@ -26,3 +27,4 @@ enum {
 #define NETCONFA_IFINDEX_ALL		-1
 #define NETCONFA_IFINDEX_DEFAULT	-2
 
+#endif /* _LINUX_NETCONF_H_ */

@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef __LINUX_TC_EM_IPT_H
 #define __LINUX_TC_EM_IPT_H
 
 #include <linux/types.h>
@@ -16,3 +17,4 @@ enum {
 
 #define TCA_EM_IPT_MAX (__TCA_EM_IPT_MAX - 1)
 
+#endif

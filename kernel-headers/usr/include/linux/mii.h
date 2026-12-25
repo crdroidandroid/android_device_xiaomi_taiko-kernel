@@ -6,6 +6,7 @@
  * Copyright (C) 1996, 1999, 2001 David S. Miller (davem@redhat.com)
  */
 
+#ifndef __LINUX_MII_H__
 #define __LINUX_MII_H__
 
 #include <linux/types.h>
@@ -182,3 +183,4 @@ struct mii_ioctl_data {
 	__u16		val_out;
 };
 
+#endif /* __LINUX_MII_H__ */

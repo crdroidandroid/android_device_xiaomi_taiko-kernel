@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef __LINUX_TC_DEF_H
 #define __LINUX_TC_DEF_H
 
 #include <linux/pkt_cls.h>
@@ -17,3 +18,4 @@ enum {
 };
 #define TCA_DEF_MAX (__TCA_DEF_MAX - 1)
 
+#endif

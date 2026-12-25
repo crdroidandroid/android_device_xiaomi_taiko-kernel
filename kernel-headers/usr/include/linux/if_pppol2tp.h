@@ -13,6 +13,7 @@
  *
  */
 
+#ifndef __LINUX_IF_PPPOL2TP_H
 #define __LINUX_IF_PPPOL2TP_H
 
 #include <linux/types.h>
@@ -101,3 +102,4 @@ enum {
 
 
 
+#endif /* __LINUX_IF_PPPOL2TP_H */

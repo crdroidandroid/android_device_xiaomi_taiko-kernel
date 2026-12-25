@@ -5,6 +5,7 @@
  *
  *  SB16ASP/AWE32 CSP control
  */
+#ifndef __SOUND_SB16_CSP_H
 #define __SOUND_SB16_CSP_H
 
 
@@ -104,3 +105,4 @@ struct snd_sb_csp_info {
 #define SNDRV_SB_CSP_IOCTL_RESTART	_IO('H', 0x16)
 
 
+#endif /* __SOUND_SB16_CSP_H */

@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _XT_NFLOG_TARGET
 #define _XT_NFLOG_TARGET
 
 #include <linux/types.h>
@@ -21,3 +22,4 @@ struct xt_nflog_info {
 	char		prefix[64];
 };
 
+#endif /* _XT_NFLOG_TARGET */

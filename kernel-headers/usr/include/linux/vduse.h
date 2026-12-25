@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _VDUSE_H_
 #define _VDUSE_H_
 
 #include <linux/types.h>
@@ -349,3 +350,4 @@ struct vduse_dev_response {
 	};
 };
 
+#endif /* _VDUSE_H_ */

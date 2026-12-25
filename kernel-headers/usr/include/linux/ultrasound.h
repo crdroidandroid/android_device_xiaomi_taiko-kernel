@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _ULTRASOUND_H_
 #define _ULTRASOUND_H_
 /*
  *	ultrasound.h - Macros for programming the Gravis Ultrasound
@@ -100,3 +101,4 @@
 #define GUS_VOICE_POS(chn, voice, p)		_GUS_CMD(chn, voice, _GUS_VOICE_POS, \
 							(p) & 0xffff, ((p) >> 16) & 0xffff)
 
+#endif

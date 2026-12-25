@@ -1,10 +1,14 @@
 /* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+#ifndef __SOUND_HDSP_H
 #define __SOUND_HDSP_H
 
 /*
  *   Copyright (C) 2003 Thomas Charbonnel (thomas@undata.org)
  */
 
+#ifdef __linux__
+#include <linux/types.h>
+#endif
 
 #define HDSP_MATRIX_MIXER_SIZE 2048
 
@@ -83,3 +87,4 @@ struct hdsp_9632_aeb {
 
 #define SNDRV_HDSP_IOCTL_GET_9632_AEB _IOR('H', 0x45, struct hdsp_9632_aeb)
 
+#endif /* __SOUND_HDSP_H */

@@ -14,9 +14,11 @@
  * You should have received a copy of the GNU General Public License
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
+#ifndef __ASM_PARAM_H
 #define __ASM_PARAM_H
 
 #define EXEC_PAGESIZE	65536
 
 #include <asm-generic/param.h>
 
+#endif

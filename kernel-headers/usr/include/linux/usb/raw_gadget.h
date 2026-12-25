@@ -5,6 +5,7 @@
  * See Documentation/usb/raw-gadget.rst for more details.
  */
 
+#ifndef __LINUX_USB_RAW_GADGET_H
 #define __LINUX_USB_RAW_GADGET_H
 
 #include <asm/ioctl.h>
@@ -255,3 +256,4 @@ struct usb_raw_eps_info {
 #define USB_RAW_IOCTL_EP_CLEAR_HALT	_IOW('U', 14, __u32)
 #define USB_RAW_IOCTL_EP_SET_WEDGE	_IOW('U', 15, __u32)
 
+#endif /* __LINUX_USB_RAW_GADGET_H */

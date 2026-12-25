@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-1.0+ WITH Linux-syscall-note */
+#ifndef __LINUX_ARP_NETFILTER_H
 #define __LINUX_ARP_NETFILTER_H
 
 /* ARP-specific defines for netfilter.
@@ -17,3 +18,4 @@
 
 #define NF_ARP_NUMHOOKS	3
 
+#endif /* __LINUX_ARP_NETFILTER_H */

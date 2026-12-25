@@ -3,6 +3,7 @@
 /*	Documentation/netlink/specs/netdev.yaml */
 /* YNL-GEN uapi header */
 
+#ifndef _LINUX_NETDEV_H
 #define _LINUX_NETDEV_H
 
 #define NETDEV_FAMILY_NAME	"netdev"
@@ -206,3 +207,4 @@ enum {
 #define NETDEV_MCGRP_MGMT	"mgmt"
 #define NETDEV_MCGRP_PAGE_POOL	"page-pool"
 
+#endif /* _LINUX_NETDEV_H */

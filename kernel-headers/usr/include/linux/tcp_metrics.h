@@ -1,6 +1,7 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
 /* tcp_metrics.h - TCP Metrics Interface */
 
+#ifndef _LINUX_TCP_METRICS_H
 #define _LINUX_TCP_METRICS_H
 
 #include <linux/types.h>
@@ -73,3 +74,4 @@ enum {
 
 #define TCP_METRICS_CMD_MAX	(__TCP_METRICS_CMD_MAX - 1)
 
+#endif /* _LINUX_TCP_METRICS_H */

@@ -4,6 +4,7 @@
  * file will not be compliant.
  */
 
+#ifndef _LINUX_PFKEY2_H
 #define _LINUX_PFKEY2_H
 
 #include <linux/types.h>
@@ -382,3 +383,4 @@ struct sadb_x_filter {
 #define SADB_IDENTTYPE_USERFQDN	3
 #define SADB_IDENTTYPE_MAX	3
 
+#endif /* !(_LINUX_PFKEY2_H) */

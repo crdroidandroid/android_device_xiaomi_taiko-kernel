@@ -1,6 +1,7 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
 /* bits.h: Macros for dealing with bitmasks.  */
 
+#ifndef _LINUX_BITS_H
 #define _LINUX_BITS_H
 
 #define __GENMASK(h, l) \
@@ -14,3 +15,4 @@
 #define __GENMASK_U128(h, l) \
 	((_BIT128((h)) << 1) - (_BIT128(l)))
 
+#endif /* _LINUX_BITS_H */

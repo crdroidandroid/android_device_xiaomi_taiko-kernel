@@ -3,11 +3,14 @@
  * Copyright © 2014-2018 Broadcom
  * Copyright © 2019 Collabora ltd.
  */
+#ifndef _PANFROST_DRM_H_
 #define _PANFROST_DRM_H_
 
 #include "drm.h"
 
+#if defined(__cplusplus)
 extern "C" {
+#endif
 
 #define DRM_PANFROST_SUBMIT			0x00
 #define DRM_PANFROST_WAIT_BO			0x01
@@ -272,5 +275,8 @@ struct panfrost_dump_registers {
 	__u32 value;
 };
 
+#if defined(__cplusplus)
 }
+#endif
 
+#endif /* _PANFROST_DRM_H_ */

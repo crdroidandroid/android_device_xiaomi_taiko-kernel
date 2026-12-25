@@ -6,6 +6,7 @@
  *
  * Author: Darrick J. Wong <darrick.wong@oracle.com>
  */
+#ifndef _LINUX_FSMAP_H
 #define _LINUX_FSMAP_H
 
 #include <linux/types.h>
@@ -109,3 +110,4 @@ fsmap_advance(
 
 #define FS_IOC_GETFSMAP		_IOWR('X', 59, struct fsmap_head)
 
+#endif /* _LINUX_FSMAP_H */

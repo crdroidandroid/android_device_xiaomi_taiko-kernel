@@ -31,6 +31,7 @@
  * SOFTWARE.
  */
 
+#ifndef MLX5_ABI_USER_H
 #define MLX5_ABI_USER_H
 
 #include <linux/types.h>
@@ -521,3 +522,4 @@ struct mlx5_ib_create_flow {
 	struct mlx5_ib_flow_counters_data data[];
 };
 
+#endif /* MLX5_ABI_USER_H */

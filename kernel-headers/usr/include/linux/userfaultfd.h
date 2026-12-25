@@ -7,6 +7,7 @@
  *
  */
 
+#ifndef _LINUX_USERFAULTFD_H
 #define _LINUX_USERFAULTFD_H
 
 #include <linux/types.h>
@@ -382,3 +383,4 @@ struct uffdio_move {
  */
 #define UFFD_USER_MODE_ONLY 1
 
+#endif /* _LINUX_USERFAULTFD_H */

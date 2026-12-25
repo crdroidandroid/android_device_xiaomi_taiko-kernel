@@ -9,6 +9,7 @@
  *		    for convergence integrated media GmbH
  */
 
+#ifndef _DVBFRONTEND_H_
 #define _DVBFRONTEND_H_
 
 #include <linux/types.h>
@@ -1054,3 +1055,4 @@ struct dvb_frontend_event {
 #define FE_GET_FRONTEND		   _IOR('o', 77, struct dvb_frontend_parameters)
 
 
+#endif /*_DVBFRONTEND_H_*/

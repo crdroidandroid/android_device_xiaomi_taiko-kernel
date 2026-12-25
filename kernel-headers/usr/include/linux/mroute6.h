@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef __LINUX_MROUTE6_H
 #define __LINUX_MROUTE6_H
 
 #include <linux/const.h>
@@ -48,7 +49,9 @@ typedef unsigned long mifbitmap_t;	/* User mode code depends on this lot */
 typedef unsigned short mifi_t;
 #define ALL_MIFS	((mifi_t)(-1))
 
+#ifndef IF_SETSIZE
 #define IF_SETSIZE	256
+#endif
 
 typedef	__u32		if_mask;
 #define NIFBITS (sizeof(if_mask) * 8)        /* bits per mask */
@@ -151,3 +154,4 @@ enum {
 };
 #define IP6MRA_CREPORT_MAX (__IP6MRA_CREPORT_MAX - 1)
 
+#endif /* __LINUX_MROUTE6_H */

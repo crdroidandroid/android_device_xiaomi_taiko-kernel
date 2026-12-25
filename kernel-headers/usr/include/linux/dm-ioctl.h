@@ -6,6 +6,7 @@
  * This file is released under the LGPL.
  */
 
+#ifndef _LINUX_DM_IOCTL_V4_H
 #define _LINUX_DM_IOCTL_V4_H
 
 #include <linux/types.h>
@@ -381,3 +382,4 @@ enum {
  */
 #define DM_IMA_MEASUREMENT_FLAG	(1 << 19) /* In */
 
+#endif				/* _LINUX_DM_IOCTL_H */

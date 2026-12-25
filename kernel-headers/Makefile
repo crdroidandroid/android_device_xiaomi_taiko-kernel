@@ -2,6 +2,7 @@
 # TARGET_KERNEL_SOURCE stub for prebuilt taiko GKI (Image.gz is not built here).
 # UAPI from https://android.googlesource.com/kernel/common (android16-6.12),
 # version-stamped to stock 6.12.30-android16-5.
+# usr/include is made by scripts/regen.sh, the build only copies it.
 VERSION = 6
 PATCHLEVEL = 12
 SUBLEVEL = 30

@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _LINUX_IPC_H
 #define _LINUX_IPC_H
 
 #include <linux/types.h>
@@ -78,3 +79,4 @@ struct ipc_kludge {
 #define IPCCALL(version,op)	((version)<<16 | (op))
 
 
+#endif /* _LINUX_IPC_H */

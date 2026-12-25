@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _XT_U32_H
 #define _XT_U32_H 1
 
 #include <linux/types.h>
@@ -39,3 +40,4 @@ struct xt_u32 {
 	__u8 invert;
 };
 
+#endif /* _XT_U32_H */

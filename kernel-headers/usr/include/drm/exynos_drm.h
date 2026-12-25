@@ -13,11 +13,14 @@
  * option) any later version.
  */
 
+#ifndef _EXYNOS_DRM_H_
 #define _EXYNOS_DRM_H_
 
 #include "drm.h"
 
+#if defined(__cplusplus)
 extern "C" {
+#endif
 
 /**
  * User-desired buffer creation information structure.
@@ -414,5 +417,8 @@ struct drm_exynos_ipp_event {
 	__u64			reserved;
 };
 
+#if defined(__cplusplus)
 }
+#endif
 
+#endif /* _EXYNOS_DRM_H_ */

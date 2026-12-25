@@ -2,6 +2,7 @@
 /*
  * Copyright 1993 by Theodore Ts'o.
  */
+#ifndef _LINUX_LOOP_H
 #define _LINUX_LOOP_H
 
 
@@ -116,3 +117,4 @@ struct loop_config {
 #define LOOP_CTL_ADD		0x4C80
 #define LOOP_CTL_REMOVE		0x4C81
 #define LOOP_CTL_GET_FREE	0x4C82
+#endif /* _LINUX_LOOP_H */

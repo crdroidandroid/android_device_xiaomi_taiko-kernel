@@ -30,6 +30,7 @@
  * CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
  * SOFTWARE.
  */
+#ifndef CXGB4_ABI_USER_H
 #define CXGB4_ABI_USER_H
 
 #include <linux/types.h>
@@ -111,3 +112,4 @@ struct c4iw_alloc_pd_resp {
 	__u32 pdid;
 };
 
+#endif /* CXGB4_ABI_USER_H */

@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _ASM_ARM64_PERF_REGS_H
 #define _ASM_ARM64_PERF_REGS_H
 
 enum perf_event_arm_regs {
@@ -44,3 +45,4 @@ enum perf_event_arm_regs {
 
 #define PERF_REG_EXTENDED_MASK	(1ULL << PERF_REG_ARM64_VG)
 
+#endif /* _ASM_ARM64_PERF_REGS_H */

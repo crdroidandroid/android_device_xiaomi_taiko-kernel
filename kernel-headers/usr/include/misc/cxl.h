@@ -8,6 +8,7 @@
  * 2 of the License, or (at your option) any later version.
  */
 
+#ifndef _MISC_CXL_H
 #define _MISC_CXL_H
 
 #include <linux/types.h>
@@ -152,3 +153,4 @@ struct cxl_event {
 	};
 };
 
+#endif /* _MISC_CXL_H */

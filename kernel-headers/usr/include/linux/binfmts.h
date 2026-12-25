@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _LINUX_BINFMTS_H
 #define _LINUX_BINFMTS_H
 
 #include <linux/capability.h>
@@ -21,3 +22,4 @@ struct pt_regs;
 #define AT_FLAGS_PRESERVE_ARGV0_BIT 0
 #define AT_FLAGS_PRESERVE_ARGV0 (1 << AT_FLAGS_PRESERVE_ARGV0_BIT)
 
+#endif /* _LINUX_BINFMTS_H */

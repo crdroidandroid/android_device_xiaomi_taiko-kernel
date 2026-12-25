@@ -18,6 +18,7 @@
  * 02110-1301, USA
  */
 
+#ifndef __LINUX_OPENVSWITCH_H
 #define __LINUX_OPENVSWITCH_H 1
 
 #include <linux/types.h>
@@ -1099,3 +1100,4 @@ enum ovs_dec_ttl_attr {
 
 #define OVS_DEC_TTL_ATTR_MAX (__OVS_DEC_TTL_ATTR_MAX - 1)
 
+#endif /* _LINUX_OPENVSWITCH_H */

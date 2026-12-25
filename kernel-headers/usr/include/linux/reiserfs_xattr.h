@@ -3,6 +3,7 @@
   File: linux/reiserfs_xattr.h
 */
 
+#ifndef _LINUX_REISERFS_XATTR_H
 #define _LINUX_REISERFS_XATTR_H
 
 #include <linux/types.h>
@@ -21,3 +22,4 @@ struct reiserfs_security_handle {
 	__kernel_size_t length;
 };
 
+#endif  /*  _LINUX_REISERFS_XATTR_H  */

@@ -24,11 +24,14 @@
  *
  */
 
+#ifndef _VGEM_DRM_H_
 #define _VGEM_DRM_H_
 
 #include "drm.h"
 
+#if defined(__cplusplus)
 extern "C" {
+#endif
 
 /* Please note that modifications to all structs defined here are
  * subject to backwards-compatibility constraints.
@@ -52,5 +55,8 @@ struct drm_vgem_fence_signal {
 	__u32 flags;
 };
 
+#if defined(__cplusplus)
 }
+#endif
 
+#endif /* _VGEM_DRM_H_ */

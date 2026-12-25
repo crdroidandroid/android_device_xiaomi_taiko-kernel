@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+#ifndef _MPTCP_H
 #define _MPTCP_H
 
 #include <netinet/in.h>		/* for sockaddr_in and sockaddr_in6	*/
@@ -125,3 +126,4 @@ struct mptcp_full_info {
 #define MPTCP_SUBFLOW_ADDRS	3
 #define MPTCP_FULL_INFO		4
 
+#endif /* _MPTCP_H */

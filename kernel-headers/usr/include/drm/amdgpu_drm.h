@@ -29,11 +29,14 @@
  *    Keith Whitwell <keith@tungstengraphics.com>
  */
 
+#ifndef __AMDGPU_DRM_H__
 #define __AMDGPU_DRM_H__
 
 #include "drm.h"
 
+#if defined(__cplusplus)
 extern "C" {
+#endif
 
 #define DRM_AMDGPU_GEM_CREATE		0x00
 #define DRM_AMDGPU_GEM_MMAP		0x01
@@ -1296,5 +1299,8 @@ struct drm_color_ctm_3x4 {
 	__u64 matrix[12];
 };
 
+#if defined(__cplusplus)
 }
+#endif
 
+#endif

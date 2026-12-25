@@ -32,6 +32,7 @@
  * SOFTWARE.
  */
 
+#ifndef MTHCA_ABI_USER_H
 #define MTHCA_ABI_USER_H
 
 #include <linux/types.h>
@@ -108,3 +109,4 @@ struct mthca_create_qp {
 	__u32 sq_db_index;
 	__u32 rq_db_index;
 };
+#endif /* MTHCA_ABI_USER_H */

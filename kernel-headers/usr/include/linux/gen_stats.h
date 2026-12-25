@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef __LINUX_GEN_STATS_H
 #define __LINUX_GEN_STATS_H
 
 #include <linux/types.h>
@@ -74,3 +75,4 @@ struct gnet_estimator {
 };
 
 
+#endif /* __LINUX_GEN_STATS_H */

@@ -19,6 +19,7 @@
  * SOFTWARE.
  */
 
+#ifndef AM437X_VPFE_USER_H
 #define AM437X_VPFE_USER_H
 
 #include <linux/videodev2.h>
@@ -121,3 +122,4 @@ struct vpfe_ccdc_config_params_raw {
 #define VIDIOC_AM437X_CCDC_CFG \
 	_IOW('V', BASE_VIDIOC_PRIVATE + 1, void *)
 
+#endif		/* AM437X_VPFE_USER_H */

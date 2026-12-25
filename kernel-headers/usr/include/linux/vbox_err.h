@@ -1,6 +1,7 @@
 /* SPDX-License-Identifier: MIT */
 /* Copyright (C) 2017 Oracle Corporation */
 
+#ifndef __UAPI_VBOX_ERR_H__
 #define __UAPI_VBOX_ERR_H__
 
 #define VINF_SUCCESS                        0
@@ -147,3 +148,4 @@
 #define VERR_BAD_EXE_FORMAT                     (-608)
 #define VINF_HGCM_ASYNC_EXECUTE                 (2903)
 
+#endif

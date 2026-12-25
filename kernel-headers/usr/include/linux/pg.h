@@ -35,6 +35,7 @@
 
 */
 
+#ifndef _LINUX_PG_H
 #define _LINUX_PG_H
 
 #define PG_MAGIC	'P'
@@ -63,3 +64,4 @@ struct pg_read_hdr {
 
 };
 
+#endif /* _LINUX_PG_H */

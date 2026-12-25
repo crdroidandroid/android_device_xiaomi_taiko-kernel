@@ -31,6 +31,7 @@
  * IN THE SOFTWARE.
  */
 
+#ifndef __LINUX_PUBLIC_PRIVCMD_H__
 #define __LINUX_PUBLIC_PRIVCMD_H__
 
 #include <linux/types.h>
@@ -164,3 +165,4 @@ struct privcmd_pcidev_get_gsi {
 #define IOCTL_PRIVCMD_PCIDEV_GET_GSI				\
 	_IOC(_IOC_NONE, 'P', 10, sizeof(struct privcmd_pcidev_get_gsi))
 
+#endif /* __LINUX_PUBLIC_PRIVCMD_H__ */

@@ -7,6 +7,7 @@
  * Author: Vaibhav Jain <vaibhav at linux.ibm.com>
  */
 
+#ifndef _ASM_POWERPC_PAPR_PDSM_H_
 #define _ASM_POWERPC_PAPR_PDSM_H_
 
 #include <linux/types.h>
@@ -161,3 +162,4 @@ struct nd_pkg_pdsm {
 	union nd_pdsm_payload payload;
 } __attribute__((packed));
 
+#endif /* _ASM_POWERPC_PAPR_PDSM_H_ */

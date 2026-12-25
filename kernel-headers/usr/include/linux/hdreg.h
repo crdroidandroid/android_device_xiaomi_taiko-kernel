@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _LINUX_HDREG_H
 #define _LINUX_HDREG_H
 
 #include <linux/types.h>
@@ -639,3 +640,4 @@ struct hd_driveid {
 #define IDE_NICE_0		(2)	/* when sure that it won't affect us */
 #define IDE_NICE_2		(4)	/* when we know it's on our expense */
 
+#endif	/* _LINUX_HDREG_H */

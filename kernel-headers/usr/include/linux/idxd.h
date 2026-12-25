@@ -1,5 +1,6 @@
 /* SPDX-License-Identifier: LGPL-2.1 WITH Linux-syscall-note */
 /* Copyright(c) 2019 Intel Corporation. All rights rsvd. */
+#ifndef _USR_IDXD_H_
 #define _USR_IDXD_H_
 
 #include <stdint.h>
@@ -391,3 +392,4 @@ struct iax_raw_completion_record {
 	uint64_t	field[8];
 } __attribute__((packed));
 
+#endif

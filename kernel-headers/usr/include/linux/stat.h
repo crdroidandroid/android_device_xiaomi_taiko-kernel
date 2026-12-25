@@ -1,8 +1,10 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _LINUX_STAT_H
 #define _LINUX_STAT_H
 
 #include <linux/types.h>
 
+#if defined(__KERNEL__) || !defined(__GLIBC__) || (__GLIBC__ < 2)
 
 #define S_IFMT  00170000
 #define S_IFSOCK 0140000
@@ -39,6 +41,7 @@
 #define S_IWOTH 00002
 #define S_IXOTH 00001
 
+#endif
 
 /*
  * Timestamp structure for the timestamps in struct statx.
@@ -197,3 +200,4 @@ struct statx {
 #define STATX_ATTR_WRITE_ATOMIC		0x00400000 /* File supports atomic write operations */
 
 
+#endif /* _LINUX_STAT_H */

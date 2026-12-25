@@ -1,3 +1,4 @@
+#ifndef _NF_OSF_H
 #define _NF_OSF_H
 
 #include <linux/types.h>
@@ -116,3 +117,4 @@ enum nf_osf_msg_types {
 	OSF_MSG_MAX,
 };
 
+#endif /* _NF_OSF_H */

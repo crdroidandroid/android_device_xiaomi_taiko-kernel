@@ -3,6 +3,7 @@
 /*	Documentation/netlink/specs/team.yaml */
 /* YNL-GEN uapi header */
 
+#ifndef _LINUX_IF_TEAM_H
 #define _LINUX_IF_TEAM_H
 
 #define TEAM_GENL_NAME		"team"
@@ -74,3 +75,4 @@ enum {
 	TEAM_CMD_MAX = (__TEAM_CMD_MAX - 1)
 };
 
+#endif /* _LINUX_IF_TEAM_H */

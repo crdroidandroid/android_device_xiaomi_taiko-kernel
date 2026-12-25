@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _NFT_COMPAT_NFNETLINK_H_
 #define _NFT_COMPAT_NFNETLINK_H_
 
 enum nft_target_attributes {
@@ -35,3 +36,4 @@ enum {
 };
 #define NFTA_COMPAT_MAX (__NFTA_COMPAT_MAX - 1)
 
+#endif

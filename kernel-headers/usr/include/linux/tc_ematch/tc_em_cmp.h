@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef __LINUX_TC_EM_CMP_H
 #define __LINUX_TC_EM_CMP_H
 
 #include <linux/types.h>
@@ -22,3 +23,4 @@ enum {
 
 #define TCF_EM_CMP_TRANS	1
 
+#endif

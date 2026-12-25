@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef __LINUX_BRIDGE_EBT_LIMIT_H
 #define __LINUX_BRIDGE_EBT_LIMIT_H
 
 #include <linux/types.h>
@@ -21,3 +22,4 @@ struct ebt_limit_info {
 	__u32 credit_cap, cost;
 };
 
+#endif

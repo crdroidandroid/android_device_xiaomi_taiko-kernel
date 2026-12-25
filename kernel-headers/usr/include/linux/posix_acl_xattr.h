@@ -15,6 +15,7 @@
  *
  */
 
+#ifndef __UAPI_POSIX_ACL_XATTR_H
 #define __UAPI_POSIX_ACL_XATTR_H
 
 #include <linux/types.h>
@@ -35,3 +36,4 @@ struct posix_acl_xattr_header {
 	__le32			a_version;
 };
 
+#endif	/* __UAPI_POSIX_ACL_XATTR_H */

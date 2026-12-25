@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef __LINUX_UVCVIDEO_H_
 #define __LINUX_UVCVIDEO_H_
 
 #include <linux/ioctl.h>
@@ -110,3 +111,4 @@ struct uvc_meta_buf {
 	__u8 buf[];
 } __attribute__((packed));
 
+#endif

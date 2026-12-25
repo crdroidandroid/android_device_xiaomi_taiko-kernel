@@ -16,6 +16,7 @@
 * ============================================================================
 * 1998/08/08	acme		Initial version.
 */
+#ifndef	_CYCX_CFM_H
 #define	_CYCX_CFM_H
 
 /* Defines */
@@ -98,3 +99,4 @@ struct cycx_fw_header {
 	unsigned long  data_size;
 	unsigned long  code_size;
 };
+#endif	/* _CYCX_CFM_H */

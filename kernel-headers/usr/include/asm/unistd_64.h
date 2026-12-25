@@ -1,3 +1,5 @@
+/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _ASM_UNISTD_64_H
 #define _ASM_UNISTD_64_H
 
 #define __NR_io_setup 0
@@ -319,4 +321,4 @@
 #define __NR_lsm_list_modules 461
 #define __NR_mseal 462
 
-
+#endif /* _ASM_UNISTD_64_H */

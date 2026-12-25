@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _ATMMPC_H_
 #define _ATMMPC_H_
 
 #include <linux/atmapi.h>
@@ -123,3 +124,4 @@ struct llc_snap_hdr {
 
 #define RELOAD                301 /* kill -HUP the daemon for reload */
 
+#endif /* _ATMMPC_H_ */

@@ -3,6 +3,7 @@
 /*	Documentation/netlink/specs/fou.yaml */
 /* YNL-GEN uapi header */
 
+#ifndef _LINUX_FOU_H
 #define _LINUX_FOU_H
 
 #define FOU_GENL_NAME		"fou"
@@ -42,3 +43,4 @@ enum {
 };
 #define FOU_CMD_MAX (__FOU_CMD_MAX - 1)
 
+#endif /* _LINUX_FOU_H */

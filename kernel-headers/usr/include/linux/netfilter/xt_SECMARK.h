@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _XT_SECMARK_H_target
 #define _XT_SECMARK_H_target
 
 #include <linux/types.h>
@@ -25,3 +26,4 @@ struct xt_secmark_target_info_v1 {
 	__u32 secid;
 };
 
+#endif /*_XT_SECMARK_H_target */

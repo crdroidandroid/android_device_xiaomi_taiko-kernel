@@ -11,6 +11,7 @@
  *	2011-2013 Arvid Brodin, arvid.brodin@xdin.com
  */
 
+#ifndef __UAPI_HSR_NETLINK_H
 #define __UAPI_HSR_NETLINK_H
 
 /* Generic Netlink HSR family definition
@@ -47,3 +48,4 @@ enum {
 };
 #define HSR_C_MAX (__HSR_C_MAX - 1)
 
+#endif /* __UAPI_HSR_NETLINK_H */

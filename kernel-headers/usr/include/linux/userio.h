@@ -19,6 +19,7 @@
  * compatibility between all architectures.
  */
 
+#ifndef _USERIO_H
 #define _USERIO_H
 
 #include <linux/types.h>
@@ -41,3 +42,4 @@ struct userio_cmd {
 	__u8 data;
 } __attribute__((__packed__));
 
+#endif /* !_USERIO_H */

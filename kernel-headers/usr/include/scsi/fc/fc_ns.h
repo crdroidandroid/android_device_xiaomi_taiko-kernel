@@ -5,6 +5,7 @@
  * Maintained at www.Open-FCoE.org
  */
 
+#ifndef _FC_NS_H_
 #define	_FC_NS_H_
 
 #include <linux/types.h>
@@ -192,3 +193,4 @@ struct fc_ns_rff_id {
 	__u8		fr_type;	/* FC-4 type */
 } __attribute__((__packed__));
 
+#endif /* _FC_NS_H_ */

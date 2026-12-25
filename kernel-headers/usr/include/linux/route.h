@@ -21,6 +21,7 @@
  *		as published by the Free Software Foundation; either version
  *		2 of the License, or (at your option) any later version.
  */
+#ifndef _LINUX_ROUTE_H
 #define _LINUX_ROUTE_H
 
 #include <linux/if.h>
@@ -63,4 +64,5 @@ struct rtentry {
 
 
 
+#endif	/* _LINUX_ROUTE_H */
 

@@ -5,6 +5,7 @@
 /* Written 1995-1999 by Werner Almesberger, EPFL LRC/ICA */
 
 
+#ifndef LINUX_ATM_ZATM_H
 #define LINUX_ATM_ZATM_H
 
 /*
@@ -43,3 +44,4 @@ struct zatm_pool_req {
 #define ZATM_TIMER_HISTORY_SIZE	16	/* number of timer adjustments to
 					   record; must be 2^n */
 
+#endif

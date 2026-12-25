@@ -9,6 +9,7 @@
  *  Author(s):  Thomas Richter <tmricht@linux.vnet.ibm.com>
  */
 
+#ifndef _LINUX_SMC_H_
 #define _LINUX_SMC_H_
 
 /* Netlink SMC_PNETID attributes */
@@ -309,3 +310,4 @@ enum {
 /* SMC socket options */
 #define SMC_LIMIT_HS 1	/* constraint on smc handshake */
 
+#endif /* _LINUX_SMC_H */

@@ -5,6 +5,7 @@
  *
  */
 
+#ifndef HABANALABS_H_
 #define HABANALABS_H_
 
 #include <drm/drm.h>
@@ -2364,3 +2365,4 @@ struct hl_debug_args {
 #define HL_COMMAND_START	(DRM_COMMAND_BASE + HL_IOCTL_INFO)
 #define HL_COMMAND_END		(DRM_COMMAND_BASE + HL_IOCTL_DEBUG + 1)
 
+#endif /* HABANALABS_H_ */

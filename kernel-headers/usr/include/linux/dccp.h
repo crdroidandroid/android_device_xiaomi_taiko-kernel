@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _LINUX_DCCP_H
 #define _LINUX_DCCP_H
 
 #include <linux/types.h>
@@ -21,12 +22,27 @@ struct dccp_hdr {
 	__be16	dccph_sport,
 		dccph_dport;
 	__u8	dccph_doff;
+#if defined(__LITTLE_ENDIAN_BITFIELD)
 	__u8	dccph_cscov:4,
 		dccph_ccval:4;
+#elif defined(__BIG_ENDIAN_BITFIELD)
+	__u8	dccph_ccval:4,
+		dccph_cscov:4;
+#else
+#error  "Adjust your <asm/byteorder.h> defines"
+#endif
 	__sum16	dccph_checksum;
+#if defined(__LITTLE_ENDIAN_BITFIELD)
 	__u8	dccph_x:1,
 		dccph_type:4,
 		dccph_reserved:3;
+#elif defined(__BIG_ENDIAN_BITFIELD)
+	__u8	dccph_reserved:3,
+		dccph_type:4,
+		dccph_x:1;
+#else
+#error  "Adjust your <asm/byteorder.h> defines"
+#endif
 	__u8	dccph_seq2;
 	__be16	dccph_seq;
 };
@@ -219,3 +235,4 @@ enum dccp_packet_dequeueing_policy {
 #define DCCP_SERVICE_LIST_MAX_LEN      32
 
 
+#endif /* _LINUX_DCCP_H */

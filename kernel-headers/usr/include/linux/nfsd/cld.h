@@ -20,6 +20,7 @@
  *  Foundation, Inc., 675 Mass Ave, Cambridge, MA 02139, USA.
  */
 
+#ifndef _NFSD_CLD_H
 #define _NFSD_CLD_H
 
 #include <linux/types.h>
@@ -30,7 +31,9 @@
 /* defined by RFC3530 */
 #define NFS4_OPAQUE_LIMIT 1024
 
+#ifndef SHA256_DIGEST_SIZE
 #define SHA256_DIGEST_SIZE      32
+#endif
 
 enum cld_command {
 	Cld_Create,		/* create a record for this cm_id */
@@ -91,3 +94,4 @@ struct cld_msg_hdr {
 	__u32		cm_xid;			/* transaction id */
 } __attribute__((packed));
 
+#endif /* !_NFSD_CLD_H */

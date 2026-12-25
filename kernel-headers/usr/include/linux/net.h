@@ -16,6 +16,7 @@
  *		as published by the Free Software Foundation; either version
  *		2 of the License, or (at your option) any later version.
  */
+#ifndef _LINUX_NET_H
 #define _LINUX_NET_H
 
 #include <linux/socket.h>
@@ -54,3 +55,4 @@ typedef enum {
 
 #define __SO_ACCEPTCON	(1 << 16)	/* performed a listen		*/
 
+#endif /* _LINUX_NET_H */

@@ -42,6 +42,7 @@
  * DAMAGE.
  */
 
+#ifndef _CAN_ERROR_H
 #define _CAN_ERROR_H
 
 #define CAN_ERR_DLC 8 /* dlc for error message frames */
@@ -139,3 +140,4 @@
 #define CAN_ERROR_PASSIVE_THRESHOLD 128
 #define CAN_BUS_OFF_THRESHOLD 256
 
+#endif /* _CAN_ERROR_H */

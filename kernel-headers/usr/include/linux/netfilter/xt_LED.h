@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _XT_LED_H
 #define _XT_LED_H
 
 #include <linux/types.h>
@@ -12,3 +13,4 @@ struct xt_led_info {
 	void *internal_data __attribute__((aligned(8)));
 };
 
+#endif /* _XT_LED_H */

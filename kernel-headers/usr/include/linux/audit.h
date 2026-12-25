@@ -22,6 +22,7 @@
  *
  */
 
+#ifndef _LINUX_AUDIT_H_
 #define _LINUX_AUDIT_H_
 
 #include <linux/types.h>
@@ -521,3 +522,4 @@ struct audit_rule_data {
 	char		buf[];	/* string fields buffer */
 };
 
+#endif /* _LINUX_AUDIT_H_ */

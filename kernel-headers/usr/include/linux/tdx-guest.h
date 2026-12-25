@@ -5,6 +5,7 @@
  * Copyright (C) 2022 Intel Corporation
  */
 
+#ifndef _LINUX_TDX_GUEST_H_
 #define _LINUX_TDX_GUEST_H_
 
 #include <linux/ioctl.h>
@@ -38,3 +39,4 @@ struct tdx_report_req {
  */
 #define TDX_CMD_GET_REPORT0              _IOWR('T', 1, struct tdx_report_req)
 
+#endif /* _LINUX_TDX_GUEST_H_ */

@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef __HPET__
 #define __HPET__
 
 
@@ -22,3 +23,4 @@ struct hpet_info {
 
 #define MAX_HPET_TBS	8		/* maximum hpet timer blocks */
 
+#endif /* __HPET__ */

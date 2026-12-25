@@ -2,6 +2,7 @@
 /*
  * NFSv3 protocol definitions
  */
+#ifndef _LINUX_NFS3_H
 #define _LINUX_NFS3_H
 
 #define NFS3_PORT		2049
@@ -100,3 +101,4 @@ struct nfs3_fh {
 #define NFS_MNT3_VERSION	3
  
 
+#endif /* _LINUX_NFS3_H */

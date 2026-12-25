@@ -31,6 +31,7 @@
  * IN THE SOFTWARE.
  */
 
+#ifndef __LINUX_PUBLIC_EVTCHN_H__
 #define __LINUX_PUBLIC_EVTCHN_H__
 
 /*
@@ -109,3 +110,4 @@ struct ioctl_evtchn_bind {
 	unsigned int port;
 };
 
+#endif /* __LINUX_PUBLIC_EVTCHN_H__ */

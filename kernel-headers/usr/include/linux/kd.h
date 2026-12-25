@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _LINUX_KD_H
 #define _LINUX_KD_H
 #include <linux/types.h>
 
@@ -186,3 +187,4 @@ struct console_font {
    don't reuse for the time being */
 /* note: 0x4B60-0x4B6D, 0x4B70-0x4B72 used above */
 
+#endif /* _LINUX_KD_H */

@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+#ifndef _HISI_QM_H
 #define _HISI_QM_H
 
 #include <linux/types.h>
@@ -35,3 +36,4 @@ struct hisi_qp_info {
 #define UACCE_CMD_QM_SET_QP_CTX	_IOWR('H', 10, struct hisi_qp_ctx)
 /* UACCE_CMD_QM_SET_QP_INFO: Set qp depth and BD size */
 #define UACCE_CMD_QM_SET_QP_INFO _IOWR('H', 11, struct hisi_qp_info)
+#endif

@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef XT_HMARK_H_
 #define XT_HMARK_H_
 
 #include <linux/types.h>
@@ -48,3 +49,4 @@ struct xt_hmark_info {
 	__u32			hoffset;	/* Mark offset to start from */
 };
 
+#endif /* XT_HMARK_H_ */

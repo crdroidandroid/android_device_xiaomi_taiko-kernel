@@ -28,6 +28,7 @@
  * GNU General Public License for more details.
  *
  */
+#ifndef _LINUX_EDD_H
 #define _LINUX_EDD_H
 
 #include <linux/types.h>
@@ -52,6 +53,7 @@
 #define EDD_MBR_SIG_NR_BUF 0x1ea  /* addr of number of MBR signtaures at EDD_MBR_SIG_BUF
 				     in boot_params - treat this as 1 byte  */
 
+#ifndef __ASSEMBLY__
 
 #define EDD_EXT_FIXED_DISK_ACCESS           (1 << 0)
 #define EDD_EXT_DEVICE_LOCKING_AND_EJECTING (1 << 1)
@@ -185,4 +187,6 @@ struct edd {
 	unsigned char edd_info_nr;
 };
 
+#endif				/*!__ASSEMBLY__ */
 
+#endif /* _LINUX_EDD_H */

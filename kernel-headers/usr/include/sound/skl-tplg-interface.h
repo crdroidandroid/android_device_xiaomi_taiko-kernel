@@ -7,6 +7,7 @@
  *	    Nilofer, Samreen <samreen.nilofer@intel.com>
  */
 
+#ifndef __HDA_TPLG_INTERFACE_H__
 #define __HDA_TPLG_INTERFACE_H__
 
 #include <linux/types.h>
@@ -164,3 +165,4 @@ enum skl_tuple_type {
 	SKL_TYPE_DATA
 };
 
+#endif

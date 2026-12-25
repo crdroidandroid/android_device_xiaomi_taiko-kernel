@@ -6,6 +6,7 @@
  * by C.-J. Heine.
  */
 
+#ifndef _LINUX_MTIO_H
 #define _LINUX_MTIO_H
 
 #include <linux/types.h>
@@ -205,3 +206,4 @@ struct	mtpos {
 /* The offset for the arguments for the special HP changer load command. */
 #define MT_ST_HPLOADER_OFFSET 10000
 
+#endif /* _LINUX_MTIO_H */

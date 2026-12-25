@@ -1,5 +1,6 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
 
+#ifndef _LINUX_F2FS_H
 #define _LINUX_F2FS_H
 #include <linux/types.h>
 #include <linux/ioctl.h>
@@ -103,3 +104,4 @@ struct f2fs_comp_option {
 	__u8 log_cluster_size;
 };
 
+#endif /* _LINUX_F2FS_H */

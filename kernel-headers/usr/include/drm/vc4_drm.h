@@ -21,11 +21,14 @@
  * IN THE SOFTWARE.
  */
 
+#ifndef _VC4_DRM_H_
 #define _VC4_DRM_H_
 
 #include "drm.h"
 
+#if defined(__cplusplus)
 extern "C" {
+#endif
 
 #define DRM_VC4_SUBMIT_CL                         0x00
 #define DRM_VC4_WAIT_SEQNO                        0x01
@@ -432,5 +435,8 @@ struct drm_vc4_perfmon_get_values {
 	__u64 values_ptr;
 };
 
+#if defined(__cplusplus)
 }
+#endif
 
+#endif /* _VC4_DRM_H_ */

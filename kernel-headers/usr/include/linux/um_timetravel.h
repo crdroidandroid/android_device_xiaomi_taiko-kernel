@@ -2,6 +2,7 @@
 /*
  * Copyright (C) 2019 - 2023 Intel Corporation
  */
+#ifndef _LINUX_UM_TIMETRAVEL_H
 #define _LINUX_UM_TIMETRAVEL_H
 #include <linux/types.h>
 
@@ -286,3 +287,4 @@ struct um_timetravel_schedshm {
 	};
 	union um_timetravel_schedshm_client clients[];
 };
+#endif /* _LINUX_UM_TIMETRAVEL_H */

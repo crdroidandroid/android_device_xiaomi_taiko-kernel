@@ -21,11 +21,14 @@
  * IN THE SOFTWARE.
  */
 
+#ifndef _V3D_DRM_H_
 #define _V3D_DRM_H_
 
 #include "drm.h"
 
+#if defined(__cplusplus)
 extern "C" {
+#endif
 
 #define DRM_V3D_SUBMIT_CL                         0x00
 #define DRM_V3D_WAIT_BO                           0x01
@@ -762,5 +765,8 @@ struct drm_v3d_perfmon_get_counter {
 	__u8 reserved[7];
 };
 
+#if defined(__cplusplus)
 }
+#endif
 
+#endif /* _V3D_DRM_H_ */

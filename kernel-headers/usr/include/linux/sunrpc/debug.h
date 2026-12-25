@@ -7,6 +7,7 @@
  * Copyright (C) 1996, Olaf Kirch <okir@monad.swb.de>
  */
 
+#ifndef _LINUX_SUNRPC_DEBUG_H_
 #define _LINUX_SUNRPC_DEBUG_H_
 
 /*
@@ -45,3 +46,4 @@ enum {
 	CTL_MAX_RESVPORT,
 };
 
+#endif /* _LINUX_SUNRPC_DEBUG_H_ */

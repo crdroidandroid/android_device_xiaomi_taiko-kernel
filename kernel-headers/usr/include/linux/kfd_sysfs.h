@@ -21,6 +21,7 @@
  * OTHER DEALINGS IN THE SOFTWARE.
  */
 
+#ifndef KFD_SYSFS_H_INCLUDED
 #define KFD_SYSFS_H_INCLUDED
 
 /* Capability bits in node properties */
@@ -120,3 +121,4 @@
 #define HSA_IOLINK_FLAGS_NO_PEER_TO_PEER_DMA	(1 << 4)
 #define HSA_IOLINK_FLAGS_RESERVED		0xffffffe0
 
+#endif

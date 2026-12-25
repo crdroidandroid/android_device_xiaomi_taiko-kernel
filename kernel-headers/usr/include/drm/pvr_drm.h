@@ -1,6 +1,7 @@
 /* SPDX-License-Identifier: (GPL-2.0-only WITH Linux-syscall-note) OR MIT */
 /* Copyright (c) 2023 Imagination Technologies Ltd. */
 
+#ifndef PVR_DRM_UAPI_H
 #define PVR_DRM_UAPI_H
 
 #include "drm.h"
@@ -8,7 +9,9 @@
 #include <linux/const.h>
 #include <linux/types.h>
 
+#if defined(__cplusplus)
 extern "C" {
+#endif
 
 /**
  * DOC: PowerVR UAPI
@@ -1285,5 +1288,8 @@ struct drm_pvr_ioctl_submit_jobs_args {
 	struct drm_pvr_obj_array jobs;
 };
 
+#if defined(__cplusplus)
 }
+#endif
 
+#endif /* PVR_DRM_UAPI_H */

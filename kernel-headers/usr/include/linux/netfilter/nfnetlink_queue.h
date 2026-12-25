@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _NFNETLINK_QUEUE_H
 #define _NFNETLINK_QUEUE_H
 
 #include <linux/types.h>
@@ -126,3 +127,4 @@ enum nfqnl_attr_config {
 /* csum not validated (incoming device doesn't support hw checksum, etc.) */
 #define NFQA_SKB_CSUM_NOTVERIFIED (1 << 2)
 
+#endif /* _NFNETLINK_QUEUE_H */

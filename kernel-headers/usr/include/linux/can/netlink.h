@@ -16,6 +16,7 @@
  * GNU General Public License for more details.
  */
 
+#ifndef _CAN_NETLINK_H
 #define _CAN_NETLINK_H
 
 #include <linux/types.h>
@@ -181,3 +182,4 @@ enum {
 /* u16 termination range: 1..65535 Ohms */
 #define CAN_TERMINATION_DISABLED 0
 
+#endif /* !_UAPI_CAN_NETLINK_H */

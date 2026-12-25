@@ -7,6 +7,7 @@
  *
  */
 
+#ifndef __UAPI_LINUX_PCITEST_H
 #define __UAPI_LINUX_PCITEST_H
 
 #define PCITEST_BAR		_IO('P', 0x1)
@@ -28,3 +29,4 @@ struct pci_endpoint_test_xfer_param {
 	unsigned char flags;
 };
 
+#endif /* __UAPI_LINUX_PCITEST_H */

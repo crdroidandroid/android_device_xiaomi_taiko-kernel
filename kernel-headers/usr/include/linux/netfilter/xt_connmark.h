@@ -3,6 +3,7 @@
  * by Henrik Nordstrom <hno@marasystems.com>
  */
 
+#ifndef _XT_CONNMARK_H
 #define _XT_CONNMARK_H
 
 #include <linux/types.h>
@@ -33,3 +34,4 @@ struct xt_connmark_mtinfo1 {
 	__u8 invert;
 };
 
+#endif /*_XT_CONNMARK_H*/

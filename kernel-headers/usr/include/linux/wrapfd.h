@@ -5,6 +5,7 @@
  * Copyright (C) 2025 Google, Inc.
  */
 
+#ifndef _WRAPFD_H
 #define _WRAPFD_H
 
 #include <linux/types.h>
@@ -55,3 +56,4 @@ struct wrapfd_rewrap {
 #define WRAPFD_DEV_IOC_ALLOW_GUESTS	_IO(WRAPFD_DEV_IOC, 7)
 #define WRAPFD_DEV_IOC_PROHIBIT_GUESTS	_IO(WRAPFD_DEV_IOC, 8)
 
+#endif /* _WRAPFD_H */

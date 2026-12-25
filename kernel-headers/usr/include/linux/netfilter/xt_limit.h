@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _XT_RATE_H
 #define _XT_RATE_H
 
 #include <linux/types.h>
@@ -21,3 +22,4 @@ struct xt_rateinfo {
 
 	struct xt_limit_priv *master;
 };
+#endif /*_XT_RATE_H*/

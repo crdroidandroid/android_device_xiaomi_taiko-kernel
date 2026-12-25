@@ -8,6 +8,7 @@
  *  (at your option) any later version.
  */
 
+#ifndef __PHANTOM_H
 #define __PHANTOM_H
 
 #include <linux/types.h>
@@ -46,3 +47,4 @@ struct phm_regs {
 
 #define PHN_ZERO_FORCE		2048	/* zero torque on motor */
 
+#endif

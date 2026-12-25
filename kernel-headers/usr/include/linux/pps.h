@@ -20,6 +20,7 @@
  */
 
 
+#ifndef _PPS_H_
 #define _PPS_H_
 
 #include <linux/types.h>
@@ -147,3 +148,4 @@ struct pps_bind_args {
 #define PPS_FETCH		_IOWR('p', 0xa4, struct pps_fdata *)
 #define PPS_KC_BIND		_IOW('p', 0xa5, struct pps_bind_args *)
 
+#endif /* _PPS_H_ */

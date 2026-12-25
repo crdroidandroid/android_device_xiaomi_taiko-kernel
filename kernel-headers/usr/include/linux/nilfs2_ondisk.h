@@ -24,6 +24,7 @@
  *  Copyright (C) 1991, 1992  Linus Torvalds
  */
 
+#ifndef _LINUX_NILFS2_ONDISK_H
 #define _LINUX_NILFS2_ONDISK_H
 
 #include <linux/types.h>
@@ -647,3 +648,4 @@ struct nilfs_sufile_header {
 	  sizeof(struct nilfs_segment_usage) - 1) /			\
 			 sizeof(struct nilfs_segment_usage))
 
+#endif	/* _LINUX_NILFS2_ONDISK_H */

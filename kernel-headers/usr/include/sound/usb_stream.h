@@ -3,6 +3,7 @@
  * Copyright (C) 2007, 2008 Karsten Wiese <fzu@wemgehoertderstaat.de>
  */
 
+#ifndef __SOUND_USB_STREAM_H
 #define __SOUND_USB_STREAM_H
 
 #define USB_STREAM_INTERFACE_VERSION 2
@@ -59,3 +60,4 @@ enum usb_stream_state {
 	usb_stream_xrun,
 };
 
+#endif /* __SOUND_USB_STREAM_H */

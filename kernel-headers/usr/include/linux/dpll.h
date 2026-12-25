@@ -3,6 +3,7 @@
 /*	Documentation/netlink/specs/dpll.yaml */
 /* YNL-GEN uapi header */
 
+#ifndef _LINUX_DPLL_H
 #define _LINUX_DPLL_H
 
 #define DPLL_FAMILY_NAME	"dpll"
@@ -237,3 +238,4 @@ enum dpll_cmd {
 
 #define DPLL_MCGRP_MONITOR	"monitor"
 
+#endif /* _LINUX_DPLL_H */

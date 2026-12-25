@@ -11,6 +11,7 @@
  *      2 of the License, or (at your option) any later version.
  */
 
+#ifndef _LINUX_SEG6_LOCAL_H
 #define _LINUX_SEG6_LOCAL_H
 
 #include <linux/seg6.h>
@@ -133,3 +134,4 @@ enum {
 
 #define SEG6_LOCAL_FLV_OP_MAX (__SEG6_LOCAL_FLV_OP_MAX - 1)
 
+#endif

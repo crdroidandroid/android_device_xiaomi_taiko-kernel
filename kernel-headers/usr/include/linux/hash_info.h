@@ -11,6 +11,7 @@
  *
  */
 
+#ifndef _LINUX_HASH_INFO_H
 #define _LINUX_HASH_INFO_H
 
 enum hash_algo {
@@ -40,3 +41,4 @@ enum hash_algo {
 	HASH_ALGO__LAST
 };
 
+#endif /* _LINUX_HASH_INFO_H */

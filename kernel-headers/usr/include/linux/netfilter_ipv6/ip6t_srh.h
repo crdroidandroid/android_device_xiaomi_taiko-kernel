@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _IP6T_SRH_H
 #define _IP6T_SRH_H
 
 #include <linux/types.h>
@@ -92,3 +93,4 @@ struct ip6t_srh1 {
 	__u16                   mt_invflags;
 };
 
+#endif /*_IP6T_SRH_H*/

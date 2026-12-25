@@ -6,10 +6,12 @@
  * for 64-bit types.
  */
 
+#ifndef _ASM_GENERIC_INT_L64_H
 #define _ASM_GENERIC_INT_L64_H
 
 #include <asm/bitsperlong.h>
 
+#ifndef __ASSEMBLY__
 /*
  * __xx is ok: it doesn't pollute the POSIX namespace. Use these in the
  * header files exported to user space
@@ -27,5 +29,7 @@ typedef unsigned int __u32;
 typedef __signed__ long __s64;
 typedef unsigned long __u64;
 
+#endif /* __ASSEMBLY__ */
 
 
+#endif /* _ASM_GENERIC_INT_L64_H */

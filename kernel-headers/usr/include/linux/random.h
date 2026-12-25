@@ -5,6 +5,7 @@
  * Include file for the random number generator.
  */
 
+#ifndef _LINUX_RANDOM_H
 #define _LINUX_RANDOM_H
 
 #include <linux/types.h>
@@ -69,3 +70,4 @@ struct vgetrandom_opaque_params {
 	__u32 reserved[13];
 };
 
+#endif /* _LINUX_RANDOM_H */

@@ -54,6 +54,7 @@
  *              Hans Verkuil <hverkuil@xs4all.nl>
  *		et al.
  */
+#ifndef __LINUX_VIDEODEV2_H
 #define __LINUX_VIDEODEV2_H
 
 #include <sys/time.h>
@@ -2101,6 +2102,7 @@ struct v4l2_audioout {
 /*
  *	M P E G   S E R V I C E S
  */
+#if 1
 #define V4L2_ENC_IDX_FRAME_I    (0)
 #define V4L2_ENC_IDX_FRAME_P    (1)
 #define V4L2_ENC_IDX_FRAME_B    (2)
@@ -2190,6 +2192,7 @@ struct v4l2_decoder_cmd {
 		} raw;
 	};
 };
+#endif
 
 
 /*
@@ -2730,3 +2733,4 @@ struct v4l2_remove_buffers {
  */
 #define V4L2_CAP_ASYNCIO 0x02000000
 
+#endif /* __LINUX_VIDEODEV2_H */

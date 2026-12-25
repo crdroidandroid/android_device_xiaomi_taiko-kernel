@@ -9,6 +9,7 @@
  *                    for convergence integrated media GmbH
  */
 
+#ifndef _DVBVIDEO_H_
 #define _DVBVIDEO_H_
 
 #include <linux/types.h>
@@ -199,3 +200,4 @@ typedef __u16 video_attributes_t;
 #define VIDEO_COMMAND		   _IOWR('o', 59, struct video_command)
 #define VIDEO_TRY_COMMAND	   _IOWR('o', 60, struct video_command)
 
+#endif /* _DVBVIDEO_H_ */

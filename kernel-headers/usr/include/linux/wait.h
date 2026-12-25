@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _LINUX_WAIT_H
 #define _LINUX_WAIT_H
 
 #define WNOHANG		0x00000001
@@ -19,3 +20,4 @@
 #define P_PIDFD		3
 
 
+#endif /* _LINUX_WAIT_H */

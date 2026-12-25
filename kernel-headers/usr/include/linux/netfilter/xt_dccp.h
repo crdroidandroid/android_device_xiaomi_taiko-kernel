@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _XT_DCCP_H_
 #define _XT_DCCP_H_
 
 #include <linux/types.h>
@@ -21,4 +22,5 @@ struct xt_dccp_info {
 	__u8 option;
 };
 
+#endif /* _XT_DCCP_H_ */
 

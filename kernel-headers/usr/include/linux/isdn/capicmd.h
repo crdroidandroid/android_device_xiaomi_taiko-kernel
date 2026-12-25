@@ -10,6 +10,7 @@
  *
  */
 
+#ifndef __CAPICMD_H__
 #define __CAPICMD_H__
 
 #define CAPI_MSG_BASELEN		8
@@ -113,3 +114,4 @@
 #define CAPI_INFO_IND			CAPICMD(CAPI_INFO,CAPI_IND)
 #define CAPI_INFO_RESP			CAPICMD(CAPI_INFO,CAPI_RESP)
 
+#endif				/* __CAPICMD_H__ */

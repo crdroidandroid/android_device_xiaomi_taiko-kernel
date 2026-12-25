@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef __ASM_GENERIC_SOCKIOS_H
 #define __ASM_GENERIC_SOCKIOS_H
 
 /* Socket-level I/O control calls. */
@@ -10,3 +11,4 @@
 #define SIOCGSTAMP_OLD	0x8906		/* Get stamp (timeval) */
 #define SIOCGSTAMPNS_OLD 0x8907		/* Get stamp (timespec) */
 
+#endif /* __ASM_GENERIC_SOCKIOS_H */

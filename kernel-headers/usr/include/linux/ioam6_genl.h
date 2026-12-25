@@ -6,6 +6,7 @@
  *  Justin Iurman <justin.iurman@uliege.be>
  */
 
+#ifndef _LINUX_IOAM6_GENL_H
 #define _LINUX_IOAM6_GENL_H
 
 #define IOAM6_GENL_NAME "IOAM6"
@@ -68,3 +69,4 @@ enum ioam6_event_attr {
 
 #define IOAM6_EVENT_ATTR_MAX (__IOAM6_EVENT_ATTR_MAX - 1)
 
+#endif /* _LINUX_IOAM6_GENL_H */

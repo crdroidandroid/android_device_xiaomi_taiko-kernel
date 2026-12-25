@@ -5,6 +5,7 @@
  *   this header was blatantly ripped from netfilter_ipv4.h 
  *   it's amazing what adding a bunch of 6s can do =8^)
  */
+#ifndef __LINUX_IP6_NETFILTER_H
 #define __LINUX_IP6_NETFILTER_H
 
 
@@ -46,3 +47,4 @@ enum nf_ip6_hook_priorities {
 };
 
 
+#endif /* __LINUX_IP6_NETFILTER_H */

@@ -9,6 +9,7 @@
  *					call user data
  */
 
+#ifndef	X25_KERNEL_H
 #define	X25_KERNEL_H
 
 #include <linux/types.h>
@@ -149,3 +150,4 @@ struct x25_subaddr {
 	unsigned int cudmatchlength;
 };
 
+#endif

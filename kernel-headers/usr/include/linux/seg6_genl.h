@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _LINUX_SEG6_GENL_H
 #define _LINUX_SEG6_GENL_H
 
 #define SEG6_GENL_NAME		"SEG6"
@@ -29,3 +30,4 @@ enum {
 
 #define SEG6_CMD_MAX (__SEG6_CMD_MAX - 1)
 
+#endif

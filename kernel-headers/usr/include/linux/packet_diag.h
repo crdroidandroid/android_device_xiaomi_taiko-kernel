@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef __PACKET_DIAG_H__
 #define __PACKET_DIAG_H__
 
 #include <linux/types.h>
@@ -77,3 +78,4 @@ struct packet_diag_ring {
 	__u32	pdr_features;
 };
 
+#endif

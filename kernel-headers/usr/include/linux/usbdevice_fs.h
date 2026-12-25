@@ -27,6 +27,7 @@
 
 /*****************************************************************************/
 
+#ifndef _LINUX_USBDEVICE_FS_H
 #define _LINUX_USBDEVICE_FS_H
 
 #include <linux/types.h>
@@ -227,3 +228,4 @@ struct usbdevfs_streams {
 #define USBDEVFS_ALLOW_SUSPEND     _IO('U', 34)
 #define USBDEVFS_WAIT_FOR_RESUME   _IO('U', 35)
 
+#endif /* _LINUX_USBDEVICE_FS_H */

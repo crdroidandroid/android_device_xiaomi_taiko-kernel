@@ -10,6 +10,7 @@
  */
 #include <linux/types.h>
 
+#ifndef _PPP_DEFS_H_
 #define _PPP_DEFS_H_
 
 /*
@@ -161,3 +162,4 @@ struct ppp_idle64 {
     __s64 recv_idle;		/* time since last NP packet received */
 };
 
+#endif /* _PPP_DEFS_H_ */

@@ -30,6 +30,7 @@
  * SOFTWARE.
  */
 
+#ifndef MLX5_USER_IOCTL_VERBS_H
 #define MLX5_USER_IOCTL_VERBS_H
 
 #include <linux/types.h>
@@ -113,4 +114,5 @@ struct mlx5_ib_uapi_query_port {
 	struct mlx5_ib_uapi_reg reg_c0;
 };
 
+#endif
 

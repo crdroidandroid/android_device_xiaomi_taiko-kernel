@@ -4,6 +4,7 @@
  * Copyright (c) 2020 Mellanox Technologies Ltd. All rights reserved.
  */
 
+#ifndef _LINUX_VDPA_H_
 #define _LINUX_VDPA_H_
 
 #define VDPA_GENL_NAME "vdpa"
@@ -77,3 +78,4 @@ enum vdpa_attr {
 	VDPA_ATTR_MAX,
 };
 
+#endif

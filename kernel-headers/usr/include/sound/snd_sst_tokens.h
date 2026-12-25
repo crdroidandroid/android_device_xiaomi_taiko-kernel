@@ -5,6 +5,7 @@
  * Copyright (C) 2016 Intel Corp
  * Author: Shreyas NC <shreyas.nc@intel.com>
  */
+#ifndef __SND_SST_TOKENS_H__
 #define __SND_SST_TOKENS_H__
 
 /**
@@ -320,3 +321,4 @@ enum SKL_TKNS {
 	SKL_TKN_MAX = SKL_TKN_U32_FMT_CFG_IDX,
 };
 
+#endif

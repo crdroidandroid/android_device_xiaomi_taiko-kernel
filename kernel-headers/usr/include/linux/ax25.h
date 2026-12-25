@@ -4,6 +4,7 @@
  * file netrom.h exists for the NET/ROM protocol.
  */
 
+#ifndef	AX25_KERNEL_H
 #define	AX25_KERNEL_H
 
 #include <linux/socket.h>
@@ -113,3 +114,4 @@ struct ax25_fwd_struct {
 	ax25_address	port_to;
 };
 
+#endif

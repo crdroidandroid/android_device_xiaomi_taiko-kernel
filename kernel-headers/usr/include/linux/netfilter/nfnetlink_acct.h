@@ -1,7 +1,10 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _NFNL_ACCT_H_
 #define _NFNL_ACCT_H_
 
+#ifndef NFACCT_NAME_MAX
 #define NFACCT_NAME_MAX		32
+#endif
 
 enum nfnl_acct_msg_types {
 	NFNL_MSG_ACCT_NEW,
@@ -40,3 +43,4 @@ enum nfnl_attr_filter_type {
 };
 #define NFACCT_FILTER_MAX (__NFACCT_FILTER_MAX - 1)
 
+#endif /* _NFNL_ACCT_H_ */

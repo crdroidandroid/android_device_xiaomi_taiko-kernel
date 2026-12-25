@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _LINUX_CACHEFILES_H
 #define _LINUX_CACHEFILES_H
 
 #include <linux/types.h>
@@ -64,3 +65,4 @@ struct cachefiles_read {
  */
 #define CACHEFILES_IOC_READ_COMPLETE	_IOW(0x98, 1, int)
 
+#endif

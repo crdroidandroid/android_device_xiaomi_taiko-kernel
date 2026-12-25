@@ -7,6 +7,7 @@
  * Author: Mario Limonciello <mario.limonciello@amd.com>
  */
 
+#ifndef __PSP_DBC_USER_H__
 #define __PSP_DBC_USER_H__
 
 #include <linux/types.h>
@@ -143,3 +144,4 @@ enum dbc_cmd_msg {
 	PARAM_GET_SOC_PWR_CUR	= 0xE,
 };
 
+#endif /* __PSP_DBC_USER_H__ */

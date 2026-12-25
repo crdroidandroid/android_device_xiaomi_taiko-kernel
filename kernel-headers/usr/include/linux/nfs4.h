@@ -11,6 +11,7 @@
  *  Andy Adamson   <andros@umich.edu>
  */
 
+#ifndef _LINUX_NFS4_H
 #define _LINUX_NFS4_H
 
 #include <linux/types.h>
@@ -181,3 +182,4 @@
  */
 #define NFS4_MAX_BACK_CHANNEL_OPS 2
 
+#endif /* _LINUX_NFS4_H */

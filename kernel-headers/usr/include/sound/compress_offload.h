@@ -6,6 +6,7 @@
  *  Authors:	Vinod Koul <vinod.koul@linux.intel.com>
  *		Pierre-Louis Bossart <pierre-louis.bossart@linux.intel.com>
  */
+#ifndef __COMPRESS_OFFLOAD_H
 #define __COMPRESS_OFFLOAD_H
 
 #include <linux/types.h>
@@ -233,3 +234,4 @@ struct snd_compr_task_status {
 #define SND_COMPR_TRIGGER_DRAIN 7 /*FIXME move this to pcm.h */
 #define SND_COMPR_TRIGGER_NEXT_TRACK 8
 #define SND_COMPR_TRIGGER_PARTIAL_DRAIN 9
+#endif

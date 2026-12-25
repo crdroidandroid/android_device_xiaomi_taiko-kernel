@@ -12,6 +12,7 @@
  *
  */
 
+#ifndef __LINUX_IPMI_MSGDEFS_H
 #define __LINUX_IPMI_MSGDEFS_H
 
 /* Various definitions for IPMI messages used by almost everything in
@@ -100,3 +101,4 @@
 #define IPMI_CHANNEL_MEDIUM_OEM_MIN	0x60
 #define IPMI_CHANNEL_MEDIUM_OEM_MAX	0x7f
 
+#endif /* __LINUX_IPMI_MSGDEFS_H */

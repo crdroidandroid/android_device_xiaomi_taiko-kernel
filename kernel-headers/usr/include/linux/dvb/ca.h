@@ -7,6 +7,7 @@
  *                    for convergence integrated media GmbH
  */
 
+#ifndef _DVBCA_H_
 #define _DVBCA_H_
 
 /**
@@ -134,3 +135,4 @@ typedef struct ca_descr ca_descr_t;
 
 
 
+#endif

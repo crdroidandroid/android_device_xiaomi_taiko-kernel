@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef __ASM_GENERIC_SIGNAL_DEFS_H
 #define __ASM_GENERIC_SIGNAL_DEFS_H
 
 
@@ -25,9 +26,15 @@
  * SA_ONESHOT and SA_NOMASK are the historical Linux names for the Single
  * Unix names RESETHAND and NODEFER respectively.
  */
+#ifndef SA_NOCLDSTOP
 #define SA_NOCLDSTOP	0x00000001
+#endif
+#ifndef SA_NOCLDWAIT
 #define SA_NOCLDWAIT	0x00000002
+#endif
+#ifndef SA_SIGINFO
 #define SA_SIGINFO	0x00000004
+#endif
 /* 0x00000008 used on alpha, mips, parisc */
 /* 0x00000010 used on alpha, parisc */
 /* 0x00000020 used on alpha, parisc, sparc */
@@ -45,18 +52,33 @@
  * New architectures should not define the obsolete
  *	SA_RESTORER	0x04000000
  */
+#ifndef SA_ONSTACK
 #define SA_ONSTACK	0x08000000
+#endif
+#ifndef SA_RESTART
 #define SA_RESTART	0x10000000
+#endif
+#ifndef SA_NODEFER
 #define SA_NODEFER	0x40000000
+#endif
+#ifndef SA_RESETHAND
 #define SA_RESETHAND	0x80000000
+#endif
 
 #define SA_NOMASK	SA_NODEFER
 #define SA_ONESHOT	SA_RESETHAND
 
+#ifndef SIG_BLOCK
 #define SIG_BLOCK          0	/* for blocking signals */
+#endif
+#ifndef SIG_UNBLOCK
 #define SIG_UNBLOCK        1	/* for unblocking signals */
+#endif
+#ifndef SIG_SETMASK
 #define SIG_SETMASK        2	/* for setting the signal mask */
+#endif
 
+#ifndef __ASSEMBLY__
 typedef void __signalfn_t(int);
 typedef __signalfn_t *__sighandler_t;
 
@@ -66,4 +88,6 @@ typedef __restorefn_t *__sigrestore_t;
 #define SIG_DFL	((__sighandler_t)0)	/* default signal handling */
 #define SIG_IGN	((__sighandler_t)1)	/* ignore signal */
 #define SIG_ERR	((__sighandler_t)-1)	/* error return from signal */
+#endif
 
+#endif /* __ASM_GENERIC_SIGNAL_DEFS_H */

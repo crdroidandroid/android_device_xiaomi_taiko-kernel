@@ -1,3 +1,4 @@
+#ifndef _LINUX_VIRTIO_RING_H
 #define _LINUX_VIRTIO_RING_H
 /* An interface for efficient virtio implementation, currently for use by KVM,
  * but hopefully others soon.  Do NOT change this since it will
@@ -162,6 +163,7 @@ struct vring {
 	vring_used_t *used;
 };
 
+#ifndef VIRTIO_RING_NO_LEGACY
 
 /* The standard layout for the ring is a continuous chunk of memory which looks
  * like this.  We assume num is a power of 2.
@@ -209,6 +211,7 @@ static __inline__ unsigned vring_size(unsigned int num, unsigned long align)
 		+ sizeof(__virtio16) * 3 + sizeof(struct vring_used_elem) * num;
 }
 
+#endif /* VIRTIO_RING_NO_LEGACY */
 
 /* The following is used with USED_EVENT_IDX and AVAIL_EVENT_IDX */
 /* Assuming a given event_idx value from the other side, if
@@ -242,3 +245,4 @@ struct vring_packed_desc {
 	__le16 flags;
 };
 
+#endif /* _LINUX_VIRTIO_RING_H */

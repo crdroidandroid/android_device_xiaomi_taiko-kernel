@@ -1,14 +1,17 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _LINUX_TIME_H
 #define _LINUX_TIME_H
 
 #include <linux/types.h>
 #include <linux/time_types.h>
 
+#ifndef _STRUCT_TIMESPEC
 #define _STRUCT_TIMESPEC
 struct timespec {
 	__kernel_old_time_t	tv_sec;		/* seconds */
 	long			tv_nsec;	/* nanoseconds */
 };
+#endif
 
 struct timeval {
 	__kernel_old_time_t	tv_sec;		/* seconds */
@@ -67,3 +70,4 @@ struct timezone {
  */
 #define TIMER_ABSTIME			0x01
 
+#endif /* _LINUX_TIME_H */

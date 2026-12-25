@@ -5,6 +5,7 @@
  * Copyright (C) 2006-2016 Oracle Corporation
  */
 
+#ifndef __UAPI_VBOXGUEST_H__
 #define __UAPI_VBOXGUEST_H__
 
 #include <asm/bitsperlong.h>
@@ -174,7 +175,11 @@ VMMDEV_ASSERT_SIZE(vbg_ioctl_hgcm_call, 24 + 16);
 
 #define VBG_IOCTL_HGCM_CALL_32(s)	_IOC(_IOC_READ | _IOC_WRITE, 'V', 6, s)
 #define VBG_IOCTL_HGCM_CALL_64(s)	_IOC(_IOC_READ | _IOC_WRITE, 'V', 7, s)
+#if __BITS_PER_LONG == 64
 #define VBG_IOCTL_HGCM_CALL(s)		VBG_IOCTL_HGCM_CALL_64(s)
+#else
+#define VBG_IOCTL_HGCM_CALL(s)		VBG_IOCTL_HGCM_CALL_32(s)
+#endif
 
 
 /** VBG_IOCTL_LOG data structure. */
@@ -346,3 +351,4 @@ VMMDEV_ASSERT_SIZE(vbg_ioctl_write_coredump, 24 + 4);
 #define VBG_IOCTL_WRITE_CORE_DUMP \
 	_IOWR('V', 19, struct vbg_ioctl_write_coredump)
 
+#endif

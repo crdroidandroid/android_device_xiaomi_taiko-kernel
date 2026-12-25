@@ -3,6 +3,7 @@
  * Copyright (c) 2014 Jiri Pirko <jiri@resnulli.us>
  */
 
+#ifndef __LINUX_TC_VLAN_H
 #define __LINUX_TC_VLAN_H
 
 #include <linux/pkt_cls.h>
@@ -32,3 +33,4 @@ enum {
 };
 #define TCA_VLAN_MAX (__TCA_VLAN_MAX - 1)
 
+#endif

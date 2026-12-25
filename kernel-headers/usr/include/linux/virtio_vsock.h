@@ -31,6 +31,7 @@
  * Copyright (C) Stefan Hajnoczi <stefanha@redhat.com>, 2015
  */
 
+#ifndef _LINUX_VIRTIO_VSOCK_H
 #define _LINUX_VIRTIO_VSOCK_H
 
 #include <linux/types.h>
@@ -100,3 +101,4 @@ enum virtio_vsock_rw {
 	VIRTIO_VSOCK_SEQ_EOR = 2,
 };
 
+#endif /* _LINUX_VIRTIO_VSOCK_H */

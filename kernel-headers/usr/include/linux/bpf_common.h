@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef __LINUX_BPF_COMMON_H__
 #define __LINUX_BPF_COMMON_H__
 
 /* Instruction classes */
@@ -49,5 +50,8 @@
 #define		BPF_K		0x00
 #define		BPF_X		0x08
 
+#ifndef BPF_MAXINSNS
 #define BPF_MAXINSNS 4096
+#endif
 
+#endif /* __LINUX_BPF_COMMON_H__ */

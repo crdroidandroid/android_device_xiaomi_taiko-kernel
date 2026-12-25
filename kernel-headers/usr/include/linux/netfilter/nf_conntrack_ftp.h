@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _NF_CONNTRACK_FTP_H
 #define _NF_CONNTRACK_FTP_H
 /* FTP tracking. */
 
@@ -15,3 +16,4 @@ enum nf_ct_ftp_type {
 };
 
 
+#endif /* _NF_CONNTRACK_FTP_H */

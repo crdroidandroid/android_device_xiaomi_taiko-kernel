@@ -41,6 +41,7 @@
  * Costa Mesa, CA 92626
  */
 
+#ifndef OCRDMA_ABI_USER_H
 #define OCRDMA_ABI_USER_H
 
 #include <linux/types.h>
@@ -148,3 +149,4 @@ struct ocrdma_create_srq_uresp {
 	__aligned_u64 rsvd3;
 };
 
+#endif	/* OCRDMA_ABI_USER_H */

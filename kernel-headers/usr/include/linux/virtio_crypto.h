@@ -1,3 +1,4 @@
+#ifndef _VIRTIO_CRYPTO_H
 #define _VIRTIO_CRYPTO_H
 /* This header is BSD licensed so anyone can use the definitions to implement
  * compatible drivers/servers.
@@ -526,3 +527,4 @@ struct virtio_crypto_inhdr {
 	/* See VIRTIO_CRYPTO_* above */
 	__u8 status;
 };
+#endif

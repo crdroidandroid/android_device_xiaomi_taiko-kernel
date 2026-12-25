@@ -5,6 +5,7 @@
 /* Written 1997-2000 by Werner Almesberger, EPFL LRC/ICA */
 
 
+#ifndef LINUX_ATM_TCP_H
 #define LINUX_ATM_TCP_H
 
 #include <linux/atmapi.h>
@@ -58,3 +59,4 @@ struct atmtcp_control {
 
 
 
+#endif /* LINUX_ATM_TCP_H */

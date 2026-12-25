@@ -43,6 +43,7 @@
  * DAMAGE.
  */
 
+#ifndef _CAN_H
 #define _CAN_H
 
 #include <linux/types.h>
@@ -290,3 +291,4 @@ struct can_filter {
 
 #define CAN_INV_FILTER 0x20000000U /* to be set in can_filter.can_id */
 
+#endif /* !_UAPI_CAN_H */

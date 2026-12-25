@@ -8,6 +8,7 @@
  * 
  */
 
+#ifndef __KERNELCAPI_H__
 #define __KERNELCAPI_H__
 
 #define CAPI_MAXAPPL	240	/* maximum number of applications  */
@@ -44,3 +45,4 @@ typedef struct kcapi_carddef {
 
 
 
+#endif /* __KERNELCAPI_H__ */

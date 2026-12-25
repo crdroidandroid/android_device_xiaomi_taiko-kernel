@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef __UNIX_DIAG_H__
 #define __UNIX_DIAG_H__
 
 #include <linux/types.h>
@@ -57,3 +58,4 @@ struct unix_diag_rqlen {
 	__u32	udiag_wqueue;
 };
 
+#endif

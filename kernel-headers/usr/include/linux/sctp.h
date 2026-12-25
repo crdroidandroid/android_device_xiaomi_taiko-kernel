@@ -51,6 +51,7 @@
  * be incorporated into the next SCTP release.
  */
 
+#ifndef _SCTP_H
 #define _SCTP_H
 
 #include <linux/types.h>
@@ -1216,3 +1217,4 @@ struct sctp_probeinterval {
 	__u32 spi_interval;
 };
 
+#endif /* _SCTP_H */

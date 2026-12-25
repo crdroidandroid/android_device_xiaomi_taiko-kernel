@@ -11,6 +11,7 @@
  *  Copyright (C) 1999 Paul `Rusty' Russell & Michael J. Neuling
  */
 
+#ifndef __LINUX_BRIDGE_EFF_H
 #define __LINUX_BRIDGE_EFF_H
 #include <linux/types.h>
 #include <linux/if.h>
@@ -283,3 +284,4 @@ ebt_get_target(struct ebt_entry *e)
 	__ret;                                              \
 })
 
+#endif /* __LINUX_BRIDGE_EFF_H */

@@ -6,6 +6,7 @@
  * under the terms and conditions of the GNU General Public License,
  * version 2, as published by the Free Software Foundation.
  */
+#ifndef _LINUX_NET_NAMESPACE_H_
 #define _LINUX_NET_NAMESPACE_H_
 
 /* Attributes of RTM_NEWNSID/RTM_GETNSID messages */
@@ -22,3 +23,4 @@ enum {
 
 #define NETNSA_MAX		(__NETNSA_MAX - 1)
 
+#endif /* _LINUX_NET_NAMESPACE_H_ */

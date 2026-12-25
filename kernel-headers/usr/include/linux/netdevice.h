@@ -23,6 +23,7 @@
  *
  *		Moved to /usr/include/linux for NET3
  */
+#ifndef _LINUX_NETDEVICE_H
 #define _LINUX_NETDEVICE_H
 
 #include <linux/if.h>
@@ -62,3 +63,4 @@ enum {
 #define NET_ADDR_SET		3	/* address is set using
 					 * dev_set_mac_address() */
 
+#endif /* _LINUX_NETDEVICE_H */

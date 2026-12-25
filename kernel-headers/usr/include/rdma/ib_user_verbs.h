@@ -34,6 +34,7 @@
  * SOFTWARE.
  */
 
+#ifndef IB_USER_VERBS_H
 #define IB_USER_VERBS_H
 
 #include <linux/types.h>
@@ -1360,3 +1361,4 @@ enum ib_uverbs_raw_packet_caps {
 	IB_UVERBS_RAW_PACKET_CAP_DELAY_DROP = 1 << 3,
 };
 
+#endif /* IB_USER_VERBS_H */

@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef USER_BLK_DRV_CMD_INC_H
 #define USER_BLK_DRV_CMD_INC_H
 
 #include <linux/types.h>
@@ -402,3 +403,4 @@ struct ublk_params {
 	struct ublk_param_zoned	zoned;
 };
 
+#endif

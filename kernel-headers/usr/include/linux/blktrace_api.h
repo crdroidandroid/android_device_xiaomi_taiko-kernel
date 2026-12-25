@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef BLKTRACE_H
 #define BLKTRACE_H
 
 #include <linux/types.h>
@@ -142,3 +143,4 @@ struct blk_user_trace_setup {
 	__u32 pid;
 };
 
+#endif /* BLKTRACE_H */

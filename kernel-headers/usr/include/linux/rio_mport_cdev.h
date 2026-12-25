@@ -37,6 +37,7 @@
  * ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
  */
 
+#ifndef _RIO_MPORT_CDEV_H_
 #define _RIO_MPORT_CDEV_H_
 
 #include <linux/ioctl.h>
@@ -274,3 +275,4 @@ struct rio_rdev_info {
 #define RIO_DEV_DEL \
 	_IOW(RIO_MPORT_DRV_MAGIC, 24, struct rio_rdev_info)
 
+#endif /* _RIO_MPORT_CDEV_H_ */

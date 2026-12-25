@@ -12,6 +12,7 @@
  ******************************************************************************/
 
 
+#ifndef LINUX_ATM_NICSTAR_H
 #define LINUX_ATM_NICSTAR_H
 
 /* Note: non-kernel programs including this file must also include
@@ -50,3 +51,4 @@ typedef struct pool_levels
 #define NS_BUFTYPE_IOVEC 4
 
 
+#endif /* LINUX_ATM_NICSTAR_H */

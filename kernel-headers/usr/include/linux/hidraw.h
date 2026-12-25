@@ -11,6 +11,7 @@
  * this program; if not, write to the Free Software Foundation, Inc.,
  * 51 Franklin St - Fifth Floor, Boston, MA 02110-1301 USA.
  */
+#ifndef _HIDRAW_H
 #define _HIDRAW_H
 
 
@@ -57,3 +58,4 @@ struct hidraw_devinfo {
 
 /* kernel-only API declarations */
 
+#endif /* _HIDRAW_H */

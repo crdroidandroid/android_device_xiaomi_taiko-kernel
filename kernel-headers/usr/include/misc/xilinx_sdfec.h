@@ -8,6 +8,7 @@
  * This driver is developed for SDFEC16 IP. It provides a char device
  * in sysfs and supports file operations like open(), close() and ioctl().
  */
+#ifndef __XILINX_SDFEC_H__
 #define __XILINX_SDFEC_H__
 
 #include <linux/types.h>
@@ -444,3 +445,4 @@ struct xsdfec_ldpc_param_table_sizes {
  */
 #define XSDFEC_SET_DEFAULT_CONFIG _IO(XSDFEC_MAGIC, 13)
 
+#endif /* __XILINX_SDFEC_H__ */

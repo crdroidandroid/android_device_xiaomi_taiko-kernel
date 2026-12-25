@@ -50,6 +50,7 @@
  * 2004-08-12    Christoph Lameter
  *      Reworked time interpolation logic
  */
+#ifndef _LINUX_TIMEX_H
 #define _LINUX_TIMEX_H
 
 #include <linux/time.h>
@@ -199,3 +200,4 @@ struct __kernel_timex {
 #define TIME_BAD	TIME_ERROR /* bw compat */
 
 
+#endif /* _LINUX_TIMEX_H */

@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _LINUX_ICMPV6_H
 #define _LINUX_ICMPV6_H
 
 #include <linux/types.h>
@@ -22,21 +23,40 @@ struct icmp6hdr {
 		} u_echo;
 
                 struct icmpv6_nd_advt {
+#if defined(__LITTLE_ENDIAN_BITFIELD)
                         __u32		reserved:5,
                         		override:1,
                         		solicited:1,
                         		router:1,
 					reserved2:24;
+#elif defined(__BIG_ENDIAN_BITFIELD)
+                        __u32		router:1,
+					solicited:1,
+                        		override:1,
+                        		reserved:29;
+#else
+#error	"Please fix <asm/byteorder.h>"
+#endif						
                 } u_nd_advt;
 
                 struct icmpv6_nd_ra {
 			__u8		hop_limit;
+#if defined(__LITTLE_ENDIAN_BITFIELD)
 			__u8		reserved:3,
 					router_pref:2,
 					home_agent:1,
 					other:1,
 					managed:1;
 
+#elif defined(__BIG_ENDIAN_BITFIELD)
+			__u8		managed:1,
+					other:1,
+					home_agent:1,
+					router_pref:2,
+					reserved:3;
+#else
+#error	"Please fix <asm/byteorder.h>"
+#endif
 			__be16		rt_lifetime;
                 } u_nd_ra;
 
@@ -156,3 +176,4 @@ struct icmp6_filter {
 #define MLD2_ALL_MCR_INIT { { { 0xff,0x02,0,0,0,0,0,0,0,0,0,0,0,0,0,0x16 } } }
 
 
+#endif /* _LINUX_ICMPV6_H */

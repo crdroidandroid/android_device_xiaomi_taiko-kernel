@@ -4,6 +4,7 @@
  * published by the Free Software Foundation.
  */
 
+#ifndef _PARPORT_H_
 #define _PARPORT_H_
 
 /* Start off with user-visible constants */
@@ -94,3 +95,4 @@ typedef enum {
 #define PARPORT_EPP_FAST_8		(1<<3) /* 8-bit EPP transfers */
 
 /* The rest is for the kernel only */
+#endif /* _PARPORT_H_ */

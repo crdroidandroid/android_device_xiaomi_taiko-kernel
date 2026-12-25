@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef __NET_DROPMON_H
 #define __NET_DROPMON_H
 
 #include <linux/types.h>
@@ -129,3 +130,4 @@ enum net_dm_origin {
 	NET_DM_ORIGIN_HW,
 };
 
+#endif

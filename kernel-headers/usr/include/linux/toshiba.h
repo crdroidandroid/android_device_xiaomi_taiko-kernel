@@ -19,6 +19,7 @@
  *
  */
 
+#ifndef _LINUX_TOSHIBA_H
 #define _LINUX_TOSHIBA_H
 
 /*
@@ -60,3 +61,4 @@ typedef struct {
 #define TOSHIBA_ACPI_SCI	_IOWR('t', 0x91, SMMRegisters)
 
 
+#endif /* _LINUX_TOSHIBA_H */

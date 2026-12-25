@@ -14,6 +14,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
+#ifndef __ASM_SIGNAL_H
 #define __ASM_SIGNAL_H
 
 /* Required for AArch32 compatibility. */
@@ -24,3 +25,4 @@
 
 #include <asm-generic/signal.h>
 
+#endif

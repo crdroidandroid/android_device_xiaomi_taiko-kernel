@@ -35,6 +35,7 @@
  * SUCH DAMAGE.
  */
 
+#ifndef _LINUX_VIRTIO_MEM_H
 #define _LINUX_VIRTIO_MEM_H
 
 #include <linux/types.h>
@@ -212,3 +213,4 @@ struct virtio_mem_config {
 	__le64 requested_size;
 };
 
+#endif /* _LINUX_VIRTIO_MEM_H */

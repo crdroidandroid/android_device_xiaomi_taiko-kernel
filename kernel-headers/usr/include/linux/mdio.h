@@ -8,6 +8,7 @@
  * by the Free Software Foundation, incorporated herein by reference.
  */
 
+#ifndef __LINUX_MDIO_H__
 #define __LINUX_MDIO_H__
 
 #include <linux/types.h>
@@ -488,3 +489,4 @@ static __inline__ __u16 mdio_phy_id_c45(int prtad, int devad)
 #define MDIO_USXGMII_5000FULL		0x1a00	/* 5000Mbps full-duplex */
 #define MDIO_USXGMII_LINK		0x8000	/* PHY link with copper-side partner */
 
+#endif /* __LINUX_MDIO_H__ */

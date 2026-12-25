@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef __LINUX_FUNCTIONFS_H__
 #define __LINUX_FUNCTIONFS_H__
 
 
@@ -411,3 +412,4 @@ struct usb_functionfs_event {
 #define FUNCTIONFS_DMABUF_TRANSFER	_IOW('g', 133, \
 					     struct usb_ffs_dmabuf_transfer_req)
 
+#endif /* __LINUX_FUNCTIONFS_H__ */

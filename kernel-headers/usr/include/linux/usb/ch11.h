@@ -7,6 +7,7 @@
  * drivers.
  */
 
+#ifndef __LINUX_CH11_H
 #define __LINUX_CH11_H
 
 #include <linux/types.h>	/* __u8 etc */
@@ -301,3 +302,4 @@ enum hub_led_mode {
 #define HUB_TTTT_24_BITS	0x40
 #define HUB_TTTT_32_BITS	0x60
 
+#endif /* __LINUX_CH11_H */

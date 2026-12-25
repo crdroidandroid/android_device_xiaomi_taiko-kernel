@@ -10,6 +10,7 @@
  * jffs2 directory.
  */
 
+#ifndef __LINUX_JFFS2_H__
 #define __LINUX_JFFS2_H__
 
 #include <linux/types.h>
@@ -214,3 +215,4 @@ union jffs2_device_node {
 	jint32_t new_id;
 };
 
+#endif /* __LINUX_JFFS2_H__ */

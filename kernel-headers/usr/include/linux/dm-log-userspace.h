@@ -5,6 +5,7 @@
  * This file is released under the LGPL.
  */
 
+#ifndef __DM_LOG_USERSPACE_H__
 #define __DM_LOG_USERSPACE_H__
 
 #include <linux/types.h>
@@ -428,3 +429,4 @@ struct dm_ulog_request {
 	char data[];
 };
 
+#endif /* __DM_LOG_USERSPACE_H__ */

@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _LINUX_FD_H
 #define _LINUX_FD_H
 
 #include <linux/ioctl.h>
@@ -398,3 +399,4 @@ struct floppy_raw_cmd {
 
 
 
+#endif /* _LINUX_FD_H */

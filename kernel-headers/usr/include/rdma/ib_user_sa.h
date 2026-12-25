@@ -31,6 +31,7 @@
  * SOFTWARE.
  */
 
+#ifndef IB_USER_SA_H
 #define IB_USER_SA_H
 
 #include <linux/types.h>
@@ -73,3 +74,4 @@ struct ib_user_path_rec {
 	__u8	preference;
 };
 
+#endif /* IB_USER_SA_H */

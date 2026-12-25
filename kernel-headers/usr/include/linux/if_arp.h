@@ -21,6 +21,7 @@
  *		as published by the Free Software Foundation; either version
  *		2 of the License, or (at your option) any later version.
  */
+#ifndef _LINUX_IF_ARP_H
 #define _LINUX_IF_ARP_H
 
 #include <linux/netdevice.h>
@@ -148,6 +149,7 @@ struct arphdr {
 	unsigned char	ar_pln;		/* length of protocol address	*/
 	__be16		ar_op;		/* ARP opcode (command)		*/
 
+#if 0
 	 /*
 	  *	 Ethernet looks like this : This bit is variable sized however...
 	  */
@@ -155,7 +157,9 @@ struct arphdr {
 	unsigned char		ar_sip[4];		/* sender IP address		*/
 	unsigned char		ar_tha[ETH_ALEN];	/* target hardware address	*/
 	unsigned char		ar_tip[4];		/* target IP address		*/
+#endif
 
 };
 
 
+#endif /* _LINUX_IF_ARP_H */

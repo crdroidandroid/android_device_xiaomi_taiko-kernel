@@ -10,6 +10,7 @@
   NetBSD/OpenBSD header file, by Allen Briggs.  We figured out the
   rest of them on our own. */
 
+#ifndef LINUX_NUBUS_H
 #define LINUX_NUBUS_H
 
 #include <linux/types.h>
@@ -220,3 +221,4 @@ enum nubus_display_res_id {
 	NUBUS_RESID_SIXTHMODE   = 0x0085
 };
 
+#endif /* LINUX_NUBUS_H */

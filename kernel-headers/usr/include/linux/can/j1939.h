@@ -9,6 +9,7 @@
  * published by the Free Software Foundation.
  */
 
+#ifndef _CAN_J1939_H_
 #define _CAN_J1939_H_
 
 #include <linux/types.h>
@@ -104,3 +105,4 @@ struct j1939_filter {
 
 #define J1939_FILTER_MAX 512 /* maximum number of j1939_filter set via setsockopt() */
 
+#endif /* !_UAPI_CAN_J1939_H_ */

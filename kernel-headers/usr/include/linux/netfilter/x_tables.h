@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+#ifndef _X_TABLES_H
 #define _X_TABLES_H
 #include <linux/const.h>
 #include <linux/types.h>
@@ -182,3 +183,4 @@ struct xt_counters_info {
 	             (pos)->u.match_size))
 
 
+#endif /* _X_TABLES_H */

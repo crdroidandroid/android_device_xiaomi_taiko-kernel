@@ -14,6 +14,7 @@
  *  GNU General Public License for more details.
  */
 
+#ifndef __IF_TUN_H
 #define __IF_TUN_H
 
 #include <linux/types.h>
@@ -114,3 +115,4 @@ struct tun_filter {
 	__u8   addr[][ETH_ALEN];
 };
 
+#endif /* __IF_TUN_H */

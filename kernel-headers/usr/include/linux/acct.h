@@ -13,6 +13,7 @@
  *
  */
 
+#ifndef _LINUX_ACCT_H
 #define _LINUX_ACCT_H
 
 #include <linux/types.h>
@@ -104,9 +105,16 @@ struct acct_v3
 #define AXSIG		0x10	/* ... was killed by a signal */
 #define AGROUP		0x20	/* ... was the last task of the process (task group) */
 
+#if defined(__BYTE_ORDER) ? __BYTE_ORDER == __BIG_ENDIAN : defined(__BIG_ENDIAN)
 #define ACCT_BYTEORDER	0x80	/* accounting file is big endian */
+#elif defined(__BYTE_ORDER) ? __BYTE_ORDER == __LITTLE_ENDIAN : defined(__LITTLE_ENDIAN)
+#define ACCT_BYTEORDER	0x00	/* accounting file is little endian */
+#else
+#error unspecified endianness
+#endif
 
 #define ACCT_VERSION	2
 #define AHZ		(HZ)
 
 
+#endif /* _LINUX_ACCT_H */

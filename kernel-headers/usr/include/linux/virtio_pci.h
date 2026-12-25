@@ -36,10 +36,12 @@
  * SUCH DAMAGE.
  */
 
+#ifndef _LINUX_VIRTIO_PCI_H
 #define _LINUX_VIRTIO_PCI_H
 
 #include <linux/types.h>
 
+#ifndef VIRTIO_PCI_NO_LEGACY
 
 /* A 32-bit r/o bitmask of the features supported by the host */
 #define VIRTIO_PCI_HOST_FEATURES	0
@@ -90,12 +92,14 @@
  * x86 pagesize again. */
 #define VIRTIO_PCI_VRING_ALIGN		4096
 
+#endif /* VIRTIO_PCI_NO_LEGACY */
 
 /* The bit of the ISR which indicates a device configuration change. */
 #define VIRTIO_PCI_ISR_CONFIG		0x2
 /* Vector value used to disable MSI for queue */
 #define VIRTIO_MSI_NO_VECTOR            0xffff
 
+#ifndef VIRTIO_PCI_NO_MODERN
 
 /* IDs for different capabilities.  Must all exist. */
 
@@ -217,6 +221,7 @@ struct virtio_pci_cfg_cap {
 #define VIRTIO_PCI_COMMON_ADM_Q_IDX	60
 #define VIRTIO_PCI_COMMON_ADM_Q_NUM	62
 
+#endif /* VIRTIO_PCI_NO_MODERN */
 
 /* Admin command status. */
 #define VIRTIO_ADMIN_STATUS_OK		0
@@ -281,3 +286,4 @@ struct virtio_admin_cmd_notify_info_result {
 	struct virtio_admin_cmd_notify_info_data entries[VIRTIO_ADMIN_CMD_MAX_NOTIFY_INFO];
 };
 
+#endif

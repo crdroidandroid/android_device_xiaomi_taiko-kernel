@@ -1,0 +1,5 @@
+UAPI origin: https://android.googlesource.com/kernel/common
+Branch: android16-6.12
+Method: make ARCH=arm64 headers
+Device version stamp: 6.12.30-android16-5 (stock OS3.0.302.0.WOVMIXM)
+Note: branch tip may be ahead of 6.12.30; LINUX_VERSION_CODE forced to 6.12.30.

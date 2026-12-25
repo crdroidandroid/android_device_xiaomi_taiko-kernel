@@ -1,0 +1,102 @@
+#!/usr/bin/env python3
+import sys, re
+
+def main():
+    undef, define, files = set(), set(), []
+    args = sys.argv[1:]; i = 0
+    while i < len(args):
+        a = args[i]
+        if a == '-U' and i+1 < len(args):
+            undef.add(args[i+1]); i += 2
+        elif a.startswith('-U') and len(a) > 2:
+            undef.add(a[2:]); i += 1
+        elif a == '-D' and i+1 < len(args):
+            define.add(args[i+1]); i += 2
+        elif a.startswith('-D') and len(a) > 2:
+            define.add(a[2:]); i += 1
+        elif a.startswith('-'):
+            i += 1
+        else:
+            files.append(a); i += 1
+    text = open(files[0], encoding='utf-8', errors='replace').read() if files else sys.stdin.read()
+    sys.stdout.write(process(text, undef, define))
+    return 0
+
+def defined(name, undef, define):
+    if name in undef: return False
+    if name in define: return True
+    return None
+
+def eval_expr(expr, undef, define):
+    expr = expr.strip()
+    m = re.fullmatch(r'defined\s*\(\s*([A-Za-z_][A-Za-z0-9_]*)\s*\)', expr)
+    if m:
+        d = defined(m.group(1), undef, define)
+        return True if d is True else False if d is False else True
+    m = re.fullmatch(r'!\s*defined\s*\(\s*([A-Za-z_][A-Za-z0-9_]*)\s*\)', expr)
+    if m:
+        d = defined(m.group(1), undef, define)
+        return False if d is True else True if d is False else True
+    m = re.fullmatch(r'([A-Za-z_][A-Za-z0-9_]*)', expr)
+    if m:
+        d = defined(m.group(1), undef, define)
+        return True if d is True else False if d is False else True
+    return True
+
+def process(text, undef, define):
+    lines = text.splitlines(keepends=True)
+    out = []
+    stack = [[True, True, True]]  # parent_active, current_active, seen_true
+    i = 0
+    while i < len(lines):
+        line = lines[i]
+        s = line.lstrip()
+        m = re.match(r'#\s*(if|ifdef|ifndef|elif|else|endif)\b(.*)', s, re.S)
+        if not m:
+            if stack[-1][1]:
+                out.append(line)
+            i += 1
+            continue
+        kind, rest = m.group(1), m.group(2)
+        while s.rstrip('\r\n').endswith('\\'):
+            i += 1
+            if i >= len(lines):
+                break
+            line += lines[i]
+            s = line.lstrip()
+            rest = re.match(r'#\s*(?:if|ifdef|ifndef|elif|else|endif)\b(.*)', s, re.S).group(1)
+        expr = rest.strip()
+        parent = stack[-1][1]
+        if kind == 'ifdef':
+            name = expr.split()[0] if expr else ''
+            d = defined(name, undef, define)
+            # Unknown symbol: treat as false for ifdef (keep else branch) — closer to omitting kernel-only
+            # But for headers_install, unknown should keep content. Keep True when unknown.
+            cur = parent and (True if d is True else False)
+            stack.append([parent, cur, cur])
+        elif kind == 'ifndef':
+            name = expr.split()[0] if expr else ''
+            d = defined(name, undef, define)
+            cur = parent and (False if d is True else True if d is False else True)
+            stack.append([parent, cur, cur])
+        elif kind == 'if':
+            val = eval_expr(expr, undef, define)
+            cur = parent and val
+            stack.append([parent, cur, cur])
+        elif kind == 'elif':
+            parent_a, cur, seen = stack.pop()
+            val = eval_expr(expr, undef, define)
+            new = parent_a and (not seen) and val
+            stack.append([parent_a, new, seen or new])
+        elif kind == 'else':
+            parent_a, cur, seen = stack.pop()
+            new = parent_a and (not seen)
+            stack.append([parent_a, new, True])
+        elif kind == 'endif':
+            if len(stack) > 1:
+                stack.pop()
+        i += 1
+    return ''.join(out)
+
+if __name__ == '__main__':
+    raise SystemExit(main())

@@ -21,8 +21,8 @@ TARGET_KERNEL_VERSION := 6.12
 BOARD_DO_NOT_STRIP_VENDOR_MODULES := true
 BOARD_DO_NOT_STRIP_VENDOR_RAMDISK_MODULES := true
 
-# Set to true to load the Xiaomi scheduler modules (metis and its dependents).
-TAIKO_LOAD_METIS ?= false
+# Set to false to skip the Xiaomi scheduler modules (metis and its dependents).
+TAIKO_LOAD_METIS ?= true
 
 # vendor_boot
 BOARD_VENDOR_RAMDISK_KERNEL_MODULES := $(wildcard $(KERNEL_PREBUILT_PATH)/vendor_ramdisk/*.ko)
@@ -49,8 +49,10 @@ BOARD_VENDOR_KERNEL_MODULES_LOAD := $(strip $(shell cat $(KERNEL_PREBUILT_PATH)/
 BOARD_SYSTEM_KERNEL_MODULES := $(wildcard $(KERNEL_PREBUILT_PATH)/system_dlkm/*.ko)
 BOARD_SYSTEM_KERNEL_MODULES_LOAD := $(strip $(shell cat $(KERNEL_PREBUILT_PATH)/system_dlkm/modules.load))
 
-ifneq ($(TAIKO_LOAD_METIS),true)
+# metis relies on hooks of scheduler.ko, which recovery does not have.
 BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD := \
     $(filter-out metis.ko mi_schedule.ko,$(BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD))
+
+ifneq ($(TAIKO_LOAD_METIS),true)
 BOARD_VENDOR_KERNEL_MODULES_BLOCKLIST_FILE := $(KERNEL_PREBUILT_PATH)/vendor_dlkm/modules.blocklist
 endif

@@ -1,5 +1,4 @@
-# metis dereferences NULL in lowlt_list_del_task when HyperOS userspace is absent.
-# Everything that hard-depends on it (scheduler, cpufreq_sugov_ext, fpsgo, ...) is
-# skipped too; see README.md.
+# Only used with TAIKO_LOAD_METIS := false. Everything that hard-depends on these
+# modules (scheduler, cpufreq_sugov_ext, fpsgo, ...) is skipped too, see README.md.
 blocklist metis
 blocklist mi_schedule

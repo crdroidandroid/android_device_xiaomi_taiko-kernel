@@ -17,19 +17,20 @@ stripped, because that would remove the GKI signatures.
 
 ## metis
 
-`TAIKO_LOAD_METIS` (default `false`) decides whether the Xiaomi scheduler modules
-`metis` and `mi_schedule` are loaded. When it is false, `modules.blocklist` skips
-them **and everything that depends on them**: ccidvfs, cpufreq_sugov_ext, fpsgo,
+`metis` and `mi_schedule` are the Xiaomi scheduler modules. A normal boot loads them
+in the stock order. These modules need them: ccidvfs, cpufreq_sugov_ext, fpsgo,
 mtk-vcodec-sys-api, mtk_core_ctl, mtk_fpsgo_v3, mtk_perf_common, perf_common_v,
 powerhal_cpu_ctrl, scheduler, task_turbo and vip_engine.
 
-This is a precaution, not a proven fix:
+`TAIKO_LOAD_METIS := false` skips all of them. The first builds did that, because
+another developer's pstore log shows a NULL dereference in metis
+(`lowlt_list_del_task`). The ROM boots that way, but:
 
-- for: another developer's pstore log shows a NULL dereference in metis
-  (`lowlt_list_del_task`) while booting an AOSP based ROM
-- against: a GSI boots on the stock vendor, which loads metis
-- cost: no MediaTek scheduler, frequency governor or frame pacing, so expect worse
-  performance and battery life. `mtk-vcodec-sys-api` is skipped too, so check
-  hardware video decoding
+- there is no MediaTek scheduler, frequency governor or frame pacing
+- the `mtkpower_applist` service spins and keeps the CPU busy: it waits for frame
+  rate changes in `fpsgo`, and without it the ioctl returns at once
 
-Once the ROM boots, build with `TAIKO_LOAD_METIS := true` and compare.
+Recovery never loads the two modules. `mi_schedule` keeps a structure per task, and
+only `scheduler.ko` calls `mi_task_fork()`, which gives a new task its own copy.
+Recovery has no `scheduler.ko`, so tasks could share a structure that is freed when
+one of them exits. That may be the cause of the crash above, but it is not proven.

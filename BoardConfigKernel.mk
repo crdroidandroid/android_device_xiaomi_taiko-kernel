@@ -29,6 +29,17 @@ BOARD_VENDOR_RAMDISK_KERNEL_MODULES := $(wildcard $(KERNEL_PREBUILT_PATH)/vendor
 BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD := $(strip $(shell cat $(KERNEL_PREBUILT_PATH)/vendor_ramdisk/modules.load))
 BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD := $(strip $(shell cat $(KERNEL_PREBUILT_PATH)/vendor_ramdisk/modules.load.recovery))
 
+# Recovery has no vendor_dlkm, so give it the touchscreen drivers as well. They
+# are not in modules.load, a normal boot still loads them from vendor_dlkm.
+RECOVERY_TOUCH_MODULES := \
+    xiaomi.ko \
+    xiaomi_headset_touch_notifier.ko \
+    nt36xxx_spi.ko \
+    focaltech_tp.ko
+
+BOARD_VENDOR_RAMDISK_KERNEL_MODULES += $(addprefix $(KERNEL_PREBUILT_PATH)/vendor_dlkm/,$(RECOVERY_TOUCH_MODULES))
+BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD += $(RECOVERY_TOUCH_MODULES)
+
 # vendor_dlkm
 BOARD_VENDOR_KERNEL_MODULES := $(wildcard $(KERNEL_PREBUILT_PATH)/vendor_dlkm/*.ko)
 BOARD_VENDOR_KERNEL_MODULES_LOAD := $(strip $(shell cat $(KERNEL_PREBUILT_PATH)/vendor_dlkm/modules.load))

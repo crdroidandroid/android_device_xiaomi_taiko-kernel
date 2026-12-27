@@ -24,6 +24,10 @@ BOARD_DO_NOT_STRIP_VENDOR_RAMDISK_MODULES := true
 # Set to false to skip the Xiaomi scheduler modules (metis and its dependents).
 TAIKO_LOAD_METIS ?= true
 
+# KernelSU-Next as a loadable module, see kernelsu/README.md. The device tree puts it
+# into the vendor_boot PLATFORM ramdisk.
+TAIKO_WITH_KERNELSU ?= true
+
 # vendor_boot
 BOARD_VENDOR_RAMDISK_KERNEL_MODULES := $(wildcard $(KERNEL_PREBUILT_PATH)/vendor_ramdisk/*.ko)
 BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD := $(strip $(shell cat $(KERNEL_PREBUILT_PATH)/vendor_ramdisk/modules.load))

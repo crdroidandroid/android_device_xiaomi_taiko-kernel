@@ -10,6 +10,7 @@ Xiaomi has not published the kernel source.
 | `dtb/mt6789.dtb` | `vendor_boot` |
 | `vendor_ramdisk/` | modules of the `vendor_boot` PLATFORM ramdisk |
 | `vendor_dlkm/`, `system_dlkm/` | modules of these partitions |
+| `kernelsu/` | KernelSU-Next, not from stock, see its README |
 | `kernel-headers/` | UAPI headers of kernel/common `android16-6.12`, exported by `scripts/regen.sh` |
 
 The three module directories must stay together with `boot.img`. Modules are not

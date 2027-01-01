@@ -1,14 +1,14 @@
-# KernelSU-Next v3.4.2 (33355)
+# KernelSU-Next v3.5.0 (33808)
 
 Loadable module build, so the stock GKI kernel stays as it is.
 
 | File | Origin |
 |---|---|
-| `kernelsu.ko` | `aarch64_android16-6.12_kernelsu.ko` of the v3.4.2 release |
+| `kernelsu.ko` | `aarch64_android16-6.12_kernelsu.ko` of the v3.5.0 release |
 | `ksuinit` | embedded in `ksud-x86_64-unknown-linux-musl` of the same release |
 | `ksu_config` | module parameters, as `ksud boot-patch` writes them |
 
-Source: https://github.com/KernelSU-Next/KernelSU-Next/tree/v3.4.2
+Source: https://github.com/KernelSU-Next/KernelSU-Next/tree/v3.5.0
 (module GPL-2.0-only, user space GPL-3.0-or-later)
 
 `build/tasks/vendor_boot.mk` in the device tree does what `ksud boot-patch` does:
